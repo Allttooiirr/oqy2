@@ -26,9 +26,12 @@
       <a href="#business">Для бизнеса</a>
     </nav>
 
-    <div class="nav-actions">
-      <a href="login.html" class="login-link">Войти</a>
-      <a href="login.html" class="btn btn-primary">Начать бесплатно</a>
+    <div class="nav-actions" id="navActions">
+      <a href="login.html" class="login-link" data-auth-guest>Войти</a>
+      <a href="login.html" class="btn btn-primary" data-auth-guest>Начать бесплатно</a>
+      <a href="student.html" class="login-link" data-auth-user hidden>Личный кабинет</a>
+      <a href="profile.html" class="btn btn-primary" data-auth-user hidden>Мой профиль</a>
+      <button type="button" class="login-link" data-auth-logout hidden style="border:0;background:transparent;cursor:pointer;font:inherit">Выйти</button>
     </div>
   </div>
 </header>
@@ -301,7 +304,7 @@
       <span class="section-label">OQY PREMIUM</span>
       <h2>Больше возможностей.<br>Больше результатов.</h2>
       <p>Расширенные инструменты подготовки и персональные образовательные возможности.</p>
-      <a href="login.html" class="btn btn-primary">Изучить Premium →</a>
+      <a href="premium.html" class="btn btn-primary">Изучить Premium →</a>
     </div>
     <div class="premium-symbol">✦</div>
   </div>
@@ -333,7 +336,7 @@
 <script src="JS/app.js" defer></script>
 
 <!-- OQY Modules -->
-<script type="module" src="JS/auth.js"></script>
+<script type="module" src="JS/index-auth.js"></script>
 <script src="JS/student.js" defer></script>
 <script src="JS/business.js" defer></script>
 <script src="JS/premium.js" defer></script>
