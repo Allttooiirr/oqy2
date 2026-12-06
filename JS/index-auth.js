@@ -9,9 +9,9 @@ const userItems = document.querySelectorAll("[data-auth-user]");
 const logoutButton = document.querySelector("[data-auth-logout]");
 
 function showAuthState(isSignedIn) {
-    guestItems.forEach(item => { item.hidden = isSignedIn; });
-    userItems.forEach(item => { item.hidden = !isSignedIn; });
-    if (logoutButton) logoutButton.hidden = !isSignedIn;
+    guestItems.forEach(item => { item.hidden = isSignedIn; item.style.display = isSignedIn ? "none" : ""; });
+    userItems.forEach(item => { item.hidden = !isSignedIn; item.style.display = isSignedIn ? "" : "none"; });
+    if (logoutButton) { logoutButton.hidden = !isSignedIn; logoutButton.style.display = isSignedIn ? "" : "none"; }
 }
 
 showAuthState(false);
