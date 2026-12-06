@@ -91,6 +91,7 @@
   }
 
   launcher.addEventListener("click", openPanel);
+  document.querySelectorAll("[data-oqy-ai-open]").forEach(link => link.addEventListener("click", event => { event.preventDefault(); openPanel(); }));
   close.addEventListener("click", closePanel);
   select.addEventListener("change", resetWelcome);
 
