@@ -1,4 +1,3 @@
-
 "use strict";
 // OQY — Firebase Configuration
 
@@ -8,32 +7,26 @@ import { initializeApp } from
 import { getAuth } from
     "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
 
-import { getFirestore } from
-    "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js";
+import { getDatabase } from
+    "https://www.gstatic.com/firebasejs/13.4.0/firebase-database.js";
 
-// Firebase Configuration
-
+// Web config is public client configuration. Protect data with Realtime
+// Database Security Rules; never put service-account credentials in the site.
 const firebaseConfig = {
-    apiKey: "AIzaSyBLgZ_w5Nfz1O2znbhz9fDfebXee-Ap4hE",
-    authDomain: "oqy-platform.firebaseapp.com",
-    projectId: "oqy-platform",
-    storageBucket: "oqy-platform.firebasestorage.app",
-    messagingSenderId: "1099148658558",
-    appId: "1:1099148658558:web:ea4fed2bc5c123052bd52f",
-    measurementId: "G-E1P55TPMTL"
+    apiKey: "AIzaSyCvJL73WjnQ2Bsk_7uIZAHzR1Ry4OaW4I_4",
+    authDomain: "oqy1-cd6ae.firebaseapp.com",
+    databaseURL: "https://oqy1-cd6ae-default-rtdb.firebaseio.com",
+    projectId: "oqy1-cd6ae",
+    storageBucket: "oqy1-cd6ae.firebasestorage.app",
+    messagingSenderId: "292817891512",
+    appId: "1:292817891512:web:4e4a5f7c41f98c4f91444d",
+    measurementId: "G-RHTNJNHTFQ"
 };
 
-// Initialize Firebase
-
 const app = initializeApp(firebaseConfig);
-
-// Initialize Services
-
 const auth = getAuth(app);
-const db = getFirestore(app);
+const database = getDatabase(app);
 
-// Export Services
+export { app, auth, database };
 
-export { app, auth, db };
-
-console.log("OQY Firebase initialized successfully");
+console.log("OQY Firebase initialized (Authentication + Realtime Database)");
