@@ -13,7 +13,7 @@ import { getDatabase } from
 // Web config is public client configuration. Protect data with Realtime
 // Database Security Rules; never put service-account credentials in the site.
 const firebaseConfig = {
-    apiKey: "AIzaSyCvJL73WjnQ2Bsk_7uIZAHzR1Ry4OaW4I_4",
+    apiKey: "AIzaSyCvJL73WjnQ2Bsk_7uIZAHzR1Ry4OaW4_4",
     authDomain: "oqy1-cd6ae.firebaseapp.com",
     databaseURL: "https://oqy1-cd6ae-default-rtdb.firebaseio.com",
     projectId: "oqy1-cd6ae",
