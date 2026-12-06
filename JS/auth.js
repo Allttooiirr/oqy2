@@ -1,9 +1,8 @@
-
 "use strict";
 
-// OQY — Firebase Authentication
+// OQY — Firebase Authentication + Realtime Database profiles
 
-import { auth, db } from "./firebase.js";
+import { auth, database } from "./firebase.js";
 
 import {
     createUserWithEmailAndPassword,
@@ -13,14 +12,13 @@ import {
 } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
 
 import {
-    doc,
-    setDoc,
-    getDoc,
+    ref,
+    set,
+    get,
     serverTimestamp
-} from "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js";
+} from "https://www.gstatic.com/firebasejs/13.4.0/firebase-database.js";
 
 const OQYAuth = {
-
     mode: "login",
 
     init() {
@@ -31,13 +29,8 @@ const OQYAuth = {
 
         if (!this.authForm) return;
 
-        this.loginTab?.addEventListener("click", () => {
-            this.setMode("login");
-        });
-
-        this.registerTab?.addEventListener("click", () => {
-            this.setMode("register");
-        });
+        this.loginTab?.addEventListener("click", () => this.setMode("login"));
+        this.registerTab?.addEventListener("click", () => this.setMode("register"));
 
         this.authForm.addEventListener("submit", event => {
             event.preventDefault();
@@ -45,41 +38,27 @@ const OQYAuth = {
         });
 
         this.setMode("login");
-
-        console.log("OQY Firebase Authentication initialized");
+        console.log("OQY Authentication initialized");
     },
 
     setMode(mode) {
         if (!["login", "register"].includes(mode)) return;
-
         this.mode = mode;
-
         const isRegister = mode === "register";
 
         this.loginTab?.classList.toggle("active", !isRegister);
         this.registerTab?.classList.toggle("active", isRegister);
-
         this.loginTab?.setAttribute("aria-selected", String(!isRegister));
         this.registerTab?.setAttribute("aria-selected", String(isRegister));
 
-        if (this.nameGroup) {
-            this.nameGroup.hidden = !isRegister;
-        }
+        if (this.nameGroup) this.nameGroup.hidden = !isRegister;
 
         const nameInput = document.getElementById("name");
+        if (nameInput) nameInput.required = isRegister;
 
-        if (nameInput) {
-            nameInput.required = isRegister;
-        }
-
-        const submitButton = this.authForm.querySelector(
-            'button[type="submit"]'
-        );
-
+        const submitButton = this.authForm.querySelector('button[type="submit"]');
         if (submitButton) {
-            submitButton.textContent = isRegister
-                ? "Создать аккаунт →"
-                : "Войти →";
+            submitButton.textContent = isRegister ? "Создать аккаунт →" : "Войти →";
         }
     },
 
@@ -95,10 +74,7 @@ const OQYAuth = {
             return;
         }
 
-        const submitButton = this.authForm.querySelector(
-            'button[type="submit"]'
-        );
-
+        const submitButton = this.authForm.querySelector('button[type="submit"]');
         const originalText = submitButton?.textContent;
 
         if (submitButton) {
@@ -128,27 +104,19 @@ const OQYAuth = {
             this.showError("Имя должно содержать от 1 до 80 символов.");
             return;
         }
+        if (password.length < 8) {
+            this.showError("Пароль должен содержать минимум 8 символов.");
+            return;
+        }
 
-      if (password.length < 8) {
-    this.showError("Пароль должен содержать минимум 8 символов.");
-    return;
-}
         let result;
-
         try {
-            result = await createUserWithEmailAndPassword(
-                auth,
-                email,
-                password
-            );
+            result = await createUserWithEmailAndPassword(auth, email, password);
+            await updateProfile(result.user, { displayName: name });
 
-            await updateProfile(result.user, {
-                displayName: name
-            });
-
-            await setDoc(doc(db, "users", result.user.uid), {
+            await set(ref(database, "users/" + result.user.uid), {
                 uid: result.user.uid,
-                name: name,
+                name,
                 email: result.user.email,
                 role: "student",
                 plan: "free",
@@ -156,11 +124,7 @@ const OQYAuth = {
             });
 
             window.location.href = "student.html";
-
         } catch (error) {
-            // Не удаляем Firebase Auth-пользователя, если временно не удалось
-            // записать профиль в Firestore. Профиль можно безопасно восстановить
-            // при следующем входе.
             if (result?.user) {
                 console.error("OQY profile write failed; keeping Auth account for recovery.", error);
             }
@@ -169,21 +133,14 @@ const OQYAuth = {
     },
 
     async login(email, password) {
-        const result = await signInWithEmailAndPassword(
-            auth,
-            email,
-            password
-        );
+        const result = await signInWithEmailAndPassword(auth, email, password);
 
         try {
-            const profileRef = doc(db, "users", result.user.uid);
-            const profileSnapshot = await getDoc(profileRef);
+            const profileSnapshot = await get(ref(database, "users/" + result.user.uid));
 
             if (!profileSnapshot.exists()) {
-                // Восстановление профиля для аккаунтов, созданных до сбоя записи
-                // документа users/{uid} в Firestore.
                 const recoveredName = result.user.displayName || email.split("@")[0] || "Ученик";
-                await setDoc(profileRef, {
+                await set(ref(database, "users/" + result.user.uid), {
                     uid: result.user.uid,
                     name: recoveredName,
                     email: result.user.email,
@@ -195,58 +152,41 @@ const OQYAuth = {
                 return;
             }
 
-            const profile = profileSnapshot.data();
-
+            const profile = profileSnapshot.val() || {};
             if (profile.role === "student") {
                 window.location.href = "student.html";
                 return;
             }
 
             await signOut(auth);
-
             if (profile.role === "business") {
-                this.showError(
-                    "Business Dashboard пока находится в разработке."
-                );
+                this.showError("Business Dashboard пока находится в разработке.");
                 return;
             }
-
             if (profile.role === "admin") {
-                this.showError(
-                    "Admin Dashboard пока находится в разработке."
-                );
+                this.showError("Admin Dashboard пока находится в разработке.");
                 return;
             }
-
             this.showError("Роль аккаунта не распознана.");
-
         } catch (error) {
-
             if (auth.currentUser) {
-                try {
-                    await signOut(auth);
-                } catch (signOutError) {
-                    console.error("Sign out error:", signOutError);
-                }
+                try { await signOut(auth); }
+                catch (signOutError) { console.error("Sign out error:", signOutError); }
             }
-
             throw error;
         }
     },
 
     showError(message) {
         let errorElement = document.getElementById("authError");
-
         if (!errorElement) {
             errorElement = document.createElement("p");
             errorElement.id = "authError";
             errorElement.setAttribute("role", "alert");
             errorElement.style.color = "#dc2626";
             errorElement.style.marginTop = "12px";
-
             this.authForm.appendChild(errorElement);
         }
-
         errorElement.textContent = message;
     },
 
@@ -255,10 +195,10 @@ const OQYAuth = {
         const normalized = String(code).toLowerCase();
 
         if (normalized.includes("api-key-not-valid") || normalized.includes("invalid-api-key")) {
-            return "Firebase API-ключ недействителен. Проверьте Web API Key в настройках проекта Firebase (Project settings → General).";
+            return "Firebase API-ключ недействителен. Проверьте Web API Key в настройках проекта Firebase.";
         }
         if (normalized.includes("unauthorized-domain")) {
-            return "Домен сайта не разрешён в Firebase. Добавьте домен OQY в Authentication → Settings → Authorized domains.";
+            return "Домен сайта не разрешён. Добавьте домен OQY в Authentication → Settings → Authorized domains.";
         }
         if (normalized.includes("operation-not-allowed")) {
             return "В Firebase не включён вход по Email/Password. Включите его в Authentication → Sign-in method.";
@@ -268,18 +208,15 @@ const OQYAuth = {
         if (normalized.includes("weak-password")) return "Слишком простой пароль.";
         if (normalized.includes("invalid-credential") || normalized.includes("user-not-found") || normalized.includes("wrong-password")) return "Неверный email или пароль.";
         if (normalized.includes("network-request-failed")) return "Проверьте подключение к интернету.";
-        if (normalized.includes("permission-denied")) return "Firebase отклонил доступ к Firestore. Проверьте правила безопасности базы данных.";
-        if (normalized.includes("unavailable")) return "Firebase временно недоступен. Попробуйте позже.";
+        if (normalized.includes("permission-denied") || normalized.includes("database/permission-denied")) {
+            return "Realtime Database отклонила доступ. Проверьте Rules и URL базы данных.";
+        }
+        if (normalized.includes("unavailable") || normalized.includes("network-error")) return "Firebase временно недоступен. Попробуйте позже.";
 
         return code
             ? "Ошибка Firebase: " + code + ". Проверьте настройки проекта и консоль браузера."
             : "Не удалось выполнить действие. Откройте консоль браузера (F12) и проверьте ошибку Firebase.";
-
     }
-
 };
 
-document.addEventListener("DOMContentLoaded", () => {
-    OQYAuth.init();
-});
-
+document.addEventListener("DOMContentLoaded", () => OQYAuth.init());
