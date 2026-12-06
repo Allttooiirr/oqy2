@@ -9,7 +9,6 @@ import {
     createUserWithEmailAndPassword,
     signInWithEmailAndPassword,
     updateProfile,
-    deleteUser,
     signOut
 } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
 
@@ -115,7 +114,7 @@ const OQYAuth = {
             }
         } catch (error) {
             console.error("OQY Authentication error:", error);
-            this.showError(this.getErrorMessage(error.code));
+            this.showError(this.getErrorMessage(error));
         } finally {
             if (submitButton) {
                 submitButton.disabled = false;
@@ -159,21 +158,12 @@ const OQYAuth = {
             window.location.href = "student.html";
 
         } catch (error) {
-
+            // Не удаляем Firebase Auth-пользователя, если временно не удалось
+            // записать профиль в Firestore. Профиль можно безопасно восстановить
+            // при следующем входе.
             if (result?.user) {
-                try {
-                    await deleteUser(result.user);
-                } catch (cleanupError) {
-                    console.error("Account cleanup error:", cleanupError);
-
-                    try {
-                        await signOut(auth);
-                    } catch (signOutError) {
-                        console.error("Sign out error:", signOutError);
-                    }
-                }
+                console.error("OQY profile write failed; keeping Auth account for recovery.", error);
             }
-
             throw error;
         }
     },
@@ -190,12 +180,18 @@ const OQYAuth = {
             const profileSnapshot = await getDoc(profileRef);
 
             if (!profileSnapshot.exists()) {
-                await signOut(auth);
-
-                this.showError(
-                    "Профиль не найден. Обратитесь в поддержку OQY."
-                );
-
+                // Восстановление профиля для аккаунтов, созданных до сбоя записи
+                // документа users/{uid} в Firestore.
+                const recoveredName = result.user.displayName || email.split("@")[0] || "Ученик";
+                await setDoc(profileRef, {
+                    uid: result.user.uid,
+                    name: recoveredName,
+                    email: result.user.email,
+                    role: "student",
+                    plan: "free",
+                    createdAt: serverTimestamp()
+                });
+                window.location.href = "student.html";
                 return;
             }
 
@@ -254,20 +250,31 @@ const OQYAuth = {
         errorElement.textContent = message;
     },
 
-    getErrorMessage(code) {
-        const errors = {
-            "auth/email-already-in-use": "Этот email уже зарегистрирован.",
-            "auth/invalid-email": "Некорректный email.",
-            "auth/weak-password": "Слишком простой пароль.",
-            "auth/invalid-credential": "Неверный email или пароль.",
-            "auth/user-not-found": "Аккаунт не найден.",
-            "auth/wrong-password": "Неверный пароль.",
-            "auth/network-request-failed": "Проверьте подключение к интернету.",
-            "permission-denied": "Нет доступа к базе данных.",
-            "unavailable": "Сервер временно недоступен."
-        };
+    getErrorMessage(error) {
+        const code = typeof error === "string" ? error : (error?.code || "");
+        const normalized = String(code).toLowerCase();
 
-        return errors[code] || "Произошла ошибка. Попробуйте ещё раз.";
+        if (normalized.includes("api-key-not-valid") || normalized.includes("invalid-api-key")) {
+            return "Firebase API-ключ недействителен. Проверьте Web API Key в настройках проекта Firebase (Project settings → General).";
+        }
+        if (normalized.includes("unauthorized-domain")) {
+            return "Домен сайта не разрешён в Firebase. Добавьте домен OQY в Authentication → Settings → Authorized domains.";
+        }
+        if (normalized.includes("operation-not-allowed")) {
+            return "В Firebase не включён вход по Email/Password. Включите его в Authentication → Sign-in method.";
+        }
+        if (normalized.includes("email-already-in-use")) return "Этот email уже зарегистрирован.";
+        if (normalized.includes("invalid-email")) return "Некорректный email.";
+        if (normalized.includes("weak-password")) return "Слишком простой пароль.";
+        if (normalized.includes("invalid-credential") || normalized.includes("user-not-found") || normalized.includes("wrong-password")) return "Неверный email или пароль.";
+        if (normalized.includes("network-request-failed")) return "Проверьте подключение к интернету.";
+        if (normalized.includes("permission-denied")) return "Firebase отклонил доступ к Firestore. Проверьте правила безопасности базы данных.";
+        if (normalized.includes("unavailable")) return "Firebase временно недоступен. Попробуйте позже.";
+
+        return code
+            ? "Ошибка Firebase: " + code + ". Проверьте настройки проекта и консоль браузера."
+            : "Не удалось выполнить действие. Откройте консоль браузера (F12) и проверьте ошибку Firebase.";
+
     }
 
 };
