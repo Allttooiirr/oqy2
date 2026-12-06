@@ -6,3 +6,12 @@
 @media(max-width:850px){.cd-hero-inner{grid-template-columns:1fr}.cd-orbit-stage{height:300px;margin-top:28px}.cd-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cd-hero{padding:70px 0}.cd-filter{grid-template-columns:1fr 1fr}.cd-search{grid-column:1/-1}}
 @media(max-width:580px){.cd-wrap{width:calc(100% - 30px)}.cd-nav{height:65px}.cd-nav nav{gap:13px;font-size:11px}.cd-logo{font-size:28px}.cd-hero{padding:55px 0 45px}.cd-hero h1{font-size:44px;letter-spacing:-3px}.cd-hero p{font-size:14px}.cd-orbit-stage{height:245px;transform:scale(.85);margin:-2px -25px}.cd-glass-sphere{width:190px;height:190px}.cd-orbit{width:300px}.cd-catalog{padding:60px 0}.cd-section-head{align-items:start;flex-direction:column}.cd-section-head h2{font-size:35px}.cd-filter{grid-template-columns:1fr;padding:13px}.cd-search{grid-column:auto}.cd-grid{grid-template-columns:1fr}.cd-card{min-height:215px}.cd-footer{height:auto;padding:18px 0}.cd-footer>div{align-items:flex-start;gap:10px;flex-direction:column}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Directory contact details */
+.cd-contacts{display:grid;gap:7px;margin:16px 0 4px;padding-top:13px;border-top:1px solid rgba(30,45,75,.09);font-size:12px;line-height:1.55;color:#536078;overflow-wrap:anywhere}
+.cd-contact-row b{color:#17233b;font-weight:700}
+.cd-contact-link{color:#3459a5;text-decoration:none}
+.cd-contact-link:hover{text-decoration:underline}
+.cd-source{margin-top:13px}
+.cd-card .cd-actions{flex-wrap:wrap}
+@media(max-width:600px){.cd-contacts{font-size:11px}}
