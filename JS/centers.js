@@ -30,6 +30,7 @@ document.addEventListener("DOMContentLoaded", async () => {
  grid.addEventListener("click",async event=>{
   const button=event.target.closest("[data-favorite-id]");
   if(!button)return;
+  await auth.authStateReady();
   const user=auth.currentUser;
   if(!user){window.location.href="login.html";return;}
   button.disabled=true;
