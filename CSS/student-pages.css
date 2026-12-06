@@ -30,3 +30,19 @@
 .uni-pagination button:disabled{opacity:.4;cursor:not-allowed}
 @media(max-width:1050px){.uni-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.uni-filters{grid-template-columns:1fr}.uni-grid{grid-template-columns:1fr}.uni-description{min-height:0}.uni-catalog-panel{padding:16px}}
+
+/* Unified student profile */
+.sp-profile-form{display:grid;gap:18px}
+.sp-profile-section-head{margin-bottom:20px}
+.sp-profile-section-head h2{margin:8px 0 5px}
+.sp-profile-section-head p{margin:0}
+.sp-profile-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.sp-profile-grid label{display:grid;gap:7px;font-size:13px;font-weight:700;color:#344054}
+.sp-profile-grid input,.sp-profile-grid select{width:100%;min-width:0;padding:12px 13px;border:1px solid #dce2ec;border-radius:9px;background:#fff;color:#172033;font:inherit;font-size:13px}
+.sp-profile-grid input:focus,.sp-profile-grid select:focus{outline:2px solid #cbd6ff;border-color:#4169e1}
+.sp-profile-grid input:disabled{background:#f2f4f7;color:#7b879a}
+.sp-profile-wide{grid-column:1/-1}
+.sp-profile-save{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 22px;background:#fff;border:1px solid #e7ebf3;border-radius:16px}
+.sp-profile-save .sp-note{margin:0}
+.sp-profile-save button:disabled{opacity:.65;cursor:wait}
+@media(max-width:650px){.sp-profile-grid{grid-template-columns:1fr}.sp-profile-wide{grid-column:auto}.sp-profile-save{align-items:stretch;flex-direction:column}.sp-profile-save button{width:100%}}
