@@ -15,3 +15,8 @@
 .cd-source{margin-top:13px}
 .cd-card .cd-actions{flex-wrap:wrap}
 @media(max-width:600px){.cd-contacts{font-size:11px}}
+
+/* Saved-center action */
+.cd-favorite{display:inline-flex;align-items:center;justify-content:center;border:1px solid #d9e1f2;background:#f5f7ff;color:#3459a5;border-radius:9px;padding:9px 12px;font:600 12px inherit;cursor:pointer;margin-top:9px}
+.cd-favorite:hover{background:#eaf0ff;border-color:#b8c8f0}
+.cd-favorite:disabled{opacity:.65;cursor:wait}

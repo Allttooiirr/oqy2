@@ -1,4 +1,6 @@
 "use strict";
+import { auth, database } from "./firebase.js";
+import { ref, get, set } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-database.js";
 document.addEventListener("DOMContentLoaded", async () => {
  const grid=document.getElementById("centersGrid");
  if(!grid)return;
@@ -21,8 +23,25 @@ document.addEventListener("DOMContentLoaded", async () => {
    const contacts=(x.phones&&x.phones.length?'<div class="cd-contact-row"><b>Телефон:</b> '+x.phones.map(phoneLink).join(" · ")+'</div>':"")+(x.address?'<div class="cd-contact-row"><b>Адрес:</b> '+esc(x.address)+'</div>':"")+(x.email?'<div class="cd-contact-row"><b>Email:</b> <a class="cd-contact-link" href="mailto:'+esc(x.email)+'">'+esc(x.email)+'</a></div>':"");
    const links=(x.website?'<a class="cd-action" href="'+esc(x.website)+'" target="_blank" rel="noopener noreferrer">Сайт ↗</a>':"")+(x.instagram?'<a class="cd-action alt" href="https://www.instagram.com/'+esc(x.instagram.replace(/^@/,""))+'/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>':"")+(x.whatsapp?'<a class="cd-action alt" href="'+esc(x.whatsapp)+'" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>':"");
    const source=x.source?'<div class="cd-source">Источник: <a href="'+esc(x.source)+'" target="_blank" rel="noopener noreferrer">проверить ↗</a></div>':'<div class="cd-source">Данные предоставлены для каталога · требуют проверки</div>';
-   return '<article class="cd-card"><div class="cd-card-top"><span class="cd-city">'+esc(places.join(" · "))+'</span><span class="cd-badge">'+esc(x.badge)+'</span></div><h3>'+esc(x.name)+'</h3><p class="cd-kind">'+esc(x.kind)+'</p><div class="cd-tags">'+x.tracks.map(t=>'<span class="cd-tag">'+esc(t)+'</span>').join("")+'</div>'+(contacts?'<div class="cd-contacts">'+contacts+'</div>':"")+'<div class="cd-actions">'+links+'</div>'+source+'</article>';
+   return '<article class="cd-card"><div class="cd-card-top"><span class="cd-city">'+esc(places.join(" · "))+'</span><span class="cd-badge">'+esc(x.badge)+'</span></div><h3>'+esc(x.name)+'</h3><p class="cd-kind">'+esc(x.kind)+'</p><div class="cd-tags">'+x.tracks.map(t=>'<span class="cd-tag">'+esc(t)+'</span>').join("")+'</div>'+(contacts?'<div class="cd-contacts">'+contacts+'</div>':"")+'<div class="cd-actions">'+links+'</div><button class="cd-action cd-favorite" type="button" data-favorite-id="'+esc(x.id)+'" data-favorite-name="'+esc(x.name)+'" data-favorite-url="'+esc(x.website||"")+'">☆ В избранное</button>'+source+'</article>';
   }).join("");
  }
- [city,track].forEach(el=>el.addEventListener("change",render));search.addEventListener("input",render);render();
+ [city,track].forEach(el=>el.addEventListener("change",render));search.addEventListener("input",render);
+ grid.addEventListener("click",async event=>{
+  const button=event.target.closest("[data-favorite-id]");
+  if(!button)return;
+  await auth.authStateReady();
+  const user=auth.currentUser;
+  if(!user){window.location.href="login.html";return;}
+  button.disabled=true;
+  try{
+   const itemRef=ref(database,"favorites/"+user.uid+"/"+button.dataset.favoriteId);
+   const existing=await get(itemRef);
+   if(existing.exists()){button.textContent="✓ Уже в избранном";return;}
+   await set(itemRef,{title:button.dataset.favoriteName,url:button.dataset.favoriteUrl,centerId:button.dataset.favoriteId,createdAt:Date.now()});
+   button.textContent="✓ Сохранено";
+  }catch(error){console.error("Favorite save failed",error);button.textContent="Ошибка сохранения";}
+  finally{button.disabled=false;}
+ });
+ render();
 });
