@@ -1,0 +1,27 @@
+#oqy-ai-root{font-family:"DM Sans",Arial,sans-serif;position:fixed;z-index:9999;right:24px;bottom:24px;color:#172033}
+.oqy-ai-launcher{display:flex;align-items:center;gap:10px;border:0;border-radius:999px;padding:13px 19px;background:#263eae;color:#fff;font:700 14px inherit;box-shadow:0 12px 34px #263eae40;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.oqy-ai-launcher:hover{transform:translateY(-2px);box-shadow:0 16px 38px #263eae55}
+.oqy-ai-launcher-mark{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#ffffff24;font-size:17px}
+.oqy-ai-panel{width:min(390px,calc(100vw - 28px));height:min(640px,calc(100dvh - 40px));display:flex;flex-direction:column;overflow:hidden;background:#fff;border:1px solid #e7ebf3;border-radius:22px;box-shadow:0 24px 80px #17203330}
+.oqy-ai-panel[hidden],.oqy-ai-launcher[hidden]{display:none}
+.oqy-ai-header{display:flex;align-items:center;justify-content:space-between;padding:17px 19px;background:#263eae;color:#fff}
+.oqy-ai-brand{display:flex;align-items:center;gap:11px}.oqy-ai-brand-icon{display:grid;place-items:center;width:35px;height:35px;border-radius:12px;background:#ffffff20;font-size:20px}
+.oqy-ai-brand strong,.oqy-ai-brand small{display:block}.oqy-ai-brand strong{font-size:14px}.oqy-ai-brand small{font-size:10px;color:#d6defe;margin-top:3px}
+.oqy-ai-close{border:0;background:transparent;color:#fff;font-size:27px;line-height:1;cursor:pointer}
+.oqy-ai-mode-wrap{padding:13px 17px 0}.oqy-ai-mode-wrap label{display:block;margin-bottom:6px;color:#78849a;font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.oqy-ai-mode-wrap select{width:100%;padding:10px 12px;border:1px solid #e3e8f1;border-radius:10px;background:#f8faff;color:#172033;font:600 13px inherit;outline:none}
+.oqy-ai-intro{padding:17px 19px 11px}.oqy-ai-eyebrow{color:#4169e1;font-size:9px;font-weight:800;letter-spacing:.12em}.oqy-ai-intro h3{margin:6px 0;font-size:20px;letter-spacing:-.03em}.oqy-ai-intro p{margin:0;color:#7c879a;font-size:11px;line-height:1.5}
+.oqy-ai-messages{flex:1;min-height:90px;overflow:auto;padding:10px 16px 14px;background:#f7f9fd}
+.oqy-ai-message{max-width:91%;margin:7px 0;padding:11px 13px;border-radius:14px;font-size:12px;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere}
+.oqy-ai-message.is-assistant{margin-right:auto;background:#fff;border:1px solid #e9edf4;border-bottom-left-radius:5px}
+.oqy-ai-message.is-user{margin-left:auto;background:#eaf0ff;color:#243d9b;border-bottom-right-radius:5px}
+.oqy-ai-suggestions{display:flex;gap:7px;overflow-x:auto;padding:10px 14px 2px}
+.oqy-ai-suggestions[hidden]{display:none}
+.oqy-ai-suggestions button{flex:0 0 auto;border:1px solid #e2e8f4;border-radius:999px;padding:7px 10px;background:#fff;color:#53617a;font:600 10px inherit;cursor:pointer}
+.oqy-ai-form{display:flex;align-items:flex-end;gap:9px;padding:12px 14px 8px;border-top:1px solid #edf0f5}
+.oqy-ai-form textarea{flex:1;resize:none;max-height:90px;padding:11px 12px;border:1px solid #e2e7f0;border-radius:12px;outline:none;font:12px/1.5 inherit;color:#172033}
+.oqy-ai-form textarea:focus{border-color:#8ca3f5;box-shadow:0 0 0 3px #4169e114}
+.oqy-ai-form>button{width:38px;height:38px;flex:0 0 38px;border:0;border-radius:12px;background:#4169e1;color:#fff;font-size:21px;cursor:pointer}
+.oqy-ai-form>button:disabled{opacity:.45;cursor:wait}
+.oqy-ai-footnote{padding:0 15px 12px;color:#9aa3b2;font-size:9px;line-height:1.4}
+@media(max-width:600px){#oqy-ai-root{right:12px;bottom:12px}.oqy-ai-panel{height:min(650px,calc(100dvh - 24px));width:calc(100vw - 24px);border-radius:18px}.oqy-ai-launcher{padding:12px 15px}}
