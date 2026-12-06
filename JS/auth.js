@@ -157,6 +157,10 @@ const OQYAuth = {
                 window.location.href = "student.html";
                 return;
             }
+            if (profile.role === "admin") {
+                window.location.href = "admin.html";
+                return;
+            }
 
             await signOut(auth);
             if (profile.role === "business") {
