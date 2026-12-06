@@ -12,7 +12,7 @@ const pageTitles = {
   favorites:"Избранное", applications:"Мои заявки", profile:"Мой профиль"
 };
 const esc = value => String(value ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const link = (url,label) => '<a class="sp-link" href="'+url+'" target="_blank" rel="noopener noreferrer">'+label+' ↗</a>';
+const link = (url,label) => { let safe="#"; try { const parsed=new URL(url,window.location.origin); if(["http:","https:"].includes(parsed.protocol)) safe=parsed.href; } catch {} return '<a class="sp-link" href="'+esc(safe)+'" target="_blank" rel="noopener noreferrer">'+label+' ↗</a>'; };
 const cards = items => '<div class="sp-grid">'+items.map(x=>'<article class="sp-card"><span class="sp-tag">'+esc(x.tag)+'</span><h3>'+esc(x.title)+'</h3><p>'+esc(x.text)+'</p>'+(x.url?link(x.url,x.label||"Официальный сайт"):"")+'</article>').join("")+'</div>';
 
 function renderStatic() {
@@ -67,6 +67,7 @@ function renderStatic() {
  };
  root.innerHTML = '<div class="sp-top"><a href="student.html">← Личный кабинет</a><span>OQY · STUDENT</span></div><h1 class="sp-page-title">'+pageTitles[page]+'</h1>'+(data[page]?data[page]():'<p>Страница не найдена.</p>');
 }
+renderStatic();
 function renderRows(container, values, type, uid) {
  if (!values.length) { container.innerHTML='<p class="sp-empty">Пока здесь пусто. Добавь первую запись с помощью формы выше.</p>'; return; }
  container.innerHTML=values.map(([id,v])=>'<article class="sp-row"><div><strong>'+esc(v.title||"Без названия")+'</strong><p>'+esc(v.note||v.type||"")+'</p>'+(v.url?link(v.url,"Открыть ссылку"):"")+'<small>'+esc(v.createdAt?new Date(v.createdAt).toLocaleDateString("ru-RU"):"")+'</small></div><button class="sp-remove" data-id="'+esc(id)+'" type="button">Удалить</button></article>').join("");
