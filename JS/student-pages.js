@@ -17,7 +17,7 @@ const cards = items => '<div class="sp-grid">'+items.map(x=>'<article class="sp-
 
 function renderStatic() {
  const data = {
- premium: () => '<section class="sp-hero"><span class="sp-eyebrow">OQY MEMBERSHIP</span><h1>Больше инструментов для твоего образовательного пути.</h1><p>Premium-концепция OQY: расширенные рекомендации, персональные планы и удобное отслеживание целей.</p><span class="sp-status">Тарифы и оплата пока не подключены</span></section>'+cards([
+ premium: () => '<section class="sp-hero"><span class="sp-eyebrow">OQY OPEN ACCESS</span><h1>Все возможности OQY доступны бесплатно.</h1><p>Для учеников нет платных тарифов и ограничений доступа. Пользуйся каталогами, подготовкой, грантами и инструментами платформы без оплаты.</p><span class="sp-status">Бесплатный доступ для каждого ученика</span></section>'+cards([
  {tag:"01 · ПЛАНИРОВАНИЕ",title:"Персональный план",text:"Структурируй подготовку, цели и сроки в одном месте."},
  {tag:"02 · ПОСТУПЛЕНИЕ",title:"Подбор возможностей",text:"Собирай университеты и программы, сравнивай требования."},
  {tag:"03 · ПРОГРЕСС",title:"Единая картина",text:"Отслеживай экзамены, заявки и важные этапы."}
