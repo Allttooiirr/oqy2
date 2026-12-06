@@ -1,6 +1,6 @@
 "use strict";
 import { auth, database } from "./firebase.js";
-import { onAuthStateChanged, signOut, updateProfile } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
+import { onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
 import { ref, get, set, update, remove, push, serverTimestamp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-database.js";
 
 const page = document.body.dataset.page;
@@ -78,9 +78,12 @@ onAuthStateChanged(auth, async user => {
   if(!snap.exists()||snap.val().role!=="student"){await signOut(auth);window.location.replace("login.html");return;}
   const profile=snap.val()||{};
   const name=profile.name||user.displayName||"Ученик";
-  document.getElementById("accountName").textContent=name;
-  document.getElementById("accountInitial").textContent=name.charAt(0).toUpperCase();
-  document.getElementById("accountPlan").textContent=profile.plan==="premium"?"Premium":"Free";
+  const accountName=document.getElementById("accountName");
+  const accountInitial=document.getElementById("accountInitial");
+  const accountPlan=document.getElementById("accountPlan");
+  if(accountName) accountName.textContent=name;
+  if(accountInitial) accountInitial.textContent=name.charAt(0).toUpperCase();
+  if(accountPlan) accountPlan.textContent=profile.plan==="premium"?"Premium":"Free";
   root.hidden=false;
   if(page==="universities") initUniversityCatalog();
   if(page==="profile"){
@@ -101,10 +104,11 @@ onAuthStateChanged(auth, async user => {
     button.disabled=true;button.textContent="Сохраняем…";message.textContent="";
     try{
      await update(ref(database,"users/"+user.uid),values);
-     await updateProfile(user,{displayName:values.name});
      message.textContent="Профиль успешно сохранён. OQY сможет использовать эти данные для персональных рекомендаций.";
-     document.getElementById("accountName").textContent=values.name;
-     document.getElementById("accountInitial").textContent=values.name.charAt(0).toUpperCase();
+     const accountName=document.getElementById("accountName");
+     const accountInitial=document.getElementById("accountInitial");
+     if(accountName) accountName.textContent=values.name;
+     if(accountInitial) accountInitial.textContent=values.name.charAt(0).toUpperCase();
     }catch(error){console.error("Profile save failed",error);message.textContent="Не удалось сохранить изменения. Проверь подключение и попробуй ещё раз.";}
     finally{button.disabled=false;button.textContent="Сохранить профиль";}
    });
