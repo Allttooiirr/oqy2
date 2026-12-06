@@ -49,7 +49,7 @@ function renderApplications() {
   const entries = Object.entries(applications).sort((a,b)=>(b[1].createdAt||0)-(a[1].createdAt||0))
     .filter(([,v]) => filter.value === "all" || (v.status || "pending") === filter.value);
   if (!entries.length) { list.innerHTML = '<div class="adm-empty">Заявок с таким статусом пока нет.</div>'; return; }
-  list.innerHTML = entries.map(([id,v]) => '<article class="adm-card" data-id="'+esc(id)+'"><div class="adm-card-head"><div><h3>'+esc(v.centerName)+'</h3><div class="adm-meta">'+esc(v.city)+' · '+esc(v.plan)+' · '+dateText(v.createdAt)+'</div></div><span class="adm-status '+esc(v.status||"pending")+'">'+(statusText[v.status||"pending"]||"Ожидает")+'</span></div><div class="adm-details"><div><b>Контакт:</b> '+esc(v.contactName)+'</div><div><b>Телефон:</b> '+esc(v.phone)+'</div><div><b>Email:</b> '+esc(v.email||"—")+'</div><div><b>Сайт:</b> '+esc(v.link||"—")+'</div><div><b>Тариф:</b> '+esc(v.plan)+'</div><div><b>Описание:</b> '+esc(v.description||"—")+'</div></div><div class="adm-actions"><select data-status aria-label="Статус заявки"><option value="pending" '+((v.status||"pending")==="pending"?"selected":"")+'>Ожидает</option><option value="approved" '+(v.status==="approved"?"selected":"")+'>Одобрить</option><option value="rejected" '+(v.status==="rejected"?"selected":"")+'>Отклонить</option></select><button type="button" data-save>Сохранить статус</button><button type="button" data-activate>Создать размещение</button></div></article>').join("");
+  list.innerHTML = entries.map(([id,v]) => '<article class="adm-card" data-id="'+esc(id)+'"><div class="adm-card-head"><div><h3>'+esc(v.centerName)+'</h3><div class="adm-meta">'+esc(v.city)+' · '+esc(v.plan)+' · '+dateText(v.createdAt)+'</div></div><span class="adm-status '+esc(v.status||"pending")+'">'+(statusText[v.status||"pending"]||"Ожидает")+'</span></div><div class="adm-details"><div><b>Контакт:</b> '+esc(v.contactName)+'</div><div><b>Телефон:</b> '+esc(v.phone)+'</div><div><b>Email:</b> '+esc(v.email||"—")+'</div><div><b>Сайт:</b> '+esc(v.link||"—")+'</div><div><b>Тариф:</b> '+esc(v.plan)+'</div><div><b>Описание:</b> '+esc(v.description||"—")+'</div></div><div class="adm-actions"><select data-status aria-label="Статус заявки"><option value="pending" '+((v.status||"pending")==="pending"?"selected":"")+'>Ожидает</option><option value="approved" '+(v.status==="approved"?"selected":"")+'>Одобрить</option><option value="rejected" '+(v.status==="rejected"?"selected":"")+'>Отклонить</option></select><button type="button" data-save>Сохранить статус</button><button type="button" data-activate>Подтвердить оплату и активировать</button></div></article>').join("");
   list.querySelectorAll(".adm-card").forEach(card => {
     const id = card.dataset.id;
     card.querySelector("[data-save]").addEventListener("click", async () => {
@@ -59,6 +59,7 @@ function renderApplications() {
     });
     card.querySelector("[data-activate]").addEventListener("click", async () => {
       const v = applications[id];
+      if (!confirm("Подтверждаешь, что оплата от центра действительно поступила?")) return;
       const start = Date.now(), end = start + 30*24*60*60*1000;
       await set(ref(database, "centerSubscriptions/" + id), {
         applicationId:id, centerName:v.centerName, city:v.city, phone:v.phone,
