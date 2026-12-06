@@ -95,9 +95,9 @@ onAuthStateChanged(auth, async user => {
     const values={};
     profileFields.forEach(key=>{values[key]=String(f.elements[key]?.value||"").trim();});
     if(!values.name){message.textContent="Укажи имя, чтобы сохранить профиль.";return;}
-    if(values.ieltsScore&&!/^(0|[1-8](\\.0|\\.5)?|9(\\.0)?)$/.test(values.ieltsScore)){message.textContent="Проверь формат IELTS: например, 6.5.";return;}
-    if(values.satScore&&(!/^\\d{3,4}$/.test(values.satScore)||Number(values.satScore)>1600)){message.textContent="Проверь результат SAT (до 1600).";return;}
-    if(values.entScore&&(!/^\\d{1,3}$/.test(values.entScore)||Number(values.entScore)>140)){message.textContent="Проверь результат ЕНТ.";return;}
+    if(values.ieltsScore&&!/^(0|[1-8](\.0|\.5)?|9(\.0)?)$/.test(values.ieltsScore)){message.textContent="Проверь формат IELTS: например, 6.5.";return;}
+    if(values.satScore&&(!/^\d{3,4}$/.test(values.satScore)||Number(values.satScore)>1600)){message.textContent="Проверь результат SAT (до 1600).";return;}
+    if(values.entScore&&(!/^\d{1,3}$/.test(values.entScore)||Number(values.entScore)>140)){message.textContent="Проверь результат ЕНТ.";return;}
     button.disabled=true;button.textContent="Сохраняем…";message.textContent="";
     try{
      await update(ref(database,"users/"+user.uid),values);
