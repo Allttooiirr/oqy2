@@ -67,7 +67,7 @@ const prefetchedPages = new Set();
 function prefetchStudentPage(anchor) {
  try {
   const url = new URL(anchor.href, window.location.href);
-  if (url.origin !== window.location.origin || !/\\.html$/i.test(url.pathname) || url.pathname === window.location.pathname || prefetchedPages.has(url.href)) return;
+  if (url.origin !== window.location.origin || !/\.html$/i.test(url.pathname) || url.pathname === window.location.pathname || prefetchedPages.has(url.href)) return;
   prefetchedPages.add(url.href);
   const hint = document.createElement("link");
   hint.rel = "prefetch";
