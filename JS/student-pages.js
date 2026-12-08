@@ -62,6 +62,10 @@ const examDetails={
  nis:'<section class="sp-panel"><h2>Структура отбора в 7 класс NIS · 2027–2028</h2><p>По информационному буклету NIS конкурсное тестирование проходит в течение двух дней.</p><div class="sp-grid"><article class="sp-card"><h3>День 1 · 120 минут</h3><p>Математика — 40 заданий; количественные характеристики — 60; естествознание — 20.</p></article><article class="sp-card"><h3>День 2 · 120 минут</h3><p>Языковой тест: русский, казахский и английский языки — по 20 заданий.</p></article></div><p>Эти сведения относятся к указанному набору в 7 класс на 2027–2028 год. Для других классов и лет формат может отличаться.</p><p><a class="sp-link" href="https://www.nis.edu.kz/storage/files/01M59XF33AGWBKB83F4HR4YDPA.pdf" target="_blank" rel="noopener noreferrer">Официальная памятка NIS ↗</a></p></section>'
 };
 if(examDetails[page])root.insertAdjacentHTML("beforeend",examDetails[page]);
+if(["sat","ielts","ent","nis","rfmsh","bil"].includes(page)){
+ const goalPanel='<section class="sp-panel sp-exam-goal"><span class="sp-eyebrow">PERSONAL STUDY PLAN</span><h2>Моя цель по этому экзамену</h2><p>Запиши текущий уровень, желаемый результат и удобную частоту занятий. OQY сохранит цель в твоём аккаунте.</p><form id="examGoalForm" class="sp-form"><label>Текущий уровень / результат<input name="current" maxlength="80" placeholder="Например, пробный результат или уровень"></label><label>Целевой результат<input name="target" maxlength="80" placeholder="К чему хочешь прийти"></label><label>Удобные занятия в неделю<select name="days"><option value="1">1 день</option><option value="2">2 дня</option><option value="3" selected>3 дня</option><option value="4">4 дня</option><option value="5">5 дней</option></select></label><label>Главная тема для улучшения<input name="focus" maxlength="120" placeholder="Например, алгебра или speaking"></label><button class="sp-button" type="submit">Сохранить цель</button></form><p id="examGoalMessage" class="sp-note" aria-live="polite"></p></section>';
+ root.insertAdjacentHTML("beforeend",goalPanel);
+}
 
 if (["sat","ielts","ent","nis","rfmsh","bil"].includes(page)) {
  const trackMap={sat:["SAT"],ielts:["IELTS"],ent:["ЕНТ"],nis:["НИШ"],rfmsh:["РФМШ"],bil:["БИЛ"]};
@@ -150,6 +154,7 @@ async function hydrateStudentPage(user, run) {
 
   const profile = snap.val() || {};
   const name = profile.name || user.displayName || "Ученик";
+  if(["sat","ielts","ent","nis","rfmsh","bil"].includes(page)) await initPreparationGoal(user);
 
   if (page === "university") await initUniversityDetail(user);
 
@@ -256,6 +261,26 @@ document.getElementById("logoutButton")?.addEventListener("click", async () => {
  await signOut(auth);
  window.location.replace("login.html");
 });
+
+
+async function initPreparationGoal(user){
+ const form=document.getElementById("examGoalForm");if(!form)return;
+ const target=ref(database,"studentGoals/"+user.uid+"/"+page);
+ try{
+  const snap=await get(target);
+  if(snap.exists()){
+   const value=snap.val()||{};
+   for(const key of ["current","target","days","focus"])if(form.elements[key]&&value[key]!=null)form.elements[key].value=String(value[key]);
+  }
+ }catch(error){console.warn("Preparation goal load failed",error);}
+ form.addEventListener("submit",async event=>{
+  event.preventDefault();
+  const values={current:form.elements.current.value.trim(),target:form.elements.target.value.trim(),days:Number(form.elements.days.value),focus:form.elements.focus.value.trim(),updatedAt:Date.now()};
+  const message=document.getElementById("examGoalMessage");
+  try{await set(target,values);message.textContent="Цель сохранена. Возвращайся к ней и обновляй уровень по мере подготовки.";}
+  catch(error){console.error("Preparation goal save failed",error);message.textContent="Не удалось сохранить цель. Проверь подключение к аккаунту.";}
+ });
+}
 
 async function initPreparationCenters(tracks){
  const grid=document.getElementById("prepCenterGrid"),city=document.getElementById("prepCenterCity");
