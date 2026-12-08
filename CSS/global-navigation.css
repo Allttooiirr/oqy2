@@ -15,3 +15,12 @@
 body.oqy-menu-open{overflow:hidden}
 @media(max-width:850px){#oqy-global-menu{display:block}}
 @media(prefers-reduced-motion:reduce){.oqy-menu-drawer,.oqy-menu-backdrop{transition:none}}
+
+
+.oqy-menu-search-label{display:grid;gap:7px;margin:0 0 10px;color:#667085;font:700 11px "DM Sans",sans-serif}
+.oqy-menu-search-label input{width:100%;min-width:0;padding:11px 12px;border:1px solid #e0e6f0;border-radius:10px;background:#f8faff;font:400 13px "DM Sans",sans-serif;outline:none}
+.oqy-menu-search-label input:focus{border-color:#8ca3f5;box-shadow:0 0 0 3px #4169e114}
+.oqy-menu-search-results{display:grid;gap:4px;margin-bottom:12px}
+.oqy-menu-search-results>a{display:grid;gap:3px;padding:9px 10px;border-radius:9px;background:#f7f9fd;color:#344054;text-decoration:none}
+.oqy-menu-search-results>a strong{font-size:12px}
+.oqy-menu-search-results>a small,.oqy-menu-search-results>p{font-size:10px;color:#7b879a}
