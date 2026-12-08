@@ -52,6 +52,10 @@ const OQYAuth = {
         this.registerTab?.setAttribute("aria-selected", String(isRegister));
 
         if (this.nameGroup) this.nameGroup.hidden = !isRegister;
+        const termsGroup = document.getElementById("termsConsentGroup");
+        const termsCheckbox = document.getElementById("termsConsent");
+        if (termsGroup) termsGroup.hidden = !isRegister;
+        if (termsCheckbox) termsCheckbox.required = isRegister;
 
         const nameInput = document.getElementById("name");
         if (nameInput) nameInput.required = isRegister;
@@ -102,6 +106,10 @@ const OQYAuth = {
     async register(email, password, name) {
         if (!name || name.length > 80) {
             this.showError("Имя должно содержать от 1 до 80 символов.");
+            return;
+        }
+        if (!document.getElementById("termsConsent")?.checked) {
+            this.showError("Для регистрации необходимо принять Условия использования OQY.");
             return;
         }
         if (password.length < 8) {
