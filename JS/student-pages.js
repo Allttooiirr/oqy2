@@ -1,6 +1,6 @@
 "use strict";
 
-const page = document.body.dataset.page;
+let page = document.body.dataset.page;
 const root = document.getElementById("pageContent");
 const pageTitles = {
   premium:"OQY Premium", sat:"Подготовка к SAT", ielts:"Подготовка к IELTS",
@@ -58,6 +58,47 @@ function renderStatic() {
  root.innerHTML = '<div class="sp-top"><a href="student.html">← Личный кабинет</a><span>OQY · STUDENT</span></div><h1 class="sp-page-title">'+pageTitles[page]+'</h1>'+(data[page]?data[page]():'<p>Страница не найдена.</p>');
 }
 renderStatic();
+
+// Instant client-side navigation for content-only student sections.
+// These pages share the same shell and need no full document reload.
+const instantPages = new Set(["sat", "ielts", "ent", "nis", "grants", "premium"]);
+const pageFiles = {
+ sat:"sat.html", ielts:"ielts.html", ent:"ent.html", nis:"nis.html",
+ grants:"grants.html", premium:"premium.html"
+};
+function activateStaticPage(nextPage, push = true) {
+ if (!instantPages.has(nextPage) || !pageFiles[nextPage]) return false;
+ page = nextPage;
+ if (push) history.pushState({ oqyPage: page }, "", pageFiles[page]);
+ renderStatic();
+ document.title = (pageTitles[page] || "OQY") + " — OQY";
+ document.querySelectorAll(".sp-nav a").forEach(a => {
+  const active = a.getAttribute("href") === pageFiles[page];
+  a.classList.toggle("active", active);
+  if (active) a.setAttribute("aria-current", "page");
+  else a.removeAttribute("aria-current");
+ });
+ root.hidden = false;
+ window.scrollTo({ top: 0, behavior: "instant" });
+ return true;
+}
+document.querySelector(".sp-nav")?.addEventListener("click", event => {
+ const anchor = event.target.closest("a");
+ if (!anchor || event.defaultPrevented || event.button !== 0 ||
+     event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+ const target = new URL(anchor.href, location.href);
+ if (target.origin !== location.origin) return;
+ const nextPage = Object.keys(pageFiles).find(key => pageFiles[key] === target.pathname.split("/").pop());
+ if (!nextPage || !instantPages.has(nextPage)) return;
+ event.preventDefault();
+ if (nextPage !== page) activateStaticPage(nextPage, true);
+});
+window.addEventListener("popstate", () => {
+ const file = location.pathname.split("/").pop();
+ const nextPage = Object.keys(pageFiles).find(key => pageFiles[key] === file);
+ if (nextPage) activateStaticPage(nextPage, false);
+});
+
 // Render the page before downloading Firebase. Most student pages are static and
 // must never wait for authentication/database SDKs just to show their content.
 root.hidden = false;
