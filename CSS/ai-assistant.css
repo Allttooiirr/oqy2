@@ -51,3 +51,25 @@
 @supports(padding:max(0px)){
   #oqy-ai-root{bottom:max(12px,env(safe-area-inset-bottom))}
 }
+
+
+/* Safe-area, keyboard and content-clearance refinements */
+#oqy-ai-root{right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom));max-width:calc(100vw - 24px)}
+.oqy-ai-panel{min-width:0;max-width:calc(100vw - 24px)}
+.oqy-ai-messages{min-height:0;overscroll-behavior:contain}
+.oqy-ai-form{flex:0 0 auto;padding-bottom:max(8px,env(safe-area-inset-bottom))}
+.oqy-ai-form textarea{min-width:0;max-width:100%;font-size:16px}
+body.oqy-nav-open #oqy-ai-root{display:none}
+body:has(#oqy-ai-root) main{padding-bottom:max(92px,calc(env(safe-area-inset-bottom) + 84px))}
+@media(max-height:560px) and (max-width:900px){
+ .oqy-ai-panel{height:calc(var(--oqy-visual-height,100dvh) - 16px);max-height:calc(var(--oqy-visual-height,100dvh) - 16px)}
+ .oqy-ai-intro{padding-top:8px;padding-bottom:6px}
+ .oqy-ai-intro h3{font-size:17px}
+}
+@media(max-width:600px){
+ #oqy-ai-root{right:max(8px,env(safe-area-inset-right));bottom:max(8px,env(safe-area-inset-bottom))}
+ .oqy-ai-panel{width:calc(100vw - 16px);height:calc(var(--oqy-visual-height,100dvh) - 16px);max-height:calc(var(--oqy-visual-height,100dvh) - 16px);border-radius:16px}
+ .oqy-ai-messages{padding:9px 11px 12px}
+ .oqy-ai-form{gap:7px;padding:9px 10px 8px}
+ .oqy-ai-form textarea{min-height:42px;max-height:88px}
+}
