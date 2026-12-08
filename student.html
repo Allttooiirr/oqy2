@@ -1,149 +1,36 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Личный кабинет — OQY</title>
-
-    <link rel="stylesheet" href="CSS/style.css">
-    <link rel="stylesheet" href="CSS/responsive.css">
-    <link rel="stylesheet" href="CSS/mobile-polish.css">
-    <link rel="stylesheet" href="CSS/ai-assistant.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f5f7fc">
+<meta name="description" content="Личный кабинет ученика OQY — подготовка, университеты и образовательный путь."><title>Мой кабинет — OQY</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="stylesheet" href="CSS/student-pages.css">
 </head>
 <body>
-
-<div class="student-dashboard">
-
-    <aside class="student-sidebar">
-        <a href="index.html" class="logo">oqy<span>.</span></a>
-
- <nav class="student-nav" aria-label="Навигация личного кабинета">
-          <a href="student.html" class="active" aria-current="page">Главная</a>
-            <a href="#oqy-ai" data-oqy-ai-open>ИИ-помощники</a>
-            <a href="sat.html">SAT</a><a href="ielts.html">IELTS</a><a href="ent.html">ЕНТ</a><a href="nis.html">НИШ / РФМШ / БИЛ</a>
-            <a href="universities.html">Университеты</a><a href="grants.html">Гранты</a><a href="centers.html">Центры</a><a href="favorites.html">Избранное</a><a href="applications.html">Мои заявки</a><a href="profile.html">Профиль</a>
-        </nav>
-<div class="sidebar-bottom">
-    <span>OQY STUDENT</span>
-
-    <a href="index.html">На главную →</a>
-
-    <button
-        type="button"
-        class="logout-button"
-    >
-        Выйти из аккаунта →
-    </button>
-</div>
-    </aside>
-
-    <main class="student-main">
-
-        <header class="student-header">
-            <div>
-                <span class="section-label">STUDENT DASHBOARD</span>
-                <h1>Добро пожаловать!</h1>
-                <p>Твой образовательный путь начинается здесь.</p>
-            </div>
-
-            <div class="student-avatar">A</div>
-        </header>
-
-        <section class="student-overview">
-
-            <article class="dashboard-card">
-                <span class="dashboard-label">ДОСТУП К OQY</span>
-                <h2>Бесплатно</h2>
-                <p>Все функции платформы доступны без платных ограничений.</p>
-                <a href="universities.html">Исследовать возможности →</a>
-            </article>
-
-            <article class="dashboard-card">
-                <span class="dashboard-label">ТВОИ ЦЕЛИ</span>
-                <h2>0 активных целей</h2>
-                <p>Определи, к чему хочешь прийти.</p>
-                <a href="profile.html">Настроить профиль →</a>
-            </article>
-
-            <article class="dashboard-card">
-                <span class="dashboard-label">ОБРАЗОВАТЕЛЬНЫЙ ПУТЬ</span>
-                <h2>Начни развитие</h2>
-                <p>Отслеживай свой прогресс.</p>
-                <a href="sat.html">Начать →</a>
-            </article>
-
-        </section>
-
-        <section class="student-section" id="preparation">
-            <div class="student-section-heading">
-                <div>
-                    <span class="section-label">LEARNING</span>
-                    <h2>Моя подготовка</h2>
-                </div>
-            </div>
-
-            <div class="student-module-grid">
-
-                <article class="student-module">
-                    <span>SAT</span>
-                    <h3>SAT Preparation</h3>
-                    <p>Math, Reading & Writing</p>
-                    <a href="sat.html">Открыть →</a>
-                </article>
-
-                <article class="student-module">
-                    <span>IELTS</span>
-                    <h3>IELTS Preparation</h3>
-                    <p>Listening, Reading, Writing, Speaking</p>
-                    <a href="ielts.html">Открыть →</a>
-                </article>
-
-                <article class="student-module">
-                    <span>ЕНТ</span>
-                    <h3>Подготовка к ЕНТ</h3>
-                    <p>Предметы и тренировочные тесты</p>
-                    <a href="ent.html">Открыть →</a>
-                </article>
-
-                <article class="student-module">
-                    <span>NIS</span>
-                    <h3>School Admission</h3>
-                    <p>НИШ, РФМШ, БИЛ</p>
-                    <a href="nis.html">Открыть →</a>
-                </article>
-
-            </div>
-        </section>
-
-        <section class="student-section" id="universities">
-            <span class="section-label">YOUR FUTURE</span>
-            <h2>Университеты</h2>
-            <p>Исследуй университеты, программы и требования к поступлению.</p>
-            <a href="universities.html">Открыть каталог →</a>
-        </section>
-
-        <section class="student-section" id="grants">
-            <span class="section-label">OPPORTUNITIES</span>
-            <h2>Гранты и стипендии</h2>
-            <p>Находи возможности финансирования своего образования.</p>
-            <a href="grants.html">Исследовать возможности →</a>
-        </section>
-
-        <section class="student-section" id="profile">
-            <span class="section-label">PERSONAL PROFILE</span>
-            <h2>Мой профиль</h2>
-            <p>Здесь будут твои данные, интересы и образовательные цели.</p>
-            <a href="profile.html">Настроить профиль →</a>
-        </section>
-
-    </main>
-</div>
-<script src="JS/app.js" defer></script>
-<script src="JS/student.js" defer></script>
-<script type="module" src="JS/student-auth.js"></script>
-
-<script src="JS/ai-assistant.js" defer></script>
-</body>
-</html>
+<div class="student-dashboard student-page-shell">
+<aside class="sp-sidebar">
+<a class="sp-brand" href="index.html">oqy<span>.</span></a>
+<div class="sp-user"><div class="sp-avatar student-avatar" id="accountInitial">O</div><div><strong id="accountName">Загрузка профиля…</strong><small>Тариф: <span id="accountPlan">Free</span></small></div></div>
+<nav class="sp-nav student-nav" aria-label="Навигация OQY">
+<a href="student.html" class="active" aria-current="page">Главная</a><a href="#oqy-ai" data-oqy-ai-open>ИИ-помощники</a><a href="sat.html">SAT</a><a href="ielts.html">IELTS</a><a href="ent.html">ЕНТ</a><a href="nis.html">НИШ / РФМШ / БИЛ</a><a href="universities.html">Университеты</a><a href="grants.html">Гранты</a><a href="centers.html">Центры</a><a href="favorites.html">Избранное</a><a href="applications.html">Мои заявки</a><a href="profile.html">Профиль</a>
+</nav>
+<button class="sp-logout logout-button" type="button">Выйти из аккаунта →</button>
+</aside>
+<main class="sp-content student-main">
+<div class="sp-top"><a href="index.html">← На главную</a><span>OQY · STUDENT SPACE</span></div>
+<header class="student-header sp-hero"><span class="sp-eyebrow">YOUR EDUCATION JOURNEY</span><h1>Добро пожаловать!</h1><p>Твой путь к поступлению и новым возможностям — в одном пространстве.</p></header>
+<section class="student-overview sp-grid">
+<article class="dashboard-card sp-card"><span class="sp-tag">ДОСТУП К OQY</span><h2>Free</h2><p>Все основные инструменты платформы доступны бесплатно.</p><a class="sp-link" href="universities.html">Исследовать платформу →</a></article>
+<article class="dashboard-card sp-card"><span class="sp-tag">ТВОИ ЦЕЛИ</span><h2>Настрой профиль</h2><p>Добавь интересы, экзамены и желаемые направления.</p><a class="sp-link" href="profile.html">Перейти к профилю →</a></article>
+<article class="dashboard-card sp-card"><span class="sp-tag">СЛЕДУЮЩИЙ ШАГ</span><h2>Построй план</h2><p>Выбери подготовку или начни изучать университеты.</p><a class="sp-link" href="sat.html">Начать →</a></article>
+</section>
+<section class="student-section sp-panel" id="preparation"><span class="sp-eyebrow">PREPARATION</span><h2>Подготовка к экзаменам</h2><p>Выбери направление — учебные материалы и твой план будут собраны в соответствующем разделе.</p><div class="sp-grid">
+<article class="sp-card"><span class="sp-tag">SAT</span><h3>SAT Preparation</h3><p>Reading & Writing · Math</p><a class="sp-link" href="sat.html">Открыть SAT →</a></article>
+<article class="sp-card"><span class="sp-tag">IELTS</span><h3>IELTS Preparation</h3><p>Listening · Reading · Writing · Speaking</p><a class="sp-link" href="ielts.html">Открыть IELTS →</a></article>
+<article class="sp-card"><span class="sp-tag">ЕНТ</span><h3>Подготовка к ЕНТ</h3><p>Базовые и профильные предметы</p><a class="sp-link" href="ent.html">Открыть ЕНТ →</a></article>
+<article class="sp-card"><span class="sp-tag">SCHOOL ADMISSION</span><h3>НИШ · РФМШ · БИЛ</h3><p>Предметная база и логическое мышление</p><a class="sp-link" href="nis.html">Открыть раздел →</a></article>
+</div></section>
+<section class="student-section sp-panel" id="universities"><span class="sp-eyebrow">YOUR FUTURE</span><h2>Поступление и финансирование</h2><p>Изучай университеты, сравнивай требования, находи гранты и сохраняй подходящие варианты.</p><div class="sp-grid"><article class="sp-card"><h3>Университеты</h3><p>Каталог университетов по странам и направлениям.</p><a class="sp-link" href="universities.html">Открыть каталог →</a></article><article class="sp-card"><h3>Гранты и стипендии</h3><p>Варианты финансирования обучения.</p><a class="sp-link" href="grants.html">Найти финансирование →</a></article></div></section>
+<section class="student-section sp-panel" id="profile"><span class="sp-eyebrow">PERSONAL WORKSPACE</span><h2>Твоё пространство</h2><p>Сохраняй важные варианты и отслеживай обращения.</p><div class="sp-grid"><article class="sp-card"><h3>Избранное</h3><p>Собранные центры и возможности.</p><a class="sp-link" href="favorites.html">Открыть избранное →</a></article><article class="sp-card"><h3>Мои заявки</h3><p>Личный список следующих шагов.</p><a class="sp-link" href="applications.html">Открыть заявки →</a></article></div></section>
+</main></div>
+<script type="module" src="JS/student-auth.js"></script><script src="JS/ai-assistant.js" defer></script>
+</body></html>
