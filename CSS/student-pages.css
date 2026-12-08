@@ -43,3 +43,26 @@
 .sp-path-copy a{width:max-content;max-width:100%;font-size:12px;color:#4169e1;text-decoration:none;font-weight:700}
 .sp-path-step:has(input:checked){border-color:#b7c7ff;background:#f8faff}
 .sp-path-step:has(input:checked) .sp-path-number{background:#4169e1;color:#fff}
+
+
+/* GrantPath catalogue and university detail */
+.uni-status{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:#fff4d9;color:#805b00;font-size:11px;font-weight:750}
+.uni-card-actions{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:16px}
+.uni-compare-choice{display:inline-flex;align-items:center;gap:7px;font-size:12px;color:#536078}
+.uni-compare-choice input{width:16px;height:16px;accent-color:#4169e1}
+.uni-tools{display:grid;grid-template-columns:minmax(190px,260px) 1fr;gap:14px;align-items:end;margin:14px 0}
+.uni-tools label,.uni-calc-fields label{display:grid;gap:7px;font-size:12px;font-weight:700;color:#526078}
+.uni-tools input,.uni-calc-fields input{width:100%;min-width:0;padding:11px 12px;border:1px solid #e2e7f0;border-radius:10px;font:inherit}
+.uni-compare-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.uni-compare-grid article{padding:14px;border:1px solid #e5eaf3;border-radius:12px}
+.uni-compare-grid p{font-size:12px;line-height:1.6;color:#667085}
+.uni-compare-grid a,.uni-detail a{color:#355cf5;overflow-wrap:anywhere}
+.uni-calculator{margin-top:22px;padding:20px;border:1px solid #e5eaf3;border-radius:14px;background:#f8faff}
+.uni-calculator h3{margin-top:0}
+.uni-calculator p{font-size:12px;line-height:1.7;color:#667085}
+.uni-calc-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0}
+#uniCalcResult{display:block;font-size:14px;color:#263b7b}
+#universityDetail{display:grid;gap:18px}
+#universityDetail>section{padding:16px;border:1px solid #e6eaf2;border-radius:12px}
+#universityDetail h1{font-size:clamp(27px,5vw,42px);overflow-wrap:anywhere}
+@media(max-width:600px){.uni-tools,.uni-calc-fields{grid-template-columns:1fr}.uni-card-actions{align-items:flex-start;flex-direction:column}.uni-compare-grid{grid-template-columns:1fr}}
