@@ -11,6 +11,7 @@ document.addEventListener("DOMContentLoaded", async () => {
  const cities=[...new Set(data.flatMap(x=>x.cities&&x.cities.length?x.cities:[x.city]))].sort((a,b)=>a.localeCompare(b,"ru"));
  cities.forEach(x=>city.add(new Option(x,x)));
  [...new Set(data.flatMap(x=>x.tracks))].sort((a,b)=>a.localeCompare(b,"ru")).forEach(x=>track.add(new Option(x,x)));
+ const requestedTrack=new URLSearchParams(location.search).get("track");if(requestedTrack&&[...track.options].some(option=>option.value===requestedTrack))track.value=requestedTrack;
  const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
  const phoneLink=p=>'<a class="cd-contact-link" href="tel:'+esc(p.replace(/[^+0-9]/g,""))+'">'+esc(p)+'</a>';
  function render(){
