@@ -19,6 +19,6 @@
   close.addEventListener("click",()=>setOpen(false));backdrop.addEventListener("click",()=>setOpen(false));
   drawer.addEventListener("click",e=>{if(e.target.closest("a"))setOpen(false);});
   document.addEventListener("keydown",e=>{if(e.key==="Escape"&&drawer.classList.contains("is-open"))setOpen(false);});
-  const host=document.querySelector(".header .nav, .cd-nav-inner, .sp-top, .student-nav");
+  const host=document.querySelector(".header .nav, .biz-nav-inner, .topbar .nav, .cd-nav-inner, .sp-top, .student-nav");
   if(host){host.prepend(trigger);root.classList.add("oqy-nav-inline");}
 })();
