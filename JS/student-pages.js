@@ -61,6 +61,8 @@ function renderStatic() {
  root.innerHTML = '<div class="sp-top"><a href="student.html">← Личный кабинет</a><span>OQY · STUDENT</span></div><h1 class="sp-page-title">'+pageTitles[page]+'</h1>'+(data[page]?data[page]():'<p>Страница не найдена.</p>');
 }
 renderStatic();
+// Show static page content immediately; Firebase profile refresh happens asynchronously.
+root.hidden = false;
 function renderRows(container, values, type, uid) {
  if (!values.length) { container.innerHTML='<p class="sp-empty">Пока здесь пусто. Добавь первую запись с помощью формы выше.</p>'; return; }
  container.innerHTML=values.map(([id,v])=>'<article class="sp-row"><div><strong>'+esc(v.title||"Без названия")+'</strong><p>'+esc(v.note||v.type||"")+'</p>'+(v.url?link(v.url,"Открыть ссылку"):"")+'<small>'+esc(v.createdAt?new Date(v.createdAt).toLocaleDateString("ru-RU"):"")+'</small></div><button class="sp-remove" data-id="'+esc(id)+'" type="button">Удалить</button></article>').join("");
@@ -73,10 +75,26 @@ async function loadCollection(uid,type,container) {
 }
 onAuthStateChanged(auth, async user => {
  if(!user){window.location.replace("login.html");return;}
+ // Restore cached profile instantly while Firebase refreshes it.
+ let cachedProfile = {};
+ try { cachedProfile = JSON.parse(sessionStorage.getItem("oqy-profile-"+user.uid) || "{}"); } catch {}
+ const cachedName = cachedProfile.name || user.displayName || "Ученик";
+ const cachedNameNode = document.getElementById("accountName");
+ const cachedInitialNode = document.getElementById("accountInitial");
+ const cachedPlanNode = document.getElementById("accountPlan");
+ if(cachedNameNode) cachedNameNode.textContent = cachedName;
+ if(cachedInitialNode) cachedInitialNode.textContent = cachedName.charAt(0).toUpperCase();
+ if(cachedPlanNode) cachedPlanNode.textContent = cachedProfile.plan === "premium" ? "Premium" : "Free";
+ if(page === "profile" && cachedProfile.name) {
+  const cachedForm = document.getElementById("profileForm");
+  if(cachedForm) Object.entries(cachedProfile).forEach(([key,value]) => { if(cachedForm.elements[key]) cachedForm.elements[key].value = value ?? ""; });
+  if(cachedForm?.elements.email) cachedForm.elements.email.value = user.email || "";
+ }
  try {
   const snap=await get(ref(database,"users/"+user.uid));
   if(!snap.exists()||snap.val().role!=="student"){await signOut(auth);window.location.replace("login.html");return;}
   const profile=snap.val()||{};
+  try { sessionStorage.setItem("oqy-profile-"+user.uid, JSON.stringify(profile)); } catch {}
   const name=profile.name||user.displayName||"Ученик";
   const accountName=document.getElementById("accountName");
   const accountInitial=document.getElementById("accountInitial");
@@ -104,6 +122,7 @@ onAuthStateChanged(auth, async user => {
     button.disabled=true;button.textContent="Сохраняем…";message.textContent="";
     try{
      await update(ref(database,"users/"+user.uid),values);
+     try { sessionStorage.setItem("oqy-profile-"+user.uid, JSON.stringify({...profile,...values})); } catch {}
      message.textContent="Профиль успешно сохранён. OQY сможет использовать эти данные для персональных рекомендаций.";
      const accountName=document.getElementById("accountName");
      const accountInitial=document.getElementById("accountInitial");
