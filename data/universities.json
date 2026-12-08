@@ -8,7 +8,44 @@
     "directions": "IT, инженерия, медицина, экономика, политология",
     "admission": "Аттестат, SAT/NUET, IELTS; требования зависят от школы.",
     "funding": "Государственные и университетские гранты; проверяй условия конкретного набора.",
-    "website": "https://nu.edu.kz"
+    "website": "https://nu.edu.kz",
+    "directionsList": [
+      "IT",
+      "инженерия",
+      "медицина",
+      "экономика",
+      "политология"
+    ],
+    "officialSource": "https://nu.edu.kz",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат, SAT/NUET, IELTS; требования зависят от школы.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 2,
@@ -19,7 +56,44 @@
     "directions": "Международные отношения, право, IT, биотехнологии, физика",
     "admission": "ЕНТ; пороги зависят от программы и года.",
     "funding": "Государственные гранты РК, ректорские гранты.",
-    "website": "https://farabi.university"
+    "website": "https://farabi.university",
+    "directionsList": [
+      "Международные отношения",
+      "право",
+      "IT",
+      "биотехнологии",
+      "физика"
+    ],
+    "officialSource": "https://farabi.university",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "ЕНТ; пороги зависят от программы и года.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 3,
@@ -30,7 +104,44 @@
     "directions": "Нефтегазовое дело, горная инженерия, IT, робототехника, архитектура",
     "admission": "ЕНТ; профильные предметы зависят от программы.",
     "funding": "Государственные и корпоративные гранты.",
-    "website": "https://satbayev.university"
+    "website": "https://satbayev.university",
+    "directionsList": [
+      "Нефтегазовое дело",
+      "горная инженерия",
+      "IT",
+      "робототехника",
+      "архитектура"
+    ],
+    "officialSource": "https://satbayev.university",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "ЕНТ; профильные предметы зависят от программы.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 4,
@@ -41,7 +152,43 @@
     "directions": "Информационные системы, инженерия, финансы, морская академия",
     "admission": "ЕНТ и подтверждение английского по правилам программы.",
     "funding": "Государственные и внутренние гранты.",
-    "website": "https://kbtu.edu.kz"
+    "website": "https://kbtu.edu.kz",
+    "directionsList": [
+      "Информационные системы",
+      "инженерия",
+      "финансы",
+      "морская академия"
+    ],
+    "officialSource": "https://kbtu.edu.kz",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "ЕНТ и подтверждение английского по правилам программы.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 5,
@@ -52,7 +199,44 @@
     "directions": "Финансы, бухучёт, маркетинг, право, госуправление",
     "admission": "ЕНТ и внутренние требования/языковой сертификат.",
     "funding": "Академические скидки и гранты; размер уточнять у вуза.",
-    "website": "https://kimep.kz"
+    "website": "https://kimep.kz",
+    "directionsList": [
+      "Финансы",
+      "бухучёт",
+      "маркетинг",
+      "право",
+      "госуправление"
+    ],
+    "officialSource": "https://kimep.kz",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "ЕНТ и внутренние требования/языковой сертификат.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 6,
@@ -63,7 +247,44 @@
     "directions": "Computer Science, информационные системы, педагогика, право, экономика",
     "admission": "ЕНТ и требования по английскому.",
     "funding": "Государственные и внутренние гранты.",
-    "website": "https://sdu.edu.kz"
+    "website": "https://sdu.edu.kz",
+    "directionsList": [
+      "Computer Science",
+      "информационные системы",
+      "педагогика",
+      "право",
+      "экономика"
+    ],
+    "officialSource": "https://sdu.edu.kz",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "ЕНТ и требования по английскому.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 7,
@@ -74,7 +295,43 @@
     "directions": "Кибербезопасность, Software Engineering, Big Data, медиа",
     "admission": "ЕНТ и языковые требования программы.",
     "funding": "Государственные гранты и отдельные скидки.",
-    "website": "https://iitu.edu.kz"
+    "website": "https://iitu.edu.kz",
+    "directionsList": [
+      "Кибербезопасность",
+      "Software Engineering",
+      "Big Data",
+      "медиа"
+    ],
+    "officialSource": "https://iitu.edu.kz",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "ЕНТ и языковые требования программы.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 8,
@@ -85,7 +342,44 @@
     "directions": "Международные отношения, строительство, IT, перевод, физика",
     "admission": "ЕНТ; для некоторых направлений творческие экзамены.",
     "funding": "Государственные гранты РК и программы мобильности.",
-    "website": "https://enu.kz"
+    "website": "https://enu.kz",
+    "directionsList": [
+      "Международные отношения",
+      "строительство",
+      "IT",
+      "перевод",
+      "физика"
+    ],
+    "officialSource": "https://enu.kz",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "ЕНТ; для некоторых направлений творческие экзамены.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 9,
@@ -96,7 +390,44 @@
     "directions": "Экономика, финансы, менеджмент, право, цифровой маркетинг",
     "admission": "ЕНТ и требования выбранной программы.",
     "funding": "Государственные и внутренние гранты; проверять актуальные конкурсы.",
-    "website": "https://narxoz.kz"
+    "website": "https://narxoz.kz",
+    "directionsList": [
+      "Экономика",
+      "финансы",
+      "менеджмент",
+      "право",
+      "цифровой маркетинг"
+    ],
+    "officialSource": "https://narxoz.kz",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "ЕНТ и требования выбранной программы.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 10,
@@ -107,7 +438,43 @@
     "directions": "Software Engineering, Computer Science, Cybersecurity, Smart Technologies",
     "admission": "ЕНТ, английский и дополнительные требования набора.",
     "funding": "Государственные целевые и партнёрские гранты.",
-    "website": "https://astanait.edu.kz"
+    "website": "https://astanait.edu.kz",
+    "directionsList": [
+      "Software Engineering",
+      "Computer Science",
+      "Cybersecurity",
+      "Smart Technologies"
+    ],
+    "officialSource": "https://astanait.edu.kz",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "ЕНТ, английский и дополнительные требования набора.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 11,
@@ -118,7 +485,44 @@
     "directions": "Computer Science, инженерия, физика, математика, ИИ",
     "admission": "Сильная академическая подготовка, тесты по действующей политике, эссе и рекомендации.",
     "funding": "Need-blind и финансовая помощь по потребности, включая иностранцев.",
-    "website": "https://mit.edu"
+    "website": "https://mit.edu",
+    "directionsList": [
+      "Computer Science",
+      "инженерия",
+      "физика",
+      "математика",
+      "ИИ"
+    ],
+    "officialSource": "https://mit.edu",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Сильная академическая подготовка, тесты по действующей политике, эссе и рекомендации.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 12,
@@ -129,7 +533,43 @@
     "directions": "Computer Science, бизнес, биоинженерия, ИИ",
     "admission": "Высокая успеваемость, эссе, рекомендации и тесты по политике набора.",
     "funding": "Need-based помощь; Knight-Hennessy относится к graduate study.",
-    "website": "https://stanford.edu"
+    "website": "https://stanford.edu",
+    "directionsList": [
+      "Computer Science",
+      "бизнес",
+      "биоинженерия",
+      "ИИ"
+    ],
+    "officialSource": "https://stanford.edu",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Высокая успеваемость, эссе, рекомендации и тесты по политике набора.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 13,
@@ -140,7 +580,44 @@
     "directions": "Экономика, политология, право, медицина, биология",
     "admission": "Академические результаты, эссе, рекомендации и стандартизированные тесты по политике набора.",
     "funding": "Need-blind admission и финансовая помощь по потребности.",
-    "website": "https://harvard.edu"
+    "website": "https://harvard.edu",
+    "directionsList": [
+      "Экономика",
+      "политология",
+      "право",
+      "медицина",
+      "биология"
+    ],
+    "officialSource": "https://harvard.edu",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Академические результаты, эссе, рекомендации и стандартизированные тесты по политике набора.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 14,
@@ -151,7 +628,44 @@
     "directions": "Data Science, электротехника, экономика, химия, архитектура",
     "admission": "Высокая успеваемость и ответы PIQ; иностранцам важно проверить языковые требования.",
     "funding": "Полное финансирование иностранцев на бакалавриате ограничено.",
-    "website": "https://berkeley.edu"
+    "website": "https://berkeley.edu",
+    "directionsList": [
+      "Data Science",
+      "электротехника",
+      "экономика",
+      "химия",
+      "архитектура"
+    ],
+    "officialSource": "https://berkeley.edu",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Высокая успеваемость и ответы PIQ; иностранцам важно проверить языковые требования.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 15,
@@ -162,7 +676,43 @@
     "directions": "Физика, астрофизика, химическая инженерия, математика",
     "admission": "Сильнейшая подготовка по математике и естественным наукам, эссе и рекомендации.",
     "funding": "Финансовая помощь по потребности; политика для иностранцев отличается.",
-    "website": "https://caltech.edu"
+    "website": "https://caltech.edu",
+    "directionsList": [
+      "Физика",
+      "астрофизика",
+      "химическая инженерия",
+      "математика"
+    ],
+    "officialSource": "https://caltech.edu",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Сильнейшая подготовка по математике и естественным наукам, эссе и рекомендации.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 16,
@@ -173,7 +723,43 @@
     "directions": "PPE, право, медицина, математика",
     "admission": "A-level/IB или эквивалент, профильные тесты, интервью, IELTS по программе.",
     "funding": "Reach Oxford и другие ограниченные стипендии; многие награды не для бакалавриата.",
-    "website": "https://ox.ac.uk"
+    "website": "https://ox.ac.uk",
+    "directionsList": [
+      "PPE",
+      "право",
+      "медицина",
+      "математика"
+    ],
+    "officialSource": "https://ox.ac.uk",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "A-level/IB или эквивалент, профильные тесты, интервью, IELTS по программе.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 17,
@@ -184,7 +770,43 @@
     "directions": "Естественные науки, инженерия, математика, Computer Science",
     "admission": "A-level/IB или эквивалент, вступительные оценки/тесты и интервью.",
     "funding": "Cambridge Trust; Gates Cambridge в основном graduate.",
-    "website": "https://cam.ac.uk"
+    "website": "https://cam.ac.uk",
+    "directionsList": [
+      "Естественные науки",
+      "инженерия",
+      "математика",
+      "Computer Science"
+    ],
+    "officialSource": "https://cam.ac.uk",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "A-level/IB или эквивалент, вступительные оценки/тесты и интервью.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 18,
@@ -195,7 +817,43 @@
     "directions": "Аэронавтика, биоинженерия, финансы, вычислительная техника",
     "admission": "A-level/IB или эквивалент, профильные тесты и IELTS по курсу.",
     "funding": "Отдельные undergraduate awards; Chevening — postgraduate.",
-    "website": "https://imperial.ac.uk"
+    "website": "https://imperial.ac.uk",
+    "directionsList": [
+      "Аэронавтика",
+      "биоинженерия",
+      "финансы",
+      "вычислительная техника"
+    ],
+    "officialSource": "https://imperial.ac.uk",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "A-level/IB или эквивалент, профильные тесты и IELTS по курсу.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 19,
@@ -206,7 +864,44 @@
     "directions": "Архитектура, педагогика, право, экономика, медицина",
     "admission": "A-level/IB или признанный эквивалент, предметные требования и IELTS.",
     "funding": "UCL Global Undergraduate Scholarship для подходящих кандидатов.",
-    "website": "https://ucl.ac.uk"
+    "website": "https://ucl.ac.uk",
+    "directionsList": [
+      "Архитектура",
+      "педагогика",
+      "право",
+      "экономика",
+      "медицина"
+    ],
+    "officialSource": "https://ucl.ac.uk",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "A-level/IB или признанный эквивалент, предметные требования и IELTS.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 20,
@@ -217,7 +912,45 @@
     "directions": "Информатика, ИИ, медицина, ветеринария, история, бизнес",
     "admission": "A-level/IB или эквивалент; требования и IELTS зависят от курса.",
     "funding": "Ограниченные undergraduate awards; Chevening — postgraduate.",
-    "website": "https://ed.ac.uk"
+    "website": "https://ed.ac.uk",
+    "directionsList": [
+      "Информатика",
+      "ИИ",
+      "медицина",
+      "ветеринария",
+      "история",
+      "бизнес"
+    ],
+    "officialSource": "https://ed.ac.uk",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "A-level/IB или эквивалент; требования и IELTS зависят от курса.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 21,
@@ -228,7 +961,44 @@
     "directions": "Computer Science, инженерия, Rotman Commerce, медицина, психология",
     "admission": "Аттестат с высокими оценками, английский и дополнительные анкеты по программе.",
     "funding": "Lester B. Pearson — конкурентная полная стипендия для бакалавриата.",
-    "website": "https://utoronto.ca"
+    "website": "https://utoronto.ca",
+    "directionsList": [
+      "Computer Science",
+      "инженерия",
+      "Rotman Commerce",
+      "медицина",
+      "психология"
+    ],
+    "officialSource": "https://utoronto.ca",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат с высокими оценками, английский и дополнительные анкеты по программе.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 22,
@@ -239,7 +1009,43 @@
     "directions": "Бизнес, экология, Computer Science, инженерия",
     "admission": "Высокие оценки, английский и Personal Profile.",
     "funding": "IMES и International Scholars Program; условия различаются.",
-    "website": "https://ubc.ca"
+    "website": "https://ubc.ca",
+    "directionsList": [
+      "Бизнес",
+      "экология",
+      "Computer Science",
+      "инженерия"
+    ],
+    "officialSource": "https://ubc.ca",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Высокие оценки, английский и Personal Profile.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 23,
@@ -250,7 +1056,44 @@
     "directions": "Медицина, право, музыка, инженерия, менеджмент",
     "admission": "Высокие оценки по профильным предметам и английский.",
     "funding": "Entrance scholarships; McCall MacBain преимущественно graduate.",
-    "website": "https://mcgill.ca"
+    "website": "https://mcgill.ca",
+    "directionsList": [
+      "Медицина",
+      "право",
+      "музыка",
+      "инженерия",
+      "менеджмент"
+    ],
+    "officialSource": "https://mcgill.ca",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Высокие оценки по профильным предметам и английский.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 24,
@@ -261,7 +1104,43 @@
     "directions": "Software Engineering, Computer Science, математика, актуарные науки",
     "admission": "Сильная математика, английский; конкурсы Euclid/CCC полезны.",
     "funding": "Вступительные стипендии; доход Co-op не является грантом.",
-    "website": "https://uwaterloo.ca"
+    "website": "https://uwaterloo.ca",
+    "directionsList": [
+      "Software Engineering",
+      "Computer Science",
+      "математика",
+      "актуарные науки"
+    ],
+    "officialSource": "https://uwaterloo.ca",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Сильная математика, английский; конкурсы Euclid/CCC полезны.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 25,
@@ -272,7 +1151,43 @@
     "directions": "Инженерия, ИИ, сельское хозяйство, фармация",
     "admission": "Аттестат с хорошими оценками и английский.",
     "funding": "International Admission и Gold Standard awards.",
-    "website": "https://ualberta.ca"
+    "website": "https://ualberta.ca",
+    "directionsList": [
+      "Инженерия",
+      "ИИ",
+      "сельское хозяйство",
+      "фармация"
+    ],
+    "officialSource": "https://ualberta.ca",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат с хорошими оценками и английский.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 26,
@@ -283,7 +1198,44 @@
     "directions": "Машиностроение, информатика, электротехника, физика, менеджмент",
     "admission": "Признание аттестата; возможен Studienkolleg; язык зависит от программы.",
     "funding": "Deutschlandstipendium и DAAD; для non-EU возможна плата в отдельных случаях.",
-    "website": "https://tum.de"
+    "website": "https://tum.de",
+    "directionsList": [
+      "Машиностроение",
+      "информатика",
+      "электротехника",
+      "физика",
+      "менеджмент"
+    ],
+    "officialSource": "https://tum.de",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Признание аттестата; возможен Studienkolleg; язык зависит от программы.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 27,
@@ -294,7 +1246,44 @@
     "directions": "Медицина, физика, химия, философия, экономика",
     "admission": "Признание школьного образования; часто немецкий C1 для бакалавриата.",
     "funding": "Государственное обучение обычно без tuition, но есть семестровые взносы; DAAD.",
-    "website": "https://lmu.de"
+    "website": "https://lmu.de",
+    "directionsList": [
+      "Медицина",
+      "физика",
+      "химия",
+      "философия",
+      "экономика"
+    ],
+    "officialSource": "https://lmu.de",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Признание школьного образования; часто немецкий C1 для бакалавриата.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 28,
@@ -305,7 +1294,44 @@
     "directions": "Медицина, биохимия, право, физика, молекулярная биология",
     "admission": "Признание аттестата и обычно немецкий C1; условия зависят от курса.",
     "funding": "DAAD и Deutschlandstipendium; в Baden-Württemberg действует плата для многих non-EU.",
-    "website": "https://uni-heidelberg.de"
+    "website": "https://uni-heidelberg.de",
+    "directionsList": [
+      "Медицина",
+      "биохимия",
+      "право",
+      "физика",
+      "молекулярная биология"
+    ],
+    "officialSource": "https://uni-heidelberg.de",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Признание аттестата и обычно немецкий C1; условия зависят от курса.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 29,
@@ -316,7 +1342,43 @@
     "directions": "Машиностроение, автомобилестроение, электротехника, информатика",
     "admission": "Признание аттестата/Studienkolleg, немецкий или английский по программе.",
     "funding": "Обычно без tuition для большинства программ; семестровый взнос, DAAD.",
-    "website": "https://rwth-aachen.de"
+    "website": "https://rwth-aachen.de",
+    "directionsList": [
+      "Машиностроение",
+      "автомобилестроение",
+      "электротехника",
+      "информатика"
+    ],
+    "officialSource": "https://rwth-aachen.de",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Признание аттестата/Studienkolleg, немецкий или английский по программе.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 30,
@@ -327,7 +1389,44 @@
     "directions": "История, социология, право, математика, экономика",
     "admission": "Признание аттестата; язык обучения обычно немецкий C1.",
     "funding": "Обычно без tuition; семестровый взнос и отдельные стипендии DAAD.",
-    "website": "https://hu-berlin.de"
+    "website": "https://hu-berlin.de",
+    "directionsList": [
+      "История",
+      "социология",
+      "право",
+      "математика",
+      "экономика"
+    ],
+    "officialSource": "https://hu-berlin.de",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Признание аттестата; язык обучения обычно немецкий C1.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 31,
@@ -338,7 +1437,44 @@
     "directions": "Математика, физика, финансы, искусство, гуманитарные науки",
     "admission": "Конкурсное досье; французский или английский в зависимости от программы.",
     "funding": "Гранты PSL; Eiffel в основном для магистратуры и PhD.",
-    "website": "https://psl.eu"
+    "website": "https://psl.eu",
+    "directionsList": [
+      "Математика",
+      "физика",
+      "финансы",
+      "искусство",
+      "гуманитарные науки"
+    ],
+    "officialSource": "https://psl.eu",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Конкурсное досье; французский или английский в зависимости от программы.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 32,
@@ -349,7 +1485,43 @@
     "directions": "Прикладная математика, инженерия, Computer Science, экономика",
     "admission": "Сильная математика, конкурсный отбор и язык программы.",
     "funding": "Стипендии школ-членов; Eiffel преимущественно graduate.",
-    "website": "https://ip-paris.fr"
+    "website": "https://ip-paris.fr",
+    "directionsList": [
+      "Прикладная математика",
+      "инженерия",
+      "Computer Science",
+      "экономика"
+    ],
+    "officialSource": "https://ip-paris.fr",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Сильная математика, конкурсный отбор и язык программы.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 33,
@@ -360,7 +1532,44 @@
     "directions": "Литература, история, медицина, химия, морская биология",
     "admission": "Аттестат и французский B2/C1 для франкоязычных программ.",
     "funding": "Государственное субсидирование и отдельные гранты Campus France.",
-    "website": "https://sorbonne-universite.fr"
+    "website": "https://sorbonne-universite.fr",
+    "directionsList": [
+      "Литература",
+      "история",
+      "медицина",
+      "химия",
+      "морская биология"
+    ],
+    "officialSource": "https://sorbonne-universite.fr",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат и французский B2/C1 для франкоязычных программ.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 34,
@@ -371,7 +1580,43 @@
     "directions": "Политология, международные отношения, экономика, право",
     "admission": "Академические результаты, эссе, интервью и язык программы.",
     "funding": "Émile Boutmy для иностранных студентов; условия ежегодные.",
-    "website": "https://sciencespo.fr"
+    "website": "https://sciencespo.fr",
+    "directionsList": [
+      "Политология",
+      "международные отношения",
+      "экономика",
+      "право"
+    ],
+    "officialSource": "https://sciencespo.fr",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Академические результаты, эссе, интервью и язык программы.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 35,
@@ -382,7 +1627,44 @@
     "directions": "Математика, физика, агрономия, фармация, инженерия",
     "admission": "Аттестат, язык B2/C1 и конкурсное досье.",
     "funding": "IDEX преимущественно graduate; доступны отдельные гранты.",
-    "website": "https://universite-paris-saclay.fr"
+    "website": "https://universite-paris-saclay.fr",
+    "directionsList": [
+      "Математика",
+      "физика",
+      "агрономия",
+      "фармация",
+      "инженерия"
+    ],
+    "officialSource": "https://universite-paris-saclay.fr",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат, язык B2/C1 и конкурсное досье.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 36,
@@ -393,7 +1675,43 @@
     "directions": "Архитектура, строительство, аэрокосмос, IT",
     "admission": "Эквивалентный аттестат, математика, английский; отбор на numerus fixus.",
     "funding": "Большинство известных excellence awards — магистратура; NL Scholarship частичная.",
-    "website": "https://tudelft.nl"
+    "website": "https://tudelft.nl",
+    "directionsList": [
+      "Архитектура",
+      "строительство",
+      "аэрокосмос",
+      "IT"
+    ],
+    "officialSource": "https://tudelft.nl",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Эквивалентный аттестат, математика, английский; отбор на numerus fixus.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 37,
@@ -404,7 +1722,44 @@
     "directions": "Медиа, экономика, бизнес, психология, право",
     "admission": "Эквивалентность школьного диплома и английский; требования по программе.",
     "funding": "Amsterdam Merit Scholarship и NL Scholarship; проверять доступность бакалаврам.",
-    "website": "https://uva.nl"
+    "website": "https://uva.nl",
+    "directionsList": [
+      "Медиа",
+      "экономика",
+      "бизнес",
+      "психология",
+      "право"
+    ],
+    "officialSource": "https://uva.nl",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Эквивалентность школьного диплома и английский; требования по программе.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 38,
@@ -415,7 +1770,43 @@
     "directions": "Международное право, политология, археология, востоковедение",
     "admission": "Эквивалентный диплом и английский по программе.",
     "funding": "LExS обычно graduate; NL Scholarship может быть доступна отдельным категориям.",
-    "website": "https://universiteitleiden.nl"
+    "website": "https://universiteitleiden.nl",
+    "directionsList": [
+      "Международное право",
+      "политология",
+      "археология",
+      "востоковедение"
+    ],
+    "officialSource": "https://universiteitleiden.nl",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Эквивалентный диплом и английский по программе.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 39,
@@ -426,7 +1817,43 @@
     "directions": "Агротехнологии, пищевые науки, экология, биотехнологии",
     "admission": "Эквивалентный аттестат, сильные профильные предметы, английский.",
     "funding": "Anne van den Ban и другие фонды; ряд грантов не для бакалавриата.",
-    "website": "https://wur.nl"
+    "website": "https://wur.nl",
+    "directionsList": [
+      "Агротехнологии",
+      "пищевые науки",
+      "экология",
+      "биотехнологии"
+    ],
+    "officialSource": "https://wur.nl",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Эквивалентный аттестат, сильные профильные предметы, английский.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 40,
@@ -437,7 +1864,43 @@
     "directions": "Электротехника, промышленный дизайн, Data Science, машиностроение",
     "admission": "Эквивалентный аттестат, математика/физика и английский.",
     "funding": "ALSP и NL Scholarship; проверять уровень обучения и критерии.",
-    "website": "https://tue.nl"
+    "website": "https://tue.nl",
+    "directionsList": [
+      "Электротехника",
+      "промышленный дизайн",
+      "Data Science",
+      "машиностроение"
+    ],
+    "officialSource": "https://tue.nl",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Эквивалентный аттестат, математика/физика и английский.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 41,
@@ -448,7 +1911,44 @@
     "directions": "Архитектура, инженерия, Computer Science, физика, химия",
     "admission": "Для бакалавриата обычно немецкий; для иностранных дипломов возможен вступительный экзамен.",
     "funding": "Плата за обучение сравнительно невысокая; ESOP — магистратура.",
-    "website": "https://ethz.ch"
+    "website": "https://ethz.ch",
+    "directionsList": [
+      "Архитектура",
+      "инженерия",
+      "Computer Science",
+      "физика",
+      "химия"
+    ],
+    "officialSource": "https://ethz.ch",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Для бакалавриата обычно немецкий; для иностранных дипломов возможен вступительный экзамен.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 42,
@@ -459,7 +1959,43 @@
     "directions": "Робототехника, микроинженерия, Computer Science, науки о жизни",
     "admission": "Для бакалавриата обычно французский; поступление зависит от диплома.",
     "funding": "Доступная базовая плата; Excellence Fellowships — graduate.",
-    "website": "https://epfl.ch"
+    "website": "https://epfl.ch",
+    "directionsList": [
+      "Робототехника",
+      "микроинженерия",
+      "Computer Science",
+      "науки о жизни"
+    ],
+    "officialSource": "https://epfl.ch",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Для бакалавриата обычно французский; поступление зависит от диплома.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 43,
@@ -470,7 +2006,43 @@
     "directions": "Медицина, финансы, биология, право",
     "admission": "Признание аттестата и немецкий для большинства бакалаврских программ.",
     "funding": "Базовая плата; ESKAS в основном исследователям и postgraduate.",
-    "website": "https://uzh.ch"
+    "website": "https://uzh.ch",
+    "directionsList": [
+      "Медицина",
+      "финансы",
+      "биология",
+      "право"
+    ],
+    "officialSource": "https://uzh.ch",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Признание аттестата и немецкий для большинства бакалаврских программ.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 44,
@@ -481,7 +2053,43 @@
     "directions": "Международные отношения, перевод, астрофизика, право",
     "admission": "Для большинства бакалаврских программ нужен французский; признание аттестата.",
     "funding": "Excellence Master Fellowships относятся к магистратуре.",
-    "website": "https://unige.ch"
+    "website": "https://unige.ch",
+    "directionsList": [
+      "Международные отношения",
+      "перевод",
+      "астрофизика",
+      "право"
+    ],
+    "officialSource": "https://unige.ch",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Для большинства бакалаврских программ нужен французский; признание аттестата.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 45,
@@ -492,7 +2100,43 @@
     "directions": "Бизнес, финансы, международные отношения, право",
     "admission": "Признание диплома и вступительный отбор; немецкий/английский по программе.",
     "funding": "Starr International Foundation и иные ограниченные awards.",
-    "website": "https://unisg.ch"
+    "website": "https://unisg.ch",
+    "directionsList": [
+      "Бизнес",
+      "финансы",
+      "международные отношения",
+      "право"
+    ],
+    "officialSource": "https://unisg.ch",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Признание диплома и вступительный отбор; немецкий/английский по программе.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 46,
@@ -503,7 +2147,44 @@
     "directions": "Инженерия, бизнес, медицина, корееведение, науки",
     "admission": "Аттестат, языковые требования TOPIK/IELTS/TOEFL и документы программы.",
     "funding": "GKS и университетские стипендии; критерии различаются.",
-    "website": "https://snu.ac.kr"
+    "website": "https://snu.ac.kr",
+    "directionsList": [
+      "Инженерия",
+      "бизнес",
+      "медицина",
+      "корееведение",
+      "науки"
+    ],
+    "officialSource": "https://snu.ac.kr",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат, языковые требования TOPIK/IELTS/TOEFL и документы программы.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 47,
@@ -514,7 +2195,43 @@
     "directions": "Computer Science, электротехника, робототехника, машиностроение",
     "admission": "Аттестат, сильная математика и науки, английский; SAT может быть дополнительным.",
     "funding": "KAIST Scholarship для принятых иностранных студентов может покрывать tuition и давать stipend.",
-    "website": "https://kaist.ac.kr"
+    "website": "https://kaist.ac.kr",
+    "directionsList": [
+      "Computer Science",
+      "электротехника",
+      "робототехника",
+      "машиностроение"
+    ],
+    "officialSource": "https://kaist.ac.kr",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат, сильная математика и науки, английский; SAT может быть дополнительным.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 48,
@@ -525,7 +2242,43 @@
     "directions": "Международные исследования, бизнес, инженерия, медицина",
     "admission": "Аттестат, языковые подтверждения и возможное интервью.",
     "funding": "UIC Admissions Scholarship и GKS; размер зависит от отбора.",
-    "website": "https://yonsei.ac.kr"
+    "website": "https://yonsei.ac.kr",
+    "directionsList": [
+      "Международные исследования",
+      "бизнес",
+      "инженерия",
+      "медицина"
+    ],
+    "officialSource": "https://yonsei.ac.kr",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат, языковые подтверждения и возможное интервью.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 49,
@@ -536,7 +2289,43 @@
     "directions": "Бизнес, международные отношения, медиа, IT",
     "admission": "Аттестат и языковые требования программы.",
     "funding": "Global Leader Scholarship и GKS; конкурсные условия.",
-    "website": "https://korea.ac.kr"
+    "website": "https://korea.ac.kr",
+    "directionsList": [
+      "Бизнес",
+      "международные отношения",
+      "медиа",
+      "IT"
+    ],
+    "officialSource": "https://korea.ac.kr",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат и языковые требования программы.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 50,
@@ -547,7 +2336,43 @@
     "directions": "Полупроводники, бизнес, ИИ, биомедицина",
     "admission": "Аттестат и TOPIK/IELTS/TOEFL по программе.",
     "funding": "Университетские scholarships и GKS; уточнять покрытие.",
-    "website": "https://skku.edu"
+    "website": "https://skku.edu",
+    "directionsList": [
+      "Полупроводники",
+      "бизнес",
+      "ИИ",
+      "биомедицина"
+    ],
+    "officialSource": "https://skku.edu",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат и TOPIK/IELTS/TOEFL по программе.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 51,
@@ -558,7 +2383,44 @@
     "directions": "Инженерия, физика, химия, право, международные отношения",
     "admission": "Аттестат/эквивалент, экзамены и языковые условия конкретного трека.",
     "funding": "MEXT и отдельные университетские программы.",
-    "website": "https://u-tokyo.ac.jp"
+    "website": "https://u-tokyo.ac.jp",
+    "directionsList": [
+      "Инженерия",
+      "физика",
+      "химия",
+      "право",
+      "международные отношения"
+    ],
+    "officialSource": "https://u-tokyo.ac.jp",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат/эквивалент, экзамены и языковые условия конкретного трека.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 52,
@@ -569,7 +2431,43 @@
     "directions": "Химия, биология, строительство, физика",
     "admission": "Аттестат, вступительные требования; Kyoto iUP имеет отдельный отбор.",
     "funding": "MEXT и поддержка Kyoto iUP для подходящих студентов.",
-    "website": "https://kyoto-u.ac.jp"
+    "website": "https://kyoto-u.ac.jp",
+    "directionsList": [
+      "Химия",
+      "биология",
+      "строительство",
+      "физика"
+    ],
+    "officialSource": "https://kyoto-u.ac.jp",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат, вступительные требования; Kyoto iUP имеет отдельный отбор.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 53,
@@ -580,7 +2478,44 @@
     "directions": "Робототехника, материалы, медицина, информатика, инженерия",
     "admission": "Аттестат, вступительный отбор и язык программы; GSEP — отдельный трек.",
     "funding": "MEXT и JASSO при выполнении условий.",
-    "website": "https://isct.ac.jp"
+    "website": "https://isct.ac.jp",
+    "directionsList": [
+      "Робототехника",
+      "материалы",
+      "медицина",
+      "информатика",
+      "инженерия"
+    ],
+    "officialSource": "https://isct.ac.jp",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат, вступительный отбор и язык программы; GSEP — отдельный трек.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 54,
@@ -591,7 +2526,44 @@
     "directions": "Медицина, иммунология, химия, инженерия, гуманитарные науки",
     "admission": "Аттестат, EJU/другие экзамены и языковые условия.",
     "funding": "MEXT и JASSO; наличие зависит от программы.",
-    "website": "https://osaka-u.ac.jp"
+    "website": "https://osaka-u.ac.jp",
+    "directionsList": [
+      "Медицина",
+      "иммунология",
+      "химия",
+      "инженерия",
+      "гуманитарные науки"
+    ],
+    "officialSource": "https://osaka-u.ac.jp",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат, EJU/другие экзамены и языковые условия.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 55,
@@ -602,7 +2574,43 @@
     "directions": "Политология, экономика, международные гуманитарные науки, инженерия",
     "admission": "Аттестат, SAT/ACT/EJU по программе, английский и эссе.",
     "funding": "MEXT, tuition waivers и JASSO; условия различаются.",
-    "website": "https://waseda.jp"
+    "website": "https://waseda.jp",
+    "directionsList": [
+      "Политология",
+      "экономика",
+      "международные гуманитарные науки",
+      "инженерия"
+    ],
+    "officialSource": "https://waseda.jp",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат, SAT/ACT/EJU по программе, английский и эссе.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 56,
@@ -613,7 +2621,43 @@
     "directions": "Computer Science, инженерия, архитектура, экономика",
     "admission": "Аттестат, языковые требования, вступительный отбор и интервью.",
     "funding": "CSC, Beijing Government Scholarship и отдельные программы.",
-    "website": "https://tsinghua.edu.cn"
+    "website": "https://tsinghua.edu.cn",
+    "directionsList": [
+      "Computer Science",
+      "инженерия",
+      "архитектура",
+      "экономика"
+    ],
+    "officialSource": "https://tsinghua.edu.cn",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат, языковые требования, вступительный отбор и интервью.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 57,
@@ -624,7 +2668,43 @@
     "directions": "Международные отношения, литература, математика, медицина",
     "admission": "Аттестат, языковые требования и вступительный отбор.",
     "funding": "CSC и университетские стипендии; Yenching Academy — graduate.",
-    "website": "https://pku.edu.cn"
+    "website": "https://pku.edu.cn",
+    "directionsList": [
+      "Международные отношения",
+      "литература",
+      "математика",
+      "медицина"
+    ],
+    "officialSource": "https://pku.edu.cn",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат, языковые требования и вступительный отбор.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 58,
@@ -635,7 +2715,43 @@
     "directions": "Экономика, финансы, журналистика, клиническая медицина",
     "admission": "Аттестат, HSK или английский по программе, возможное интервью.",
     "funding": "CSC и Shanghai Government Scholarship.",
-    "website": "https://fudan.edu.cn"
+    "website": "https://fudan.edu.cn",
+    "directionsList": [
+      "Экономика",
+      "финансы",
+      "журналистика",
+      "клиническая медицина"
+    ],
+    "officialSource": "https://fudan.edu.cn",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат, HSK или английский по программе, возможное интервью.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 59,
@@ -646,7 +2762,43 @@
     "directions": "Судостроение, машиностроение, Computer Science, бизнес",
     "admission": "Аттестат, языковые и вступительные требования программы.",
     "funding": "CSC и Shanghai Government Scholarship.",
-    "website": "https://sjtu.edu.cn"
+    "website": "https://sjtu.edu.cn",
+    "directionsList": [
+      "Судостроение",
+      "машиностроение",
+      "Computer Science",
+      "бизнес"
+    ],
+    "officialSource": "https://sjtu.edu.cn",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат, языковые и вступительные требования программы.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 60,
@@ -657,7 +2809,43 @@
     "directions": "ИИ, электронная коммерция, инженерия, сельское хозяйство",
     "admission": "Аттестат, HSK или английский и собеседование по программе.",
     "funding": "CSC и Zhejiang Provincial Government Scholarship.",
-    "website": "https://zju.edu.cn"
+    "website": "https://zju.edu.cn",
+    "directionsList": [
+      "ИИ",
+      "электронная коммерция",
+      "инженерия",
+      "сельское хозяйство"
+    ],
+    "officialSource": "https://zju.edu.cn",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат, HSK или английский и собеседование по программе.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 61,
@@ -668,7 +2856,43 @@
     "directions": "Computer Science, бизнес-аналитика, химическая инженерия, право",
     "admission": "Высокие оценки, признанная квалификация и английский; SAT/ACT зависит от диплома.",
     "funding": "ASEAN и Science & Technology scholarships; Tuition Grant может включать обязательство работы.",
-    "website": "https://nus.edu.sg"
+    "website": "https://nus.edu.sg",
+    "directionsList": [
+      "Computer Science",
+      "бизнес-аналитика",
+      "химическая инженерия",
+      "право"
+    ],
+    "officialSource": "https://nus.edu.sg",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Высокие оценки, признанная квалификация и английский; SAT/ACT зависит от диплома.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 62,
@@ -679,7 +2903,43 @@
     "directions": "Материаловедение, электротехника, коммуникации, бизнес",
     "admission": "Аттестат, признанная квалификация и английский.",
     "funding": "Nanyang Scholarship и MOE Tuition Grant с условиями.",
-    "website": "https://ntu.edu.sg"
+    "website": "https://ntu.edu.sg",
+    "directionsList": [
+      "Материаловедение",
+      "электротехника",
+      "коммуникации",
+      "бизнес"
+    ],
+    "officialSource": "https://ntu.edu.sg",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат, признанная квалификация и английский.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 63,
@@ -690,7 +2950,44 @@
     "directions": "Финансы, бухучёт, информационные системы, право, экономика",
     "admission": "Аттестат, тесты/эквивалент и интервью.",
     "funding": "Lee Kong Chian Scholars' Programme и MOE Tuition Grant.",
-    "website": "https://smu.edu.sg"
+    "website": "https://smu.edu.sg",
+    "directionsList": [
+      "Финансы",
+      "бухучёт",
+      "информационные системы",
+      "право",
+      "экономика"
+    ],
+    "officialSource": "https://smu.edu.sg",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат, тесты/эквивалент и интервью.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 64,
@@ -701,7 +2998,42 @@
     "directions": "Архитектура, инженерное проектирование, Computer Science",
     "admission": "Аттестат, признанная квалификация, английский и интервью.",
     "funding": "SUTD Global Excellence Scholarship и MOE Tuition Grant.",
-    "website": "https://sutd.edu.sg"
+    "website": "https://sutd.edu.sg",
+    "directionsList": [
+      "Архитектура",
+      "инженерное проектирование",
+      "Computer Science"
+    ],
+    "officialSource": "https://sutd.edu.sg",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат, признанная квалификация, английский и интервью.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 65,
@@ -712,7 +3044,43 @@
     "directions": "Прикладная инженерия, пищевые технологии, цифровые коммуникации, здоровье",
     "admission": "Академические документы, английский, иногда портфолио/интервью.",
     "funding": "SIT Scholarship и MOE Tuition Grant.",
-    "website": "https://singaporetech.edu.sg"
+    "website": "https://singaporetech.edu.sg",
+    "directionsList": [
+      "Прикладная инженерия",
+      "пищевые технологии",
+      "цифровые коммуникации",
+      "здоровье"
+    ],
+    "officialSource": "https://singaporetech.edu.sg",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Академические документы, английский, иногда портфолио/интервью.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 66,
@@ -723,7 +3091,44 @@
     "directions": "Биомедицина, коммерция, инженерия, право, архитектура",
     "admission": "Признанный аттестат/путь Foundation, английский и предметные требования.",
     "funding": "Melbourne International Undergraduate Scholarship; часто частичное покрытие.",
-    "website": "https://unimelb.edu.au"
+    "website": "https://unimelb.edu.au",
+    "directionsList": [
+      "Биомедицина",
+      "коммерция",
+      "инженерия",
+      "право",
+      "архитектура"
+    ],
+    "officialSource": "https://unimelb.edu.au",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Признанный аттестат/путь Foundation, английский и предметные требования.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 67,
@@ -734,7 +3139,44 @@
     "directions": "Медицина, право, ветеринария, бизнес, инженерия",
     "admission": "Признанный аттестат/Foundation/IB и английский.",
     "funding": "Vice-Chancellor's International Scholarships; суммы и покрытие разные.",
-    "website": "https://sydney.edu.au"
+    "website": "https://sydney.edu.au",
+    "directionsList": [
+      "Медицина",
+      "право",
+      "ветеринария",
+      "бизнес",
+      "инженерия"
+    ],
+    "officialSource": "https://sydney.edu.au",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Признанный аттестат/Foundation/IB и английский.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 68,
@@ -745,7 +3187,44 @@
     "directions": "Энергетика, инженерия, финансы, право, дизайн",
     "admission": "Признанный диплом и английский; требования по курсу.",
     "funding": "International Scientia Coursework Scholarship — полная или частичная в отдельных случаях.",
-    "website": "https://unsw.edu.au"
+    "website": "https://unsw.edu.au",
+    "directionsList": [
+      "Энергетика",
+      "инженерия",
+      "финансы",
+      "право",
+      "дизайн"
+    ],
+    "officialSource": "https://unsw.edu.au",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Признанный диплом и английский; требования по курсу.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 69,
@@ -756,7 +3235,43 @@
     "directions": "Международные отношения, политология, астрономия, экономика",
     "admission": "Признанный аттестат и английский.",
     "funding": "Chancellor's International Scholarship обычно даёт скидку на tuition.",
-    "website": "https://anu.edu.au"
+    "website": "https://anu.edu.au",
+    "directionsList": [
+      "Международные отношения",
+      "политология",
+      "астрономия",
+      "экономика"
+    ],
+    "officialSource": "https://anu.edu.au",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Признанный аттестат и английский.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 70,
@@ -767,7 +3282,44 @@
     "directions": "Фармация, медицина, IT, инженерия, бизнес",
     "admission": "Признанный диплом и английский.",
     "funding": "Monash International Leadership Scholarship — конкурсная полная tuition scholarship.",
-    "website": "https://monash.edu"
+    "website": "https://monash.edu",
+    "directionsList": [
+      "Фармация",
+      "медицина",
+      "IT",
+      "инженерия",
+      "бизнес"
+    ],
+    "officialSource": "https://monash.edu",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Признанный диплом и английский.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 71,
@@ -778,7 +3330,43 @@
     "directions": "Архитектура, дизайн, машиностроение, строительство",
     "admission": "Признание 12-летнего образования/подготовительного пути, вступительный тест, язык курса.",
     "funding": "Региональные DSU benefits могут включать освобождение от платы, питание/жильё и выплату при соблюдении критериев.",
-    "website": "https://polimi.it"
+    "website": "https://polimi.it",
+    "directionsList": [
+      "Архитектура",
+      "дизайн",
+      "машиностроение",
+      "строительство"
+    ],
+    "officialSource": "https://polimi.it",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Признание 12-летнего образования/подготовительного пути, вступительный тест, язык курса.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 72,
@@ -789,7 +3377,44 @@
     "directions": "Право, экономика, гуманитарные науки, инженерия, медицина",
     "admission": "Признание образования, TOLC/SAT/IMAT по курсу, язык обучения.",
     "funding": "ER.GO и Unibo Action; условия по доходу и заслугам.",
-    "website": "https://unibo.it"
+    "website": "https://unibo.it",
+    "directionsList": [
+      "Право",
+      "экономика",
+      "гуманитарные науки",
+      "инженерия",
+      "медицина"
+    ],
+    "officialSource": "https://unibo.it",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Признание образования, TOLC/SAT/IMAT по курсу, язык обучения.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 73,
@@ -800,7 +3425,44 @@
     "directions": "Археология, физика, архитектура, медицина, инженерия",
     "admission": "Признание аттестата, TOLC/IMAT и язык программы.",
     "funding": "LazioDiSCo и университетские возможности; критерии ежегодные.",
-    "website": "https://uniroma1.it"
+    "website": "https://uniroma1.it",
+    "directionsList": [
+      "Археология",
+      "физика",
+      "архитектура",
+      "медицина",
+      "инженерия"
+    ],
+    "officialSource": "https://uniroma1.it",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Признание аттестата, TOLC/IMAT и язык программы.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 74,
@@ -811,7 +3473,44 @@
     "directions": "Экономика, финансы, менеджмент, Data Science, политология",
     "admission": "Признанный аттестат, SAT/ACT или внутренний тест, английский.",
     "funding": "Bocconi4Access to Education — need-based tuition waivers.",
-    "website": "https://unibocconi.it"
+    "website": "https://unibocconi.it",
+    "directionsList": [
+      "Экономика",
+      "финансы",
+      "менеджмент",
+      "Data Science",
+      "политология"
+    ],
+    "officialSource": "https://unibocconi.it",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Признанный аттестат, SAT/ACT или внутренний тест, английский.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 75,
@@ -822,7 +3521,43 @@
     "directions": "Психология, медицина, биология, инженерия",
     "admission": "Признание аттестата, вступительный тест и язык программы.",
     "funding": "Padua International Excellence и региональные гранты Veneto.",
-    "website": "https://unipd.it"
+    "website": "https://unipd.it",
+    "directionsList": [
+      "Психология",
+      "медицина",
+      "биология",
+      "инженерия"
+    ],
+    "officialSource": "https://unipd.it",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Признание аттестата, вступительный тест и язык программы.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 76,
@@ -833,7 +3568,44 @@
     "directions": "Медицина, биология, химия, филология, экономика",
     "admission": "Омологация аттестата и требования доступа; обычно испанский/каталанский.",
     "funding": "Государственные стипендии и отдельные фонды; доступность иностранцам ограничена.",
-    "website": "https://ub.edu"
+    "website": "https://ub.edu",
+    "directionsList": [
+      "Медицина",
+      "биология",
+      "химия",
+      "филология",
+      "экономика"
+    ],
+    "officialSource": "https://ub.edu",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Омологация аттестата и требования доступа; обычно испанский/каталанский.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 77,
@@ -844,7 +3616,43 @@
     "directions": "Ветеринария, туризм, экономика, экология",
     "admission": "Омологация и процедура доступа; язык зависит от программы.",
     "funding": "Государственные и университетские гранты по критериям.",
-    "website": "https://uab.cat"
+    "website": "https://uab.cat",
+    "directionsList": [
+      "Ветеринария",
+      "туризм",
+      "экономика",
+      "экология"
+    ],
+    "officialSource": "https://uab.cat",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Омологация и процедура доступа; язык зависит от программы.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 78,
@@ -855,7 +3663,44 @@
     "directions": "Право, физика, биохимия, психология, экономика",
     "admission": "Омологация и требования PCE/доступа; часто испанский B2.",
     "funding": "Государственные и отдельные университетские стипендии.",
-    "website": "https://uam.es"
+    "website": "https://uam.es",
+    "directionsList": [
+      "Право",
+      "физика",
+      "биохимия",
+      "психология",
+      "экономика"
+    ],
+    "officialSource": "https://uam.es",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Омологация и требования PCE/доступа; часто испанский B2.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 79,
@@ -866,7 +3711,44 @@
     "directions": "Журналистика, искусство, медицина, стоматология, право",
     "admission": "Омологация и процедура доступа; испанский для большинства программ.",
     "funding": "Государственные гранты и ограниченные внутренние awards.",
-    "website": "https://ucm.es"
+    "website": "https://ucm.es",
+    "directionsList": [
+      "Журналистика",
+      "искусство",
+      "медицина",
+      "стоматология",
+      "право"
+    ],
+    "officialSource": "https://ucm.es",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Омологация и процедура доступа; испанский для большинства программ.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 80,
@@ -877,7 +3759,44 @@
     "directions": "Экономика, бизнес, политология, медиа, биомедицина",
     "admission": "Омологация и доступ; язык зависит от курса.",
     "funding": "UPF и региональные гранты; проверять eligibility иностранцев.",
-    "website": "https://upf.edu"
+    "website": "https://upf.edu",
+    "directionsList": [
+      "Экономика",
+      "бизнес",
+      "политология",
+      "медиа",
+      "биомедицина"
+    ],
+    "officialSource": "https://upf.edu",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Омологация и доступ; язык зависит от курса.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 81,
@@ -888,7 +3807,44 @@
     "directions": "Международные отношения, экономика, информатика, филология, психология",
     "admission": "Аттестат и апостиль/легализация; польский или английский по программе.",
     "funding": "NAWA и отдельные университетские программы; условия зависят от гражданства.",
-    "website": "https://uw.edu.pl"
+    "website": "https://uw.edu.pl",
+    "directionsList": [
+      "Международные отношения",
+      "экономика",
+      "информатика",
+      "филология",
+      "психология"
+    ],
+    "officialSource": "https://uw.edu.pl",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат и апостиль/легализация; польский или английский по программе.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 82,
@@ -899,7 +3855,43 @@
     "directions": "Медицина, право, международные отношения, биотехнологии",
     "admission": "Аттестат, язык программы и вступительный отбор на отдельных курсах.",
     "funding": "NAWA и ректорские стипендии при выполнении критериев.",
-    "website": "https://uj.edu.pl"
+    "website": "https://uj.edu.pl",
+    "directionsList": [
+      "Медицина",
+      "право",
+      "международные отношения",
+      "биотехнологии"
+    ],
+    "officialSource": "https://uj.edu.pl",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат, язык программы и вступительный отбор на отдельных курсах.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 83,
@@ -910,7 +3902,43 @@
     "directions": "Аэрокосмическая инженерия, Computer Science, архитектура, электротехника",
     "admission": "Аттестат, математика/физика и язык программы.",
     "funding": "NAWA и университетские awards; отдельные освобождения от платы по статусу.",
-    "website": "https://pw.edu.pl"
+    "website": "https://pw.edu.pl",
+    "directionsList": [
+      "Аэрокосмическая инженерия",
+      "Computer Science",
+      "архитектура",
+      "электротехника"
+    ],
+    "officialSource": "https://pw.edu.pl",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат, математика/физика и язык программы.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 84,
@@ -921,7 +3949,44 @@
     "directions": "IT, кибербезопасность, энергетика, геология, робототехника",
     "admission": "Аттестат и профильные предметы; английский/польский по курсу.",
     "funding": "NAWA, социальные и ректорские стипендии по правилам.",
-    "website": "https://agh.edu.pl"
+    "website": "https://agh.edu.pl",
+    "directionsList": [
+      "IT",
+      "кибербезопасность",
+      "энергетика",
+      "геология",
+      "робототехника"
+    ],
+    "officialSource": "https://agh.edu.pl",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат и профильные предметы; английский/польский по курсу.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 85,
@@ -932,7 +3997,43 @@
     "directions": "Мехатроника, информатика, архитектура, химическая технология",
     "admission": "Аттестат и профильные предметы, язык программы.",
     "funding": "NAWA и отдельные университетские гранты.",
-    "website": "https://pwr.edu.pl"
+    "website": "https://pwr.edu.pl",
+    "directionsList": [
+      "Мехатроника",
+      "информатика",
+      "архитектура",
+      "химическая технология"
+    ],
+    "officialSource": "https://pwr.edu.pl",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат и профильные предметы, язык программы.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 86,
@@ -943,7 +4044,43 @@
     "directions": "Инженерия, архитектура, Computer Engineering, международные отношения",
     "admission": "SAT/TR-YÖS или иные признанные результаты, аттестат и английский.",
     "funding": "Türkiye Scholarships и доступная плата в госвузе.",
-    "website": "https://metu.edu.tr"
+    "website": "https://metu.edu.tr",
+    "directionsList": [
+      "Инженерия",
+      "архитектура",
+      "Computer Engineering",
+      "международные отношения"
+    ],
+    "officialSource": "https://metu.edu.tr",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "SAT/TR-YÖS или иные признанные результаты, аттестат и английский.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 87,
@@ -954,7 +4091,44 @@
     "directions": "Медицина, бизнес, инженерия, право, международные отношения",
     "admission": "Академические результаты, SAT/ACT и английский по правилам набора.",
     "funding": "Университетские tuition scholarships от частичного до полного покрытия.",
-    "website": "https://ku.edu.tr"
+    "website": "https://ku.edu.tr",
+    "directionsList": [
+      "Медицина",
+      "бизнес",
+      "инженерия",
+      "право",
+      "международные отношения"
+    ],
+    "officialSource": "https://ku.edu.tr",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Академические результаты, SAT/ACT и английский по правилам набора.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 88,
@@ -965,7 +4139,43 @@
     "directions": "Computer Science, промышленная инженерия, менеджмент, искусство",
     "admission": "Аттестат, признанные тесты/результаты и английский.",
     "funding": "Вступительные стипендии вплоть до полного покрытия tuition.",
-    "website": "https://sabanciuniv.edu"
+    "website": "https://sabanciuniv.edu",
+    "directionsList": [
+      "Computer Science",
+      "промышленная инженерия",
+      "менеджмент",
+      "искусство"
+    ],
+    "officialSource": "https://sabanciuniv.edu",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат, признанные тесты/результаты и английский.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 89,
@@ -976,7 +4186,43 @@
     "directions": "Электротехника, Computer Engineering, экономика, перевод",
     "admission": "Аттестат, SAT/эквивалент и английский.",
     "funding": "Bilkent scholarships частично или полностью покрывают tuition по отбору.",
-    "website": "https://bilkent.edu.tr"
+    "website": "https://bilkent.edu.tr",
+    "directionsList": [
+      "Электротехника",
+      "Computer Engineering",
+      "экономика",
+      "перевод"
+    ],
+    "officialSource": "https://bilkent.edu.tr",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат, SAT/эквивалент и английский.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 90,
@@ -987,7 +4233,43 @@
     "directions": "Архитектура, кораблестроение, авиационная инженерия, IT",
     "admission": "SAT/TR-YÖS или другие критерии, аттестат и язык программы.",
     "funding": "Türkiye Scholarships и другие ограниченные возможности.",
-    "website": "https://itu.edu.tr"
+    "website": "https://itu.edu.tr",
+    "directionsList": [
+      "Архитектура",
+      "кораблестроение",
+      "авиационная инженерия",
+      "IT"
+    ],
+    "officialSource": "https://itu.edu.tr",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "SAT/TR-YÖS или другие критерии, аттестат и язык программы.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 91,
@@ -998,7 +4280,44 @@
     "directions": "Инженерия, медицина, сельское хозяйство, IT, бизнес",
     "admission": "Аттестат, предметные требования и английский/EmSAT по программе.",
     "funding": "Скидки и стипендии для отличников; условия зависят от гражданства и факультета.",
-    "website": "https://uaeu.ac.ae"
+    "website": "https://uaeu.ac.ae",
+    "directionsList": [
+      "Инженерия",
+      "медицина",
+      "сельское хозяйство",
+      "IT",
+      "бизнес"
+    ],
+    "officialSource": "https://uaeu.ac.ae",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат, предметные требования и английский/EmSAT по программе.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 92,
@@ -1009,7 +4328,43 @@
     "directions": "Нефтяная инженерия, робототехника, ядерная инженерия, Computer Science",
     "admission": "Сильная математика/физика, английский и конкурсный отбор.",
     "funding": "Стипендии для иностранных студентов могут покрывать tuition и другие расходы; проверить уровень программы.",
-    "website": "https://ku.ac.ae"
+    "website": "https://ku.ac.ae",
+    "directionsList": [
+      "Нефтяная инженерия",
+      "робототехника",
+      "ядерная инженерия",
+      "Computer Science"
+    ],
+    "officialSource": "https://ku.ac.ae",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Сильная математика/физика, английский и конкурсный отбор.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 93,
@@ -1020,7 +4375,44 @@
     "directions": "Экономика, Computer Science, политология, инженерия, медиа",
     "admission": "Аттестат, эссе, рекомендации и комплексный отбор; тесты по политике набора.",
     "funding": "Need-based financial aid может покрывать значительную часть расходов.",
-    "website": "https://nyuad.nyu.edu"
+    "website": "https://nyuad.nyu.edu",
+    "directionsList": [
+      "Экономика",
+      "Computer Science",
+      "политология",
+      "инженерия",
+      "медиа"
+    ],
+    "officialSource": "https://nyuad.nyu.edu",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат, эссе, рекомендации и комплексный отбор; тесты по политике набора.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 94,
@@ -1031,7 +4423,43 @@
     "directions": "Архитектура, строительство, финансы, коммуникации",
     "admission": "Аттестат, английский и SAT/дополнительные требования по курсу.",
     "funding": "Merit scholarships и финансовая помощь; полное покрытие не гарантировано.",
-    "website": "https://aus.edu"
+    "website": "https://aus.edu",
+    "directionsList": [
+      "Архитектура",
+      "строительство",
+      "финансы",
+      "коммуникации"
+    ],
+    "officialSource": "https://aus.edu",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат, английский и SAT/дополнительные требования по курсу.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 95,
@@ -1042,7 +4470,43 @@
     "directions": "Компьютерное зрение, машинное обучение, NLP, робототехника",
     "admission": "Нужен диплом бакалавра STEM для магистратуры/PhD; не программа прямого поступления после школы.",
     "funding": "Полное финансирование для многих принятых graduate students по условиям программы.",
-    "website": "https://mbzuai.ac.ae"
+    "website": "https://mbzuai.ac.ae",
+    "directionsList": [
+      "Компьютерное зрение",
+      "машинное обучение",
+      "NLP",
+      "робототехника"
+    ],
+    "officialSource": "https://mbzuai.ac.ae",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Нужен диплом бакалавра STEM для магистратуры/PhD; не программа прямого поступления после школы.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 96,
@@ -1053,7 +4517,44 @@
     "directions": "Инженерия, Computer Science, медицина, бизнес, языкознание",
     "admission": "Аттестат, академические и языковые требования курса.",
     "funding": "Стоимость обычно ниже ряда западных стран; MIS преимущественно postgraduate.",
-    "website": "https://um.edu.my"
+    "website": "https://um.edu.my",
+    "directionsList": [
+      "Инженерия",
+      "Computer Science",
+      "медицина",
+      "бизнес",
+      "языкознание"
+    ],
+    "officialSource": "https://um.edu.my",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат, академические и языковые требования курса.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 97,
@@ -1064,7 +4565,43 @@
     "directions": "Сельское хозяйство, биотехнологии, экономика, инженерия",
     "admission": "Аттестат и английский; условия по программе.",
     "funding": "Доступная плата; MIS в основном для магистратуры/PhD.",
-    "website": "https://upm.edu.my"
+    "website": "https://upm.edu.my",
+    "directionsList": [
+      "Сельское хозяйство",
+      "биотехнологии",
+      "экономика",
+      "инженерия"
+    ],
+    "officialSource": "https://upm.edu.my",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат и английский; условия по программе.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 98,
@@ -1075,7 +4612,44 @@
     "directions": "Электротехника, медицина, бизнес, право, IT",
     "admission": "Аттестат и языковые требования программы.",
     "funding": "Доступная плата и отдельные университетские возможности; MIS преимущественно postgraduate.",
-    "website": "https://ukm.my"
+    "website": "https://ukm.my",
+    "directionsList": [
+      "Электротехника",
+      "медицина",
+      "бизнес",
+      "право",
+      "IT"
+    ],
+    "officialSource": "https://ukm.my",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат и языковые требования программы.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 99,
@@ -1086,7 +4660,43 @@
     "directions": "Фармацевтика, химическая инженерия, дизайн, управление",
     "admission": "Аттестат и языковые требования курса.",
     "funding": "Доступная плата; исследовательские гранты и MIS преимущественно postgraduate.",
-    "website": "https://usm.my"
+    "website": "https://usm.my",
+    "directionsList": [
+      "Фармацевтика",
+      "химическая инженерия",
+      "дизайн",
+      "управление"
+    ],
+    "officialSource": "https://usm.my",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат и языковые требования курса.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   },
   {
     "id": 100,
@@ -1097,6 +4707,42 @@
     "directions": "Нефтегазовая инженерия, строительство, Computer Science, архитектура",
     "admission": "Аттестат, математика/физика и английский.",
     "funding": "Доступная плата и отдельные UTM awards; MIS обычно postgraduate.",
-    "website": "https://utm.my"
+    "website": "https://utm.my",
+    "directionsList": [
+      "Нефтегазовая инженерия",
+      "строительство",
+      "Computer Science",
+      "архитектура"
+    ],
+    "officialSource": "https://utm.my",
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per academic year",
+      "status": "requires-verification"
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "period": "per month",
+      "status": "requires-verification"
+    },
+    "requirements": {
+      "gpa": null,
+      "ielts": null,
+      "toefl": null,
+      "sat": null,
+      "other": "Аттестат, математика/физика и английский.",
+      "status": "requires-verification"
+    },
+    "fundingRecords": [],
+    "verification": {
+      "status": "requires-review",
+      "lastChecked": null,
+      "academicYear": null,
+      "notes": "Справочная запись. Стоимость, требования и финансирование не проверены по текущему набору."
+    }
   }
 ]
