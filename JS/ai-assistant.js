@@ -74,7 +74,7 @@
       const label = match[1] || match[3];
       const rawUrl = match[2] || match[3];
       try {
-        const url = new URL(rawUrl);
+        const url = new URL(rawUrl, window.location.origin);
         if (url.protocol === "http:" || url.protocol === "https:") {
           const anchor = document.createElement("a");
           anchor.href = url.href;
