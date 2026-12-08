@@ -61,6 +61,25 @@ function renderStatic() {
  root.innerHTML = '<div class="sp-top"><a href="student.html">← Личный кабинет</a><span>OQY · STUDENT</span></div><h1 class="sp-page-title">'+pageTitles[page]+'</h1>'+(data[page]?data[page]():'<p>Страница не найдена.</p>');
 }
 renderStatic();
+
+// Warm the next same-origin page when a user points to or tabs onto navigation.
+const prefetchedPages = new Set();
+function prefetchStudentPage(anchor) {
+ try {
+  const url = new URL(anchor.href, window.location.href);
+  if (url.origin !== window.location.origin || !/\\.html$/i.test(url.pathname) || url.pathname === window.location.pathname || prefetchedPages.has(url.href)) return;
+  prefetchedPages.add(url.href);
+  const hint = document.createElement("link");
+  hint.rel = "prefetch";
+  hint.as = "document";
+  hint.href = url.href;
+  document.head.appendChild(hint);
+ } catch {}
+}
+document.querySelectorAll(".sp-nav a[href]").forEach(anchor => {
+ anchor.addEventListener("pointerenter", () => prefetchStudentPage(anchor), { once: true, passive: true });
+ anchor.addEventListener("focus", () => prefetchStudentPage(anchor), { once: true, passive: true });
+});
 function renderRows(container, values, type, uid) {
  if (!values.length) { container.innerHTML='<p class="sp-empty">Пока здесь пусто. Добавь первую запись с помощью формы выше.</p>'; return; }
  container.innerHTML=values.map(([id,v])=>'<article class="sp-row"><div><strong>'+esc(v.title||"Без названия")+'</strong><p>'+esc(v.note||v.type||"")+'</p>'+(v.url?link(v.url,"Открыть ссылку"):"")+'<small>'+esc(v.createdAt?new Date(v.createdAt).toLocaleDateString("ru-RU"):"")+'</small></div><button class="sp-remove" data-id="'+esc(id)+'" type="button">Удалить</button></article>').join("");
