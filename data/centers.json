@@ -12,7 +12,12 @@
         "IELTS"
       ],
       "website": "https://studyroom.com.kz/en/",
-      "source": "https://studyroom.com.kz/en/"
+      "source": "https://studyroom.com.kz/en/",
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": "https://studyroom.com.kz/en/"
+      }
     },
     {
       "id": "ctg-almaty",
@@ -24,7 +29,12 @@
         "IELTS"
       ],
       "website": "https://ctgroup.kz/",
-      "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners"
+      "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners",
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners"
+      }
     },
     {
       "id": "toptier-almaty",
@@ -36,7 +46,12 @@
         "IELTS"
       ],
       "website": "https://www.toptier.kz/",
-      "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners"
+      "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners",
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners"
+      }
     },
     {
       "id": "edustream-almaty",
@@ -48,7 +63,12 @@
         "IELTS"
       ],
       "website": "https://www.edustream.kz/",
-      "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners"
+      "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners",
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners"
+      }
     },
     {
       "id": "angelstream-almaty",
@@ -60,7 +80,12 @@
         "IELTS"
       ],
       "website": "https://www.angelstream.com/",
-      "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners"
+      "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners",
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners"
+      }
     },
     {
       "id": "mia-almaty",
@@ -72,7 +97,12 @@
         "IELTS"
       ],
       "website": "https://miaeducation.kz/podgotovka-k-ielts",
-      "source": "https://miaeducation.kz/podgotovka-k-ielts"
+      "source": "https://miaeducation.kz/podgotovka-k-ielts",
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": "https://miaeducation.kz/podgotovka-k-ielts"
+      }
     },
     {
       "id": "gsc-almaty",
@@ -84,7 +114,12 @@
         "IELTS"
       ],
       "website": "https://gscstudy.kz/",
-      "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners"
+      "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners",
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners"
+      }
     },
     {
       "id": "study-link-almaty",
@@ -96,7 +131,12 @@
         "IELTS"
       ],
       "website": "https://studylink.kz/",
-      "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners"
+      "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners",
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners"
+      }
     },
     {
       "id": "gsc-astana",
@@ -108,7 +148,12 @@
         "IELTS"
       ],
       "website": "https://gscstudy.kz/",
-      "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners"
+      "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners",
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners"
+      }
     },
     {
       "id": "alevel-astana",
@@ -120,7 +165,12 @@
         "IELTS"
       ],
       "website": "https://alevel.kz/",
-      "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners"
+      "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners",
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners"
+      }
     },
     {
       "id": "canada-house-astana",
@@ -132,7 +182,12 @@
         "IELTS"
       ],
       "website": "https://canadahouse.kz/",
-      "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners"
+      "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners",
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners"
+      }
     },
     {
       "id": "best-oskemen",
@@ -144,7 +199,12 @@
         "IELTS"
       ],
       "website": "https://www.best-ukg.kz/",
-      "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners"
+      "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners",
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners"
+      }
     },
     {
       "id": "hampton-petropavl",
@@ -156,7 +216,12 @@
         "IELTS"
       ],
       "website": "https://hsl.kz/",
-      "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners"
+      "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners",
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners"
+      }
     },
     {
       "id": "gsc-shymkent",
@@ -168,7 +233,12 @@
         "IELTS"
       ],
       "website": "https://gscstudy.kz/",
-      "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners"
+      "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners",
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners"
+      }
     },
     {
       "id": "istudy-pavlodar",
@@ -180,7 +250,12 @@
         "IELTS"
       ],
       "website": "https://www.instagram.com/studycenter_istudy_kz/",
-      "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners"
+      "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners",
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": "https://kazakhstan.britishcouncil.org/ru/exam/ielts/partnership/partners"
+      }
     },
     {
       "id": "aiplus-network",
@@ -217,7 +292,11 @@
       "website": "https://mektep.aiplus.kz/",
       "instagram": "aiplus.kz",
       "source": null,
-      "verification": "user-provided"
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": null
+      }
     },
     {
       "id": "zerdeli-network",
@@ -256,7 +335,11 @@
       ],
       "instagram": "zerdeli.ubt",
       "source": null,
-      "verification": "user-provided"
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": null
+      }
     },
     {
       "id": "dostyq-network",
@@ -284,7 +367,11 @@
       "website": "https://dostyq.org.kz/",
       "instagram": "dostyqonline",
       "source": null,
-      "verification": "user-provided"
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": null
+      }
     },
     {
       "id": "tesla-education",
@@ -307,7 +394,11 @@
       ],
       "instagram": "teslaedu.ent",
       "source": null,
-      "verification": "user-provided"
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": null
+      }
     },
     {
       "id": "intellect-astana",
@@ -330,7 +421,11 @@
       ],
       "website": "https://pmci.kz/",
       "source": null,
-      "verification": "user-provided"
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": null
+      }
     },
     {
       "id": "alem-study-astana",
@@ -352,7 +447,11 @@
       ],
       "instagram": "alemstudy.kz",
       "source": null,
-      "verification": "user-provided"
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": null
+      }
     },
     {
       "id": "edtech-almaty",
@@ -372,7 +471,11 @@
       ],
       "instagram": "edtechlife",
       "source": null,
-      "verification": "user-provided"
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": null
+      }
     },
     {
       "id": "juz40-online",
@@ -393,7 +496,11 @@
       ],
       "instagram": "juz40_online",
       "source": null,
-      "verification": "user-provided"
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": null
+      }
     },
     {
       "id": "umskul-kz",
@@ -412,7 +519,11 @@
       ],
       "instagram": "umschool_kz",
       "source": null,
-      "verification": "user-provided"
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": null
+      }
     },
     {
       "id": "easyent-online",
@@ -432,7 +543,11 @@
       ],
       "instagram": "easyent_",
       "source": null,
-      "verification": "user-provided"
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": null
+      }
     },
     {
       "id": "ctg-network",
@@ -459,7 +574,11 @@
       "email": "info@ctgroup.kz",
       "website": "https://ctgroup.kz/",
       "source": null,
-      "verification": "user-provided"
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": null
+      }
     },
     {
       "id": "ivy-league",
@@ -483,7 +602,11 @@
       ],
       "instagram": "ivyleague_edu",
       "source": null,
-      "verification": "user-provided"
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": null
+      }
     },
     {
       "id": "sat-academy-almaty",
@@ -504,7 +627,11 @@
         "+7 707 737-13-47"
       ],
       "source": null,
-      "verification": "user-provided"
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": null
+      }
     },
     {
       "id": "interpress-network",
@@ -531,7 +658,11 @@
       ],
       "instagram": "interpress_official",
       "source": null,
-      "verification": "user-provided"
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": null
+      }
     },
     {
       "id": "ielts-embassy-almaty",
@@ -553,7 +684,11 @@
       ],
       "instagram": "ielts.embassy",
       "source": null,
-      "verification": "user-provided"
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": null
+      }
     },
     {
       "id": "idp-ielts-kazakhstan",
@@ -579,7 +714,11 @@
       ],
       "instagram": "ieltsbyidp",
       "source": null,
-      "verification": "user-provided"
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": null
+      }
     },
     {
       "id": "toptier-online",
@@ -602,7 +741,11 @@
       "website": "https://www.toptier.kz/",
       "instagram": "toptier_ielts",
       "source": null,
-      "verification": "user-provided"
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": null
+      }
     },
     {
       "id": "smartestprep-astana",
@@ -625,7 +768,11 @@
       "website": "https://smartestprep.com/",
       "instagram": "smartestprep",
       "source": null,
-      "verification": "user-provided"
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": null
+      }
     },
     {
       "id": "ronalyn-aktobe",
@@ -646,7 +793,11 @@
         "+7 701 674-37-42"
       ],
       "source": null,
-      "verification": "user-provided"
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": null
+      }
     },
     {
       "id": "brixton-aktobe",
@@ -665,7 +816,11 @@
       "address": "пр. Алии Молдагуловой, 11Б; мкр. Алтын Орда, 51в",
       "phones": [],
       "source": null,
-      "verification": "user-provided"
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": null
+      }
     },
     {
       "id": "prime-academy-aktobe",
@@ -686,7 +841,11 @@
         "+7 700 982-60-81"
       ],
       "source": null,
-      "verification": "user-provided"
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": null
+      }
     },
     {
       "id": "hogwarts-aktobe",
@@ -704,7 +863,11 @@
         "+7 771 181-72-22"
       ],
       "source": null,
-      "verification": "user-provided"
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": null
+      }
     },
     {
       "id": "opportunity-aktau",
@@ -725,7 +888,11 @@
         "+7 705 474-18-18"
       ],
       "source": null,
-      "verification": "user-provided"
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": null
+      }
     },
     {
       "id": "nomad-atyrau",
@@ -745,7 +912,11 @@
         "+7 702 111-72-00"
       ],
       "source": null,
-      "verification": "user-provided"
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": null
+      }
     },
     {
       "id": "travel-atyrau",
@@ -766,7 +937,11 @@
         "+7 701 884-26-30"
       ],
       "source": null,
-      "verification": "user-provided"
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": null
+      }
     },
     {
       "id": "destination-uralsk",
@@ -787,7 +962,11 @@
         "+7 707 199-53-32"
       ],
       "source": null,
-      "verification": "user-provided"
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": null
+      }
     },
     {
       "id": "grandluxe-kostanay",
@@ -808,7 +987,11 @@
         "+7 705 558-92-19"
       ],
       "source": null,
-      "verification": "user-provided"
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": null
+      }
     },
     {
       "id": "language-transform-petropavl",
@@ -829,7 +1012,11 @@
         "+7 705 775-07-20"
       ],
       "source": null,
-      "verification": "user-provided"
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": null
+      }
     },
     {
       "id": "istudy-pavlodar-local",
@@ -850,7 +1037,11 @@
         "+7 777 454-52-89"
       ],
       "source": null,
-      "verification": "user-provided"
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": null
+      }
     },
     {
       "id": "winwin-semey",
@@ -872,7 +1063,11 @@
         "+7 707 151-58-09"
       ],
       "source": null,
-      "verification": "user-provided"
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": null
+      }
     },
     {
       "id": "unique-taldykorgan",
@@ -893,7 +1088,11 @@
         "+7 708 426-35-75"
       ],
       "source": null,
-      "verification": "user-provided"
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null,
+        "source": null
+      }
     }
   ],
   "dataNote": "Новые записи добавлены из предоставленного пользователем списка и не прошли независимую проверку. Перед публикацией необходимо проверить контакты, филиалы, сайты и актуальность программ."
