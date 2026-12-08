@@ -1,6 +1,6 @@
 "use strict";
 import { auth, database } from "./firebase.js";
-import { onAuthStateChanged, signOut, updateProfile } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
+import { onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
 import { ref, get, set, update, remove, push, serverTimestamp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-database.js";
 
 const page = document.body.dataset.page;
@@ -56,11 +56,13 @@ function renderStatic() {
  ])+'<p class="sp-note">Не отправляй документы и персональные данные через сторонние сайты без проверки официального домена. Дедлайны здесь намеренно не указаны, поскольку они меняются.</p>',
  favorites: () => '<section class="sp-hero"><span class="sp-eyebrow">SAVED ITEMS</span><h1>Избранное</h1><p>Сохраняй образовательные центры и возможности, чтобы быстро вернуться к ним позже.</p></section><section class="sp-panel"><form id="favoriteForm" class="sp-form"><label>Название центра или возможности<input name="title" required maxlength="120" placeholder="Например, образовательный центр"></label><label>Ссылка (необязательно)<input name="url" type="url" placeholder="https://..."></label><button class="sp-button" type="submit">Добавить в избранное</button></form><div id="favoriteList" class="sp-list"></div></section>',
  applications: () => '<section class="sp-hero"><span class="sp-eyebrow">APPLICATION TRACKER</span><h1>Мои заявки</h1><p>Веди личный список заявок и отмечай этапы поступления или обращения в образовательные центры.</p></section><section class="sp-panel"><form id="applicationForm" class="sp-form"><label>Название заявки<input name="title" required maxlength="140" placeholder="Например, консультация по поступлению"></label><label>Тип<select name="type"><option>Университет</option><option>Грант / стипендия</option><option>Образовательный центр</option><option>Другое</option></select></label><label>Комментарий<textarea name="note" rows="3" maxlength="500" placeholder="Дедлайн, контакт или следующий шаг"></textarea></label><button class="sp-button" type="submit">Добавить заявку</button></form><div id="applicationList" class="sp-list"></div></section>',
- profile: () => '<section class="sp-hero"><span class="sp-eyebrow">PERSONAL PROFILE</span><h1>Мой профиль</h1><p>Обновляй данные, чтобы держать образовательные цели в одном месте.</p></section><section class="sp-panel"><form id="profileForm" class="sp-form"><label>Имя<input name="name" required maxlength="80"></label><label>Город<input name="city" maxlength="80" placeholder="Актобе"></label><label>Класс<input name="grade" maxlength="30" placeholder="10 класс"></label><label>Цель / направление<input name="goal" maxlength="140" placeholder="Например, Computer Science"></label><label>Email<input name="email" type="email" disabled></label><button class="sp-button" type="submit">Сохранить изменения</button></form><p id="profileMessage" class="sp-note" aria-live="polite"></p></section>'
+ profile: () => '<section class="sp-hero"><span class="sp-eyebrow">STUDENT PROFILE</span><h1>Единый профиль ученика</h1><p>Заполни образовательные данные один раз — OQY сможет учитывать их при подборе университетов, грантов и построении плана поступления.</p><span class="sp-status">Данные доступны только в твоём аккаунте</span></section><form id="profileForm" class="sp-profile-form"><section class="sp-panel"><div class="sp-profile-section-head"><span class="sp-tag">01 · ОСНОВНОЕ</span><h2>О тебе</h2><p>Минимум личных данных, необходимых для работы платформы.</p></div><div class="sp-profile-grid"><label>Имя<input name="name" required maxlength="80" autocomplete="name"></label><label>Email<input name="email" type="email" disabled></label><label>Город<input name="city" maxlength="80" placeholder="Например, Актобе"></label><label>Страна проживания<select name="residenceCountry"><option value="">Не выбрано</option><option>Казахстан</option><option>Узбекистан</option><option>Кыргызстан</option><option>Другая страна</option></select></label><label>Класс / курс<input name="grade" maxlength="30" placeholder="Например, 10 класс"></label><label>Планируемый год поступления<select name="entryYear"><option value="">Пока не определился</option><option>2027</option><option>2028</option><option>2029</option><option>2030</option><option>2031</option><option>Позже</option></select></label></div></section><section class="sp-panel"><div class="sp-profile-section-head"><span class="sp-tag">02 · ЦЕЛИ</span><h2>Образовательные цели</h2><p>Поможет ИИ и каталогу отбирать релевантные варианты.</p></div><div class="sp-profile-grid"><label>Главное направление<select name="goal"><option value="">Пока не выбрано</option><option>Информатика и программирование</option><option>Инженерия и технологии</option><option>Экономика и бизнес</option><option>Медицина и биология</option><option>Право и международные отношения</option><option>Естественные науки</option><option>Гуманитарные науки</option><option>Другое / пока не знаю</option></select></label><label>Уровень образования<select name="studyLevel"><option value="bachelor">Бакалавриат</option><option value="college">Колледж</option><option value="undecided">Пока не определился</option></select></label><label class="sp-profile-wide">Предпочитаемые страны<input name="targetCountries" maxlength="180" placeholder="Например: США, Сингапур, Италия"></label><label>Финансирование<select name="fundingNeed"><option value="full">Нужна полная стипендия</option><option value="partial">Подойдёт частичная стипендия</option><option value="any">Рассматриваю разные варианты</option><option value="self">Могу оплачивать обучение</option></select></label><label>Формат обучения<select name="studyLanguage"><option value="">Не важно / пока не знаю</option><option>Английский</option><option>Русский</option><option>Казахский</option><option>Язык страны</option></select></label></div></section><section class="sp-panel"><div class="sp-profile-section-head"><span class="sp-tag">03 · АКАДЕМИЧЕСКИЙ ПРОФИЛЬ</span><h2>Текущая подготовка</h2><p>Указывай только те результаты, которые уже есть. Необязательные поля можно оставить пустыми.</p></div><div class="sp-profile-grid"><label>Средний балл / GPA<input name="gpa" maxlength="20" placeholder="Например: 4.1 из 5"></label><label>Уровень английского<select name="englishLevel"><option value="">Не оценивал</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option><option>C2</option></select></label><label>IELTS (если сдавал)<input name="ieltsScore" inputmode="decimal" maxlength="5" placeholder="Например: 6.5"></label><label>SAT (если сдавал)<input name="satScore" inputmode="numeric" maxlength="4" placeholder="Например: 1450"></label><label>ЕНТ (если сдавал)<input name="entScore" inputmode="numeric" maxlength="3" placeholder="Например: 120"></label><label>Профильные предметы<input name="subjects" maxlength="140" placeholder="Например: математика, информатика"></label></div></section><section class="sp-panel"><div class="sp-profile-section-head"><span class="sp-tag">04 · ПЛАНИРОВАНИЕ</span><h2>Твои приоритеты</h2><p>Эти настройки помогут расставлять приоритеты в рекомендациях.</p></div><div class="sp-profile-grid"><label>Приоритет при выборе вуза<select name="universityPriority"><option value="">Не выбрано</option><option>Полное финансирование</option><option>Качество программы</option><option>Репутация университета</option><option>Безопасность и условия жизни</option><option>Возможность трудоустройства</option></select></label><label>Готовность изучать новый язык<select name="newLanguage"><option value="">Не выбрано</option><option>Да</option><option>Возможно</option><option>Предпочитаю обучение на знакомом языке</option></select></label></div></section><section class="sp-profile-save"><p id="profileMessage" class="sp-note" aria-live="polite">Изменения сохраняются в твоём аккаунте OQY.</p><button class="sp-button" type="submit">Сохранить профиль</button></section></form>
  };
  root.innerHTML = '<div class="sp-top"><a href="student.html">← Личный кабинет</a><span>OQY · STUDENT</span></div><h1 class="sp-page-title">'+pageTitles[page]+'</h1>'+(data[page]?data[page]():'<p>Страница не найдена.</p>');
 }
 renderStatic();
+// Show static page content immediately; Firebase profile refresh happens asynchronously.
+root.hidden = false;
 function renderRows(container, values, type, uid) {
  if (!values.length) { container.innerHTML='<p class="sp-empty">Пока здесь пусто. Добавь первую запись с помощью формы выше.</p>'; return; }
  container.innerHTML=values.map(([id,v])=>'<article class="sp-row"><div><strong>'+esc(v.title||"Без названия")+'</strong><p>'+esc(v.note||v.type||"")+'</p>'+(v.url?link(v.url,"Открыть ссылку"):"")+'<small>'+esc(v.createdAt?new Date(v.createdAt).toLocaleDateString("ru-RU"):"")+'</small></div><button class="sp-remove" data-id="'+esc(id)+'" type="button">Удалить</button></article>').join("");
@@ -73,21 +75,62 @@ async function loadCollection(uid,type,container) {
 }
 onAuthStateChanged(auth, async user => {
  if(!user){window.location.replace("login.html");return;}
+ // Restore cached profile instantly while Firebase refreshes it.
+ let cachedProfile = {};
+ try { cachedProfile = JSON.parse(sessionStorage.getItem("oqy-profile-"+user.uid) || "{}"); } catch {}
+ const cachedName = cachedProfile.name || user.displayName || "Ученик";
+ const cachedNameNode = document.getElementById("accountName");
+ const cachedInitialNode = document.getElementById("accountInitial");
+ const cachedPlanNode = document.getElementById("accountPlan");
+ if(cachedNameNode) cachedNameNode.textContent = cachedName;
+ if(cachedInitialNode) cachedInitialNode.textContent = cachedName.charAt(0).toUpperCase();
+ if(cachedPlanNode) cachedPlanNode.textContent = cachedProfile.plan === "premium" ? "Premium" : "Free";
+ if(page === "profile" && cachedProfile.name) {
+  const cachedForm = document.getElementById("profileForm");
+  if(cachedForm) Object.entries(cachedProfile).forEach(([key,value]) => { if(cachedForm.elements[key]) cachedForm.elements[key].value = value ?? ""; });
+  if(cachedForm?.elements.email) cachedForm.elements.email.value = user.email || "";
+ }
  try {
   const snap=await get(ref(database,"users/"+user.uid));
   if(!snap.exists()||snap.val().role!=="student"){await signOut(auth);window.location.replace("login.html");return;}
   const profile=snap.val()||{};
+  try { sessionStorage.setItem("oqy-profile-"+user.uid, JSON.stringify(profile)); } catch {}
   const name=profile.name||user.displayName||"Ученик";
-  document.getElementById("accountName").textContent=name;
-  document.getElementById("accountInitial").textContent=name.charAt(0).toUpperCase();
-  document.getElementById("accountPlan").textContent=profile.plan==="premium"?"Premium":"Free";
+  const accountName=document.getElementById("accountName");
+  const accountInitial=document.getElementById("accountInitial");
+  const accountPlan=document.getElementById("accountPlan");
+  if(accountName) accountName.textContent=name;
+  if(accountInitial) accountInitial.textContent=name.charAt(0).toUpperCase();
+  if(accountPlan) accountPlan.textContent=profile.plan==="premium"?"Premium":"Free";
   root.hidden=false;
   if(page==="universities") initUniversityCatalog();
   if(page==="profile"){
    const f=document.getElementById("profileForm");
-   f.elements.name.value=profile.name||name;f.elements.city.value=profile.city||"";
-   f.elements.grade.value=profile.grade||"";f.elements.goal.value=profile.goal||"";f.elements.email.value=user.email||"";
-   f.addEventListener("submit",async e=>{e.preventDefault();const values={name:f.elements.name.value.trim(),city:f.elements.city.value.trim(),grade:f.elements.grade.value.trim(),goal:f.elements.goal.value.trim()};if(!values.name)return;await update(ref(database,"users/"+user.uid),values);await updateProfile(user,{displayName:values.name});document.getElementById("profileMessage").textContent="Профиль сохранён.";document.getElementById("accountName").textContent=values.name;document.getElementById("accountInitial").textContent=values.name[0].toUpperCase();});
+   const profileFields=["name","city","residenceCountry","grade","entryYear","goal","studyLevel","targetCountries","fundingNeed","studyLanguage","gpa","englishLevel","ieltsScore","satScore","entScore","subjects","universityPriority","newLanguage"];
+   f.elements.name.value=profile.name||name;
+   f.elements.email.value=user.email||"";
+   profileFields.filter(key=>key!=="name").forEach(key=>{if(f.elements[key])f.elements[key].value=profile[key]??"";});
+   f.addEventListener("submit",async e=>{
+    e.preventDefault();
+    const button=f.querySelector('button[type="submit"]'),message=document.getElementById("profileMessage");
+    const values={};
+    profileFields.forEach(key=>{values[key]=String(f.elements[key]?.value||"").trim();});
+    if(!values.name){message.textContent="Укажи имя, чтобы сохранить профиль.";return;}
+    if(values.ieltsScore&&!/^(0|[1-8](\.0|\.5)?|9(\.0)?)$/.test(values.ieltsScore)){message.textContent="Проверь формат IELTS: например, 6.5.";return;}
+    if(values.satScore&&(!/^\d{3,4}$/.test(values.satScore)||Number(values.satScore)>1600)){message.textContent="Проверь результат SAT (до 1600).";return;}
+    if(values.entScore&&(!/^\d{1,3}$/.test(values.entScore)||Number(values.entScore)>140)){message.textContent="Проверь результат ЕНТ.";return;}
+    button.disabled=true;button.textContent="Сохраняем…";message.textContent="";
+    try{
+     await update(ref(database,"users/"+user.uid),values);
+     try { sessionStorage.setItem("oqy-profile-"+user.uid, JSON.stringify({...profile,...values})); } catch {}
+     message.textContent="Профиль успешно сохранён. OQY сможет использовать эти данные для персональных рекомендаций.";
+     const accountName=document.getElementById("accountName");
+     const accountInitial=document.getElementById("accountInitial");
+     if(accountName) accountName.textContent=values.name;
+     if(accountInitial) accountInitial.textContent=values.name.charAt(0).toUpperCase();
+    }catch(error){console.error("Profile save failed",error);message.textContent="Не удалось сохранить изменения. Проверь подключение и попробуй ещё раз.";}
+    finally{button.disabled=false;button.textContent="Сохранить профиль";}
+   });
   }
   if(page==="favorites"||page==="applications"){
    const type=page==="favorites"?"favorites":"applications";
