@@ -49,6 +49,20 @@
   const history = [];
   let busy = false;
 
+  function syncVisualViewport() {
+    const viewport = window.visualViewport;
+    if (!viewport) return;
+    root.style.setProperty("--oqy-visual-height", viewport.height + "px");
+    const keyboardInset = Math.max(0, window.innerHeight - viewport.height - viewport.offsetTop);
+    if (!panel.hidden) root.style.bottom = Math.max(12, keyboardInset + 10) + "px";
+    else root.style.bottom = "12px";
+  }
+  if (window.visualViewport) {
+    window.visualViewport.addEventListener("resize", syncVisualViewport, { passive: true });
+    window.visualViewport.addEventListener("scroll", syncVisualViewport, { passive: true });
+    syncVisualViewport();
+  }
+
   modes.forEach(([value, label]) => {
     const option = document.createElement("option");
     option.value = value;
@@ -112,7 +126,9 @@
   function openPanel() {
     panel.hidden = false;
     launcher.hidden = true;
+    syncVisualViewport();
     input.focus();
+    requestAnimationFrame(syncVisualViewport);
   }
   function closePanel() {
     panel.hidden = true;
