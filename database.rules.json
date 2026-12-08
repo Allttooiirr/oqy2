@@ -36,6 +36,12 @@
         ".write": "auth != null && auth.uid === $uid"
       }
     },
+    "studentTasks": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid"
+      }
+    },
     "studentGoals": {
       "$uid": {
         ".read": "auth != null && auth.uid === $uid",
