@@ -66,3 +66,12 @@
 #universityDetail>section{padding:16px;border:1px solid #e6eaf2;border-radius:12px}
 #universityDetail h1{font-size:clamp(27px,5vw,42px);overflow-wrap:anywhere}
 @media(max-width:600px){.uni-tools,.uni-calc-fields{grid-template-columns:1fr}.uni-card-actions{align-items:flex-start;flex-direction:column}.uni-compare-grid{grid-template-columns:1fr}}
+
+
+.sp-related-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:16px}
+.sp-related-head h2{margin:8px 0}
+.sp-related-head p{font-size:12px;color:#7b879a;line-height:1.6}
+.sp-related-head>a{white-space:nowrap;color:#4169e1;font-size:12px;font-weight:700}
+.sp-center-city{display:flex;align-items:center;gap:12px;margin:12px 0 18px;font-size:12px;font-weight:700;color:#667085}
+.sp-center-city select{max-width:260px;width:100%;padding:10px;border:1px solid #e2e7f0;border-radius:10px;background:#fff}
+@media(max-width:600px){.sp-related-head{flex-direction:column}.sp-center-city{align-items:stretch;flex-direction:column}.sp-center-city select{max-width:none}}
