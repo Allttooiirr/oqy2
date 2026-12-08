@@ -52,7 +52,7 @@ document.addEventListener("DOMContentLoaded", async () => {
    const itemRef=ref(database,"favorites/"+user.uid+"/"+button.dataset.favoriteId);
    const existing=await get(itemRef);
    if(existing.exists()){button.textContent="✓ Уже в избранном";return;}
-   await set(itemRef,{title:button.dataset.favoriteName,url:button.dataset.favoriteUrl,centerId:button.dataset.favoriteId,createdAt:Date.now()});
+   await set(itemRef,{title:button.dataset.favoriteName,url:"center.html?id="+encodeURIComponent(button.dataset.favoriteId),officialWebsite:button.dataset.favoriteUrl,centerId:button.dataset.favoriteId,type:"center",createdAt:Date.now()});
    button.textContent="✓ Сохранено";
   }catch(error){console.error("Favorite save failed",error);button.textContent="Ошибка сохранения";}
   finally{button.disabled=false;}
