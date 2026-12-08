@@ -115,6 +115,7 @@ async function refreshDeadlineNotice(uid){
 // Render the page immediately. Authentication and profile hydration run in the background.
 root.hidden = false;
 if (page === "universities") initUniversityCatalog();
+if (page === "grants") initGrantCatalog();
 
 let authRun = 0;
 onAuthStateChanged(auth, user => {
@@ -144,7 +145,9 @@ async function hydrateStudentPage(user, run) {
   const profile = snap.val() || {};
   const name = profile.name || user.displayName || "Ученик";
 
-  if (page === "university") await initUniversityDetail(user);\n\n  if (page === "path") {
+  if (page === "university") await initUniversityDetail(user);
+
+  if (page === "path") {
    const steps = [
     ["goal", "Определи цель", "Выбери экзамен, школу или направление университета.", "profile.html"],
     ["diagnostic", "Оцени текущий уровень", "Пройди стартовую диагностику и зафиксируй результат.", "sat.html"],
