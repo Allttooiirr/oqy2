@@ -59,7 +59,46 @@ function getKnowledge(message) {
     officialWebsite: item.website
   }));
 
-  return { platform: base, universities: selected };
+  let centers = [], grants = [];
+  try {
+    const file = path.join(process.cwd(), "data", "centers.json");
+    const parsed = JSON.parse(fs.readFileSync(file, "utf8"));
+    centers = parsed.centers || [];
+  } catch (_) {}
+  try {
+    const file = path.join(process.cwd(), "data", "grants.json");
+    const parsed = JSON.parse(fs.readFileSync(file, "utf8"));
+    grants = parsed.programs || [];
+  } catch (_) {}
+
+  const rankedCenters = centers.map(item => {
+    const haystack = [item.name, item.city, ...(item.cities || []), item.kind, ...(item.tracks || [])].join(" ").toLowerCase();
+    const score = terms.reduce((sum, term) => sum + (haystack.includes(term) ? 1 : 0), 0);
+    return { item, score };
+  }).filter(x => x.score > 0).sort((a, b) => b.score - a.score).slice(0, 6);
+
+  const rankedGrants = grants.map(item => {
+    const haystack = [item.name, item.country, item.provider, item.eligibility].join(" ").toLowerCase();
+    const score = terms.reduce((sum, term) => sum + (haystack.includes(term) ? 1 : 0), 0);
+    return { item, score };
+  }).filter(x => x.score > 0).sort((a, b) => b.score - a.score).slice(0, 5);
+
+  return {
+    platform: base,
+    universities: selected.map(item => ({ ...item, oqyProfile: "/university.html?id=" + encodeURIComponent(ranked.find(x => x.item.name === item.name)?.item.id) })),
+    centers: rankedCenters.map(({ item }) => ({
+      name: item.name, cities: item.cities?.length ? item.cities : [item.city],
+      tracks: item.tracks || [], officialWebsite: item.website || null,
+      source: item.source || null, verificationStatus: item.verification?.status || "requires-review",
+      oqyProfile: "/center.html?id=" + encodeURIComponent(item.id)
+    })),
+    grants: rankedGrants.map(({ item }) => ({
+      name: item.name, country: item.country, provider: item.provider,
+      officialSource: item.officialSource, eligibility: item.eligibility,
+      fundingType: item.fundingType, coverage: item.coverage,
+      deadline: item.deadline, verificationStatus: item.verification?.status || "requires-review"
+    }))
+  };
 }
 
 module.exports = async function handler(req, res) {
