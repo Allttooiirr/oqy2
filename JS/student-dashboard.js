@@ -55,6 +55,12 @@ async function loadDashboard(uid) {
   const taskEntries = Object.entries(tasks).filter(([,item]) => item && typeof item === "object");
   const activeTasks = taskEntries.filter(([,item]) => item.done !== true);
   const configuredExams = Object.keys(exams).filter(key => examGoals[key] && typeof examGoals[key] === "object" && (examGoals[key].current || examGoals[key].target || examGoals[key].focus));
+  window.OQYStudyContext = Object.fromEntries(configuredExams.map(key => [exams[key], {
+    current: String(examGoals[key].current || "").slice(0,80),
+    target: String(examGoals[key].target || "").slice(0,80),
+    sessionsPerWeek: Number(examGoals[key].days || 0),
+    focus: String(examGoals[key].focus || "").slice(0,120)
+  }]));
   const pathSteps = ["goal","diagnostic","plan","practice","opportunities","application"];
   const completedSteps = pathSteps.filter(key => pathState[key] === true).length;
 
