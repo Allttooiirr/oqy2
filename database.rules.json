@@ -32,6 +32,18 @@
         ".write": "auth != null && auth.uid === $uid"
       }
     },
+    "examProfiles": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid"
+      }
+    },
+    "examProgress": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid"
+      }
+    },
     "trackedGrants": {
       "$uid": {
         ".read": "auth != null && auth.uid === $uid",
