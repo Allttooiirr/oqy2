@@ -1,0 +1,188 @@
+{
+  "updatedAt": "2026-12-08",
+  "programs": [
+    {
+      "id": "nus-international-undergraduate",
+      "name": "NUS International Undergraduate Scholarship",
+      "country": "Сингапур",
+      "provider": "National University of Singapore",
+      "level": "Бакалавриат",
+      "fundingType": "full",
+      "coverage": {
+        "tuition": "100% subsidised tuition after MOE Tuition Grant",
+        "housing": "S$5,000 annual accommodation allowance",
+        "living": "S$5,800 annual living allowance",
+        "meals": null,
+        "travel": null,
+        "other": "S$1,750 one-time computer allowance"
+      },
+      "amount": {
+        "currency": "SGD",
+        "tuitionPercent": 100,
+        "annualLiving": 5800,
+        "annualHousing": 5000,
+        "oneTimeComputer": 1750
+      },
+      "eligibility": "Иностранные абитуриенты всех стран, кроме граждан Сингапура; сильная академическая успеваемость, лидерство и внеучебные достижения; поступление на очную программу бакалавриата. Условия MOE Tuition Grant включают обязательства по работе в Сингапуре для иностранных студентов.",
+      "requiredDocuments": [
+        "Документы на поступление в NUS; полный перечень проверять в официальной заявке"
+      ],
+      "countries": [
+        "Все страны, кроме Сингапура"
+      ],
+      "deadline": null,
+      "universityIds": [
+        91
+      ],
+      "officialSource": "https://www.nus.edu.sg/oam/scholarships/scholarships-for-freshmen-international-students/nus-international-undergraduate-scholarship",
+      "academicYear": "2026–2027 page review",
+      "lastChecked": "2026-12-08",
+      "verificationStatus": "verified-source",
+      "notes": "Покрытие tuition относится к субсидированной плате после MOE Tuition Grant. Стипендия не означает автоматическое покрытие всех личных расходов."
+    },
+    {
+      "id": "stipendium-hungaricum",
+      "name": "Stipendium Hungaricum",
+      "country": "Венгрия",
+      "provider": "Tempus Public Foundation / Government of Hungary",
+      "level": "Бакалавриат, магистратура, докторантура",
+      "fundingType": "partial",
+      "coverage": {
+        "tuition": "Освобождение от оплаты tuition",
+        "housing": "Место в общежитии или вклад HUF 40,000 в месяц",
+        "living": "Вклад HUF 43,700 в месяц для bachelor/master/non-degree",
+        "meals": null,
+        "travel": null,
+        "other": "Медицинское страхование; до HUF 65,000 в год на дополнительную страховку"
+      },
+      "amount": {
+        "currency": "HUF",
+        "monthlyLiving": 43700,
+        "monthlyHousingContribution": 40000,
+        "annualSupplementaryInsuranceCap": 65000
+      },
+      "eligibility": "Граждане стран-партнёров; доступность зависит от двустороннего соглашения и списка программ для страны отправления. Условия и список доступных программ проверять в текущем конкурсе.",
+      "requiredDocuments": [
+        "Заявка в системе программы",
+        "Документы об образовании",
+        "Медицинские и иные документы согласно текущему Call for Applications"
+      ],
+      "countries": [
+        "Страны-партнёры программы; проверять участие Казахстана и выбранной программы в актуальном конкурсе"
+      ],
+      "deadline": null,
+      "universityIds": [],
+      "officialSource": "https://stipendiumhungaricum.hu/about/",
+      "academicYear": "2026–2027 page review",
+      "lastChecked": "2026-12-08",
+      "verificationStatus": "verified-source",
+      "notes": "Суммы HUF 43,700 и HUF 40,000 — вклад в расходы, а не гарантия полного покрытия проживания. Официальная программа прямо предупреждает, что расходов на жизнь может быть больше."
+    },
+    {
+      "id": "turkiye-scholarships",
+      "name": "Türkiye Scholarships — Full-Time Scholarship Programs",
+      "country": "Турция",
+      "provider": "Presidency for Turks Abroad and Related Communities (YTB)",
+      "level": "Associate, бакалавриат, магистратура, PhD",
+      "fundingType": "full",
+      "coverage": {
+        "tuition": "Включено в пакет программы",
+        "housing": "Включено",
+        "living": "Ежемесячная стипендия",
+        "meals": null,
+        "travel": "Однократный авиабилет в начале обучения и по окончании",
+        "other": "Годовой курс турецкого языка и медицинская страховка"
+      },
+      "amount": {
+        "currency": "TRY",
+        "monthlyStipend": null
+      },
+      "eligibility": "Для associate и бакалавриата: минимум 70% академической успеваемости и возраст до 21 года; для медицины, стоматологии и фармации — минимум 90%. Граждане всех стран, кроме исключённых официальными критериями.",
+      "requiredDocuments": [
+        "Документы об образовании",
+        "Документ, удостоверяющий личность",
+        "Прочие документы по требованиям текущего набора"
+      ],
+      "countries": [
+        "Все страны, кроме исключённых официальными критериями"
+      ],
+      "deadline": null,
+      "universityIds": [],
+      "officialSource": "https://www.turkiyeburslari.gov.tr/fulltimeprograms",
+      "criteriaSource": "https://turkiyeburslari.gov.tr/scholarshipsprograms",
+      "academicYear": "Проверено 2026-12-08; набор 2027 требует отдельной проверки",
+      "lastChecked": "2026-12-08",
+      "verificationStatus": "verified-source",
+      "notes": "Состав пакета и критерии опубликованы официально; сроки и доступные программы следующего набора пока не внесены. Не трактовать как гарантию покрытия абсолютно всех личных расходов."
+    },
+    {
+      "id": "global-korea-scholarship",
+      "name": "Global Korea Scholarship (GKS) — Undergraduate",
+      "country": "Южная Корея",
+      "provider": "National Institute for International Education (NIIED)",
+      "level": "Associate degree и бакалавриат",
+      "fundingType": "unknown",
+      "coverage": {
+        "tuition": "Покрытие tuition заявлено в программе; детали сверять с текущим руководством",
+        "housing": null,
+        "living": "Ежемесячные выплаты заявлены; точная сумма зависит от актуального руководства",
+        "meals": null,
+        "travel": "Авиаперелёт заявлен в перечне benefits",
+        "other": "Языковая подготовка заявлена"
+      },
+      "amount": {
+        "currency": "KRW",
+        "monthlyLiving": null
+      },
+      "eligibility": "Критерии гражданства, возраст, академическая успеваемость и доступные университеты устанавливаются ежегодным руководством GKS-U.",
+      "requiredDocuments": [
+        "Пакет документов согласно ежегодному Application Guidelines"
+      ],
+      "countries": [
+        "Страны-участницы; наличие квоты Казахстана проверять в актуальном объявлении"
+      ],
+      "deadline": null,
+      "universityIds": [],
+      "officialSource": "https://www.gks.go.kr/cmm/plan/scholarship.do",
+      "academicYear": "Требует проверки текущего цикла",
+      "lastChecked": "2026-12-08",
+      "verificationStatus": "requires-review",
+      "notes": "Официальный портал подтверждает типы поддержки, но подробные суммы и текущую квоту Казахстана нужно сверить с актуальным руководством."
+    },
+    {
+      "id": "mext-undergraduate",
+      "name": "MEXT Scholarship — Undergraduate Students",
+      "country": "Япония",
+      "provider": "Ministry of Education, Culture, Sports, Science and Technology (MEXT)",
+      "level": "Бакалавриат",
+      "fundingType": "unknown",
+      "coverage": {
+        "tuition": null,
+        "housing": null,
+        "living": null,
+        "meals": null,
+        "travel": null,
+        "other": null
+      },
+      "amount": {
+        "currency": "JPY",
+        "monthlyLiving": null
+      },
+      "eligibility": "Требования определяются ежегодными Application Guidelines и процедурой посольства страны гражданства.",
+      "requiredDocuments": [
+        "Документы и формы из актуального Application Guidelines"
+      ],
+      "countries": [
+        "Включая Казахстан; процедура через Посольство Японии в Республике Казахстан"
+      ],
+      "deadline": null,
+      "universityIds": [],
+      "officialSource": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-undergraduate.html",
+      "localSource": "https://www.kz.emb-japan.go.jp/itpr_ru/11_000001_00640.html",
+      "academicYear": "2027 cycle announcement closed; next cycle not confirmed",
+      "lastChecked": "2026-12-08",
+      "verificationStatus": "requires-review",
+      "notes": "На странице Посольства Японии опубликовано объявление на 2027 год с дедлайном 29 мая 2026 года; этот срок прошёл. Не считать программу открытой без нового объявления."
+    }
+  ]
+}
