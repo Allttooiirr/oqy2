@@ -1,6 +1,9 @@
 "use strict";
+import { auth, database } from "./firebase.js";
+import { onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
+import { ref, get, set, update, remove, push, serverTimestamp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-database.js";
 
-let page = document.body.dataset.page;
+const page = document.body.dataset.page;
 const root = document.getElementById("pageContent");
 const pageTitles = {
   premium:"OQY Premium", sat:"Подготовка к SAT", ielts:"Подготовка к IELTS",
@@ -58,56 +61,8 @@ function renderStatic() {
  root.innerHTML = '<div class="sp-top"><a href="student.html">← Личный кабинет</a><span>OQY · STUDENT</span></div><h1 class="sp-page-title">'+pageTitles[page]+'</h1>'+(data[page]?data[page]():'<p>Страница не найдена.</p>');
 }
 renderStatic();
-
-// Instant client-side navigation for content-only student sections.
-// These pages share the same shell and need no full document reload.
-const instantPages = new Set(["sat", "ielts", "ent", "nis", "grants", "premium"]);
-const pageFiles = {
- sat:"sat.html", ielts:"ielts.html", ent:"ent.html", nis:"nis.html",
- grants:"grants.html", premium:"premium.html"
-};
-function activateStaticPage(nextPage, push = true) {
- if (!instantPages.has(nextPage) || !pageFiles[nextPage]) return false;
- page = nextPage;
- if (push) history.pushState({ oqyPage: page }, "", pageFiles[page]);
- renderStatic();
- document.title = (pageTitles[page] || "OQY") + " — OQY";
- document.querySelectorAll(".sp-nav a").forEach(a => {
-  const active = a.getAttribute("href") === pageFiles[page];
-  a.classList.toggle("active", active);
-  if (active) a.setAttribute("aria-current", "page");
-  else a.removeAttribute("aria-current");
- });
- root.hidden = false;
- window.scrollTo({ top: 0, behavior: "instant" });
- return true;
-}
-document.querySelector(".sp-nav")?.addEventListener("click", event => {
- const anchor = event.target.closest("a");
- if (!anchor || event.defaultPrevented || event.button !== 0 ||
-     event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
- const target = new URL(anchor.href, location.href);
- if (target.origin !== location.origin) return;
- const nextPage = Object.keys(pageFiles).find(key => pageFiles[key] === target.pathname.split("/").pop());
- if (!nextPage || !instantPages.has(nextPage)) return;
- event.preventDefault();
- if (nextPage !== page) activateStaticPage(nextPage, true);
-});
-window.addEventListener("popstate", () => {
- const file = location.pathname.split("/").pop();
- const nextPage = Object.keys(pageFiles).find(key => pageFiles[key] === file);
- if (nextPage) activateStaticPage(nextPage, false);
-});
-
-// Render the page before downloading Firebase. Most student pages are static and
-// must never wait for authentication/database SDKs just to show their content.
+// Show static page content immediately; Firebase profile refresh happens asynchronously.
 root.hidden = false;
-const accountNameImmediately = document.getElementById("accountName");
-if (accountNameImmediately) accountNameImmediately.textContent = "Ученик";
-
-let auth, database;
-let onAuthStateChanged, signOut;
-let ref, get, set, update, remove, push, serverTimestamp;
 function renderRows(container, values, type, uid) {
  if (!values.length) { container.innerHTML='<p class="sp-empty">Пока здесь пусто. Добавь первую запись с помощью формы выше.</p>'; return; }
  container.innerHTML=values.map(([id,v])=>'<article class="sp-row"><div><strong>'+esc(v.title||"Без названия")+'</strong><p>'+esc(v.note||v.type||"")+'</p>'+(v.url?link(v.url,"Открыть ссылку"):"")+'<small>'+esc(v.createdAt?new Date(v.createdAt).toLocaleDateString("ru-RU"):"")+'</small></div><button class="sp-remove" data-id="'+esc(id)+'" type="button">Удалить</button></article>').join("");
@@ -118,7 +73,6 @@ async function loadCollection(uid,type,container) {
  const obj=snap.exists()?snap.val():{};
  renderRows(container,Object.entries(obj).sort((a,b)=>(b[1].createdAt||0)-(a[1].createdAt||0)),type,uid);
 }
-function startAuthListener() {
 onAuthStateChanged(auth, async user => {
  if(!user){window.location.replace("login.html");return;}
  // Restore cached profile instantly while Firebase refreshes it.
@@ -187,35 +141,7 @@ onAuthStateChanged(auth, async user => {
   }
  } catch(error){console.error("OQY student page error",error);root.innerHTML+='<p class="sp-error">Не удалось загрузить данные. Проверь подключение и правила Firebase Realtime Database.</p>';root.hidden=false;}
 });
-}
-
-async function initializeFirebaseInBackground() {
- try {
-  const [firebaseModule, authModule, databaseModule] = await Promise.all([
-   import("./firebase.js"),
-   import("https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js"),
-   import("https://www.gstatic.com/firebasejs/13.4.0/firebase-database.js")
-  ]);
-  auth = firebaseModule.auth;
-  database = firebaseModule.database;
-  ({ onAuthStateChanged, signOut } = authModule);
-  ({ ref, get, set, update, remove, push, serverTimestamp } = databaseModule);
-  startAuthListener();
-  document.getElementById("logoutButton")?.addEventListener("click", async () => {
-   await signOut(auth);
-   window.location.replace("login.html");
-  });
- } catch (error) {
-  console.error("OQY Firebase background initialization failed", error);
-  const accountName = document.getElementById("accountName");
-  if (accountName) accountName.textContent = "Офлайн";
-  if (["profile", "favorites", "applications"].includes(page)) {
-   root.insertAdjacentHTML("beforeend", '<p class="sp-error">Не удалось подключиться к аккаунту. Проверь интернет и обнови страницу.</p>');
-  }
- }
-}
-
-initializeFirebaseInBackground();
+document.getElementById("logoutButton")?.addEventListener("click",async()=>{await signOut(auth);window.location.replace("login.html");});
 
 async function initUniversityCatalog(){
  const grid=document.getElementById("uniGrid"),search=document.getElementById("uniSearch"),country=document.getElementById("uniCountry"),direction=document.getElementById("uniDirection"),count=document.getElementById("uniCount"),pagination=document.getElementById("uniPagination");
