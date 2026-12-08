@@ -73,73 +73,68 @@ async function loadCollection(uid,type,container) {
  const obj=snap.exists()?snap.val():{};
  renderRows(container,Object.entries(obj).sort((a,b)=>(b[1].createdAt||0)-(a[1].createdAt||0)),type,uid);
 }
-onAuthStateChanged(auth, async user => {
+onAuthStateChanged(auth, user => {
  if(!user){window.location.replace("login.html");return;}
- // Restore cached profile instantly while Firebase refreshes it.
- let cachedProfile = {};
- try { cachedProfile = JSON.parse(sessionStorage.getItem("oqy-profile-"+user.uid) || "{}"); } catch {}
- const cachedName = cachedProfile.name || user.displayName || "Ученик";
- const cachedNameNode = document.getElementById("accountName");
- const cachedInitialNode = document.getElementById("accountInitial");
- const cachedPlanNode = document.getElementById("accountPlan");
- if(cachedNameNode) cachedNameNode.textContent = cachedName;
- if(cachedInitialNode) cachedInitialNode.textContent = cachedName.charAt(0).toUpperCase();
- if(cachedPlanNode) cachedPlanNode.textContent = cachedProfile.plan === "premium" ? "Premium" : "Free";
- if(page === "profile" && cachedProfile.name) {
-  const cachedForm = document.getElementById("profileForm");
-  if(cachedForm) Object.entries(cachedProfile).forEach(([key,value]) => { if(cachedForm.elements[key]) cachedForm.elements[key].value = value ?? ""; });
-  if(cachedForm?.elements.email) cachedForm.elements.email.value = user.email || "";
+ // Authentication confirms access. Do not block page navigation on a Realtime Database read.
+ let profile={};
+ try { profile=JSON.parse(sessionStorage.getItem("oqy-profile-"+user.uid)||"{}"); } catch {}
+ const name=profile.name||user.displayName||user.email?.split("@")[0]||"Ученик";
+ const accountName=document.getElementById("accountName");
+ const accountInitial=document.getElementById("accountInitial");
+ const accountPlan=document.getElementById("accountPlan");
+ if(accountName) accountName.textContent=name;
+ if(accountInitial) accountInitial.textContent=name.charAt(0).toUpperCase();
+ if(accountPlan) accountPlan.textContent=profile.plan==="premium"?"Premium":"Free";
+ root.hidden=false;
+
+ if(page==="universities") initUniversityCatalog();
+
+ if(page==="profile"){
+  const f=document.getElementById("profileForm");
+  const fields=["name","city","residenceCountry","grade","entryYear","goal","studyLevel","targetCountries","fundingNeed","studyLanguage","gpa","englishLevel","ieltsScore","satScore","entScore","subjects","universityPriority","newLanguage"];
+  const fill=values=>{
+   fields.forEach(key=>{if(f.elements[key] && (f.elements[key]===document.activeElement || f.elements[key].dataset.edited==="1"))return;if(f.elements[key])f.elements[key].value=values[key]??"";});
+   if(f.elements.email)f.elements.email.value=user.email||"";
+  };
+  fill({...profile,name:profile.name||name});
+  fields.forEach(key=>f.elements[key]?.addEventListener("input",()=>{if(f.elements[key])f.elements[key].dataset.edited="1";}));
+  f.addEventListener("submit",async e=>{
+   e.preventDefault();
+   const button=f.querySelector('button[type="submit"]'),message=document.getElementById("profileMessage");
+   const values={}; fields.forEach(key=>values[key]=String(f.elements[key]?.value||"").trim());
+   if(!values.name){message.textContent="Укажи имя, чтобы сохранить профиль.";return;}
+   if(values.ieltsScore&&!/^(0|[1-8](\.0|\.5)?|9(\.0)?)$/.test(values.ieltsScore)){message.textContent="Проверь формат IELTS: например, 6.5.";return;}
+   if(values.satScore&&(!/^\\d{3,4}$/.test(values.satScore)||Number(values.satScore)>1600)){message.textContent="Проверь результат SAT (до 1600).";return;}
+   if(values.entScore&&(!/^\\d{1,3}$/.test(values.entScore)||Number(values.entScore)>140)){message.textContent="Проверь результат ЕНТ.";return;}
+   button.disabled=true;button.textContent="Сохраняем…";message.textContent="";
+   try{
+    await update(ref(database,"users/"+user.uid),values);
+    profile={...profile,...values};try{sessionStorage.setItem("oqy-profile-"+user.uid,JSON.stringify(profile));}catch{}
+    message.textContent="Профиль успешно сохранён.";
+    if(accountName)accountName.textContent=values.name;if(accountInitial)accountInitial.textContent=values.name.charAt(0).toUpperCase();
+    fields.forEach(key=>{if(f.elements[key])delete f.elements[key].dataset.edited;});
+   }catch(error){console.error("Profile save failed",error);message.textContent="Не удалось сохранить изменения. Проверь подключение и попробуй ещё раз.";}
+   finally{button.disabled=false;button.textContent="Сохранить профиль";}
+  });
+  // Refresh profile data in the background; never delay opening the page.
+  get(ref(database,"users/"+user.uid)).then(snap=>{
+   if(!snap.exists())return;
+   const fresh=snap.val()||{};profile=fresh;
+   try{sessionStorage.setItem("oqy-profile-"+user.uid,JSON.stringify(fresh));}catch{}
+   fill(fresh);
+   const freshName=fresh.name||name;
+   if(accountName)accountName.textContent=freshName;if(accountInitial)accountInitial.textContent=freshName.charAt(0).toUpperCase();
+   if(accountPlan)accountPlan.textContent=fresh.plan==="premium"?"Premium":"Free";
+  }).catch(error=>console.warn("Profile background refresh failed:",error));
  }
- try {
-  const snap=await get(ref(database,"users/"+user.uid));
-  if(!snap.exists()||snap.val().role!=="student"){await signOut(auth);window.location.replace("login.html");return;}
-  const profile=snap.val()||{};
-  try { sessionStorage.setItem("oqy-profile-"+user.uid, JSON.stringify(profile)); } catch {}
-  const name=profile.name||user.displayName||"Ученик";
-  const accountName=document.getElementById("accountName");
-  const accountInitial=document.getElementById("accountInitial");
-  const accountPlan=document.getElementById("accountPlan");
-  if(accountName) accountName.textContent=name;
-  if(accountInitial) accountInitial.textContent=name.charAt(0).toUpperCase();
-  if(accountPlan) accountPlan.textContent=profile.plan==="premium"?"Premium":"Free";
-  root.hidden=false;
-  if(page==="universities") initUniversityCatalog();
-  if(page==="profile"){
-   const f=document.getElementById("profileForm");
-   const profileFields=["name","city","residenceCountry","grade","entryYear","goal","studyLevel","targetCountries","fundingNeed","studyLanguage","gpa","englishLevel","ieltsScore","satScore","entScore","subjects","universityPriority","newLanguage"];
-   f.elements.name.value=profile.name||name;
-   f.elements.email.value=user.email||"";
-   profileFields.filter(key=>key!=="name").forEach(key=>{if(f.elements[key])f.elements[key].value=profile[key]??"";});
-   f.addEventListener("submit",async e=>{
-    e.preventDefault();
-    const button=f.querySelector('button[type="submit"]'),message=document.getElementById("profileMessage");
-    const values={};
-    profileFields.forEach(key=>{values[key]=String(f.elements[key]?.value||"").trim();});
-    if(!values.name){message.textContent="Укажи имя, чтобы сохранить профиль.";return;}
-    if(values.ieltsScore&&!/^(0|[1-8](\.0|\.5)?|9(\.0)?)$/.test(values.ieltsScore)){message.textContent="Проверь формат IELTS: например, 6.5.";return;}
-    if(values.satScore&&(!/^\d{3,4}$/.test(values.satScore)||Number(values.satScore)>1600)){message.textContent="Проверь результат SAT (до 1600).";return;}
-    if(values.entScore&&(!/^\d{1,3}$/.test(values.entScore)||Number(values.entScore)>140)){message.textContent="Проверь результат ЕНТ.";return;}
-    button.disabled=true;button.textContent="Сохраняем…";message.textContent="";
-    try{
-     await update(ref(database,"users/"+user.uid),values);
-     try { sessionStorage.setItem("oqy-profile-"+user.uid, JSON.stringify({...profile,...values})); } catch {}
-     message.textContent="Профиль успешно сохранён. OQY сможет использовать эти данные для персональных рекомендаций.";
-     const accountName=document.getElementById("accountName");
-     const accountInitial=document.getElementById("accountInitial");
-     if(accountName) accountName.textContent=values.name;
-     if(accountInitial) accountInitial.textContent=values.name.charAt(0).toUpperCase();
-    }catch(error){console.error("Profile save failed",error);message.textContent="Не удалось сохранить изменения. Проверь подключение и попробуй ещё раз.";}
-    finally{button.disabled=false;button.textContent="Сохранить профиль";}
-   });
-  }
-  if(page==="favorites"||page==="applications"){
-   const type=page==="favorites"?"favorites":"applications";
-   const form=document.getElementById(page==="favorites"?"favoriteForm":"applicationForm");
-   const list=document.getElementById(page==="favorites"?"favoriteList":"applicationList");
-   await loadCollection(user.uid,type,list);
-   form.addEventListener("submit",async e=>{e.preventDefault();const fd=new FormData(form);const title=String(fd.get("title")||"").trim();if(!title)return;const record={title,createdAt:Date.now()};if(type==="favorites")record.url=String(fd.get("url")||"").trim();else{record.type=String(fd.get("type")||"");record.note=String(fd.get("note")||"").trim();}await set(push(ref(database,type+"/"+user.uid)),record);form.reset();await loadCollection(user.uid,type,list);});
-  }
- } catch(error){console.error("OQY student page error",error);root.innerHTML+='<p class="sp-error">Не удалось загрузить данные. Проверь подключение и правила Firebase Realtime Database.</p>';root.hidden=false;}
+
+ if(page==="favorites"||page==="applications"){
+  const type=page==="favorites"?"favorites":"applications";
+  const form=document.getElementById(page==="favorites"?"favoriteForm":"applicationForm");
+  const list=document.getElementById(page==="favorites"?"favoriteList":"applicationList");
+  loadCollection(user.uid,type,list).catch(error=>{console.error(error);list.innerHTML='<p class="sp-error">Не удалось загрузить записи. Попробуй обновить страницу.</p>';});
+  form.addEventListener("submit",async e=>{e.preventDefault();const fd=new FormData(form);const title=String(fd.get("title")||"").trim();if(!title)return;const record={title,createdAt:Date.now()};if(type==="favorites")record.url=String(fd.get("url")||"").trim();else{record.type=String(fd.get("type")||"");record.note=String(fd.get("note")||"").trim();}try{await set(push(ref(database,type+"/"+user.uid)),record);form.reset();await loadCollection(user.uid,type,list);}catch(error){console.error(error);alert("Не удалось сохранить запись. Проверь подключение.");}});
+ }
 });
 document.getElementById("logoutButton")?.addEventListener("click",async()=>{await signOut(auth);window.location.replace("login.html");});
 
