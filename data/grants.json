@@ -1,0 +1,121 @@
+{
+  "updatedAt": null,
+  "note": "Справочные направления поиска. Размер, eligibility, покрытие и сроки не публикуются как подтверждённые до проверки конкретного набора на официальном сайте.",
+  "programs": [
+    {
+      "id": "kz-state-grants",
+      "name": "Государственные образовательные гранты РК",
+      "country": "Казахстан",
+      "provider": "Министерство науки и высшего образования РК",
+      "officialSource": "https://www.gov.kz/",
+      "level": "bachelor",
+      "fundingType": "unknown",
+      "coverage": {
+        "tuition": null,
+        "housing": null,
+        "meals": null,
+        "travel": null,
+        "other": null
+      },
+      "eligibility": "Требования и конкурсные условия необходимо уточнять для соответствующего года и программы.",
+      "deadline": null,
+      "academicYear": null,
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null
+      }
+    },
+    {
+      "id": "harvard-financial-aid",
+      "name": "Harvard College Financial Aid",
+      "country": "США",
+      "provider": "Harvard University",
+      "officialSource": "https://college.harvard.edu/financial-aid",
+      "level": "undergraduate",
+      "fundingType": "need-based aid",
+      "coverage": {
+        "tuition": null,
+        "housing": null,
+        "meals": null,
+        "travel": null,
+        "other": null
+      },
+      "eligibility": "Проверить текущую политику для иностранных абитуриентов и конкретного цикла поступления.",
+      "deadline": null,
+      "academicYear": null,
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null
+      }
+    },
+    {
+      "id": "nus-scholarships",
+      "name": "NUS Scholarships",
+      "country": "Сингапур",
+      "provider": "National University of Singapore",
+      "officialSource": "https://www.nus.edu.sg/oam/scholarships",
+      "level": "undergraduate",
+      "fundingType": "unknown",
+      "coverage": {
+        "tuition": null,
+        "housing": null,
+        "meals": null,
+        "travel": null,
+        "other": null
+      },
+      "eligibility": "Условия зависят от конкретной стипендии и гражданства кандидата.",
+      "deadline": null,
+      "academicYear": null,
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null
+      }
+    },
+    {
+      "id": "stipendium-hungaricum",
+      "name": "Stipendium Hungaricum",
+      "country": "Венгрия",
+      "provider": "Tempus Public Foundation",
+      "officialSource": "https://stipendiumhungaricum.hu/",
+      "level": "multiple",
+      "fundingType": "unknown",
+      "coverage": {
+        "tuition": null,
+        "housing": null,
+        "meals": null,
+        "travel": null,
+        "other": null
+      },
+      "eligibility": "Проверить доступность для страны гражданства, направления и текущего конкурса.",
+      "deadline": null,
+      "academicYear": null,
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null
+      }
+    },
+    {
+      "id": "bolashak",
+      "name": "Международная стипендия «Болашак»",
+      "country": "Казахстан",
+      "provider": "Центр международных программ",
+      "officialSource": "https://bolashak.gov.kz/",
+      "level": "multiple",
+      "fundingType": "unknown",
+      "coverage": {
+        "tuition": null,
+        "housing": null,
+        "meals": null,
+        "travel": null,
+        "other": null
+      },
+      "eligibility": "Проверить категории участников, возрастные и академические условия текущего набора.",
+      "deadline": null,
+      "academicYear": null,
+      "verification": {
+        "status": "requires-review",
+        "lastChecked": null
+      }
+    }
+  ]
+}
