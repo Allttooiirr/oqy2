@@ -1,8 +1,7 @@
 "use strict";
 
-import { auth, database } from "./firebase.js";
+import { auth } from "./firebase.js";
 import { onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
-import { ref, get } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-database.js";
 
 const profileButton = document.getElementById("profileBtn");
 const sidebarProfile = document.getElementById("sidebarProfile");
@@ -40,16 +39,9 @@ logoutButton?.addEventListener("click", async () => {
 });
 
 showAccount(null);
-onAuthStateChanged(auth, async user => {
-  if (!user) {
-    showAccount(null);
-    return;
-  }
-  showAccount(user);
-  try {
-    const snapshot = await get(ref(database, "users/" + user.uid));
-    showAccount(user, snapshot.exists() ? snapshot.val() || {} : {});
-  } catch (error) {
-    console.warn("OQY profile details are temporarily unavailable:", error);
-  }
+onAuthStateChanged(auth, user => {
+  if (!user) { showAccount(null); return; }
+  let cached={};
+  try { cached=JSON.parse(sessionStorage.getItem("oqy-profile-"+user.uid)||"{}"); } catch {}
+  showAccount(user,cached);
 });
