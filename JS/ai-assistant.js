@@ -133,6 +133,8 @@
   function closePanel() {
     panel.hidden = true;
     launcher.hidden = false;
+    input.blur();
+    syncVisualViewport();
   }
 
 
@@ -163,6 +165,7 @@
     suppressClick = drag.moved;
     drag = null;
   });
+  launcher.addEventListener("pointercancel", () => { drag = null; });
   launcher.addEventListener("click", event => {
     if (suppressClick) { event.preventDefault(); event.stopImmediatePropagation(); suppressClick = false; }
   }, true);
