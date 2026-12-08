@@ -30,3 +30,60 @@
 .uni-pagination button:disabled{opacity:.4;cursor:not-allowed}
 @media(max-width:1050px){.uni-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.uni-filters{grid-template-columns:1fr}.uni-grid{grid-template-columns:1fr}.uni-description{min-height:0}.uni-catalog-panel{padding:16px}}
+
+
+/* Student journey checklist */
+.sp-path-steps{display:grid;gap:12px}
+.sp-path-step{display:grid;grid-template-columns:22px 34px minmax(0,1fr);align-items:start;gap:12px;padding:16px;border:1px solid #e7ebf3;border-radius:13px;background:#fff;cursor:pointer}
+.sp-path-step>input{width:18px;height:18px;margin:3px 0;accent-color:#4169e1}
+.sp-path-number{display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:#edf2ff;color:#4169e1;font-size:12px;font-weight:800}
+.sp-path-copy{display:grid;gap:5px;min-width:0}
+.sp-path-copy strong{font-size:14px;color:#172033}
+.sp-path-copy small{font-size:12px;line-height:1.6;color:#7b879a}
+.sp-path-copy a{width:max-content;max-width:100%;font-size:12px;color:#4169e1;text-decoration:none;font-weight:700}
+.sp-path-step:has(input:checked){border-color:#b7c7ff;background:#f8faff}
+.sp-path-step:has(input:checked) .sp-path-number{background:#4169e1;color:#fff}
+
+
+/* GrantPath catalogue and university detail */
+.uni-status{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:#fff4d9;color:#805b00;font-size:11px;font-weight:750}
+.uni-card-actions{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:16px}
+.uni-compare-choice{display:inline-flex;align-items:center;gap:7px;font-size:12px;color:#536078}
+.uni-compare-choice input{width:16px;height:16px;accent-color:#4169e1}
+.uni-tools{display:grid;grid-template-columns:minmax(190px,260px) 1fr;gap:14px;align-items:end;margin:14px 0}
+.uni-tools label,.uni-calc-fields label{display:grid;gap:7px;font-size:12px;font-weight:700;color:#526078}
+.uni-tools input,.uni-calc-fields input{width:100%;min-width:0;padding:11px 12px;border:1px solid #e2e7f0;border-radius:10px;font:inherit}
+.uni-compare-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.uni-compare-grid article{padding:14px;border:1px solid #e5eaf3;border-radius:12px}
+.uni-compare-grid p{font-size:12px;line-height:1.6;color:#667085}
+.uni-compare-grid a,.uni-detail a{color:#355cf5;overflow-wrap:anywhere}
+.uni-calculator{margin-top:22px;padding:20px;border:1px solid #e5eaf3;border-radius:14px;background:#f8faff}
+.uni-calculator h3{margin-top:0}
+.uni-calculator p{font-size:12px;line-height:1.7;color:#667085}
+.uni-calc-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0}
+#uniCalcResult{display:block;font-size:14px;color:#263b7b}
+#universityDetail{display:grid;gap:18px}
+#universityDetail>section{padding:16px;border:1px solid #e6eaf2;border-radius:12px}
+#universityDetail h1{font-size:clamp(27px,5vw,42px);overflow-wrap:anywhere}
+@media(max-width:600px){.uni-tools,.uni-calc-fields{grid-template-columns:1fr}.uni-card-actions{align-items:flex-start;flex-direction:column}.uni-compare-grid{grid-template-columns:1fr}}
+
+
+.sp-related-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:16px}
+.sp-related-head h2{margin:8px 0}
+.sp-related-head p{font-size:12px;color:#7b879a;line-height:1.6}
+.sp-related-head>a{white-space:nowrap;color:#4169e1;font-size:12px;font-weight:700}
+.sp-center-city{display:flex;align-items:center;gap:12px;margin:12px 0 18px;font-size:12px;font-weight:700;color:#667085}
+.sp-center-city select{max-width:260px;width:100%;padding:10px;border:1px solid #e2e7f0;border-radius:10px;background:#fff}
+@media(max-width:600px){.sp-related-head{flex-direction:column}.sp-center-city{align-items:stretch;flex-direction:column}.sp-center-city select{max-width:none}}
+
+
+.sp-reminder-option{display:flex!important;grid-template-columns:auto 1fr;align-items:center;gap:9px;font-size:12px;color:#667085}
+.sp-reminder-option input{width:17px;height:17px;accent-color:#4169e1}
+.sp-deadline-notice{margin:16px 0;padding:14px;border:1px solid #e5eaf3;border-radius:12px;background:#f8faff;font-size:12px;color:#536078}
+.sp-deadline-notice strong{display:block;margin-bottom:8px;color:#263b7b}
+.sp-deadline-notice p{margin:5px 0}
+.sp-deadline{display:block;margin:7px 0;color:#667085}
+.sp-deadline.is-soon{color:#a15b00;font-weight:700}
+.sp-deadline.is-overdue{color:#b42318;font-weight:700}
+.sp-secondary-button{border:1px solid #dbe3f2;border-radius:10px;background:#fff;color:#3558b8;padding:10px 13px;font-size:12px;font-weight:700;cursor:pointer}
+.sp-secondary-button:hover{background:#f4f7ff}

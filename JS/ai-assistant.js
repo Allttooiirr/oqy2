@@ -49,6 +49,20 @@
   const history = [];
   let busy = false;
 
+  function syncVisualViewport() {
+    const viewport = window.visualViewport;
+    if (!viewport) return;
+    root.style.setProperty("--oqy-visual-height", viewport.height + "px");
+    const keyboardInset = Math.max(0, window.innerHeight - viewport.height - viewport.offsetTop);
+    if (!panel.hidden) root.style.bottom = Math.max(12, keyboardInset + 10) + "px";
+    else root.style.bottom = "12px";
+  }
+  if (window.visualViewport) {
+    window.visualViewport.addEventListener("resize", syncVisualViewport, { passive: true });
+    window.visualViewport.addEventListener("scroll", syncVisualViewport, { passive: true });
+    syncVisualViewport();
+  }
+
   modes.forEach(([value, label]) => {
     const option = document.createElement("option");
     option.value = value;
@@ -64,10 +78,41 @@
     study: "Помогу составить реалистичный учебный план. К какому экзамену ты готовишься и какой результат хочешь улучшить?"
   };
 
+  function renderAnswer(target, value) {
+    target.replaceChildren();
+    const source = String(value || "");
+    const pattern = /\[([^\]]+)\]\(((?:https?:\/\/|\/)[^\s)]+)\)|(https?:\/\/[^\s<]+)/g;
+    let cursor = 0, match;
+    while ((match = pattern.exec(source))) {
+      target.append(document.createTextNode(source.slice(cursor, match.index)));
+      const label = match[1] || match[3];
+      const rawUrl = match[2] || match[3];
+      try {
+        const url = new URL(rawUrl, window.location.origin);
+        if (url.protocol === "http:" || url.protocol === "https:") {
+          const anchor = document.createElement("a");
+          anchor.href = url.href;
+          anchor.textContent = label.replace(/[.,;!?]+$/, "");
+          if (url.origin !== window.location.origin) {
+            anchor.target = "_blank";
+            anchor.rel = "noopener noreferrer";
+          }
+          anchor.className = "oqy-ai-answer-link";
+          target.append(anchor);
+          const trailing = label.slice(anchor.textContent.length);
+          if (trailing) target.append(document.createTextNode(trailing));
+        } else target.append(document.createTextNode(match[0]));
+      } catch { target.append(document.createTextNode(match[0])); }
+      cursor = pattern.lastIndex;
+    }
+    target.append(document.createTextNode(source.slice(cursor)));
+  }
+
   function addMessage(text, type) {
     const item = document.createElement("div");
     item.className = "oqy-ai-message " + (type === "user" ? "is-user" : "is-assistant");
-    item.textContent = text;
+    if (type === "assistant") renderAnswer(item, text);
+    else item.textContent = text;
     messages.appendChild(item);
     messages.scrollTop = messages.scrollHeight;
     return item;
@@ -83,12 +128,55 @@
   function openPanel() {
     panel.hidden = false;
     launcher.hidden = true;
+    syncVisualViewport();
     input.focus();
+    requestAnimationFrame(syncVisualViewport);
   }
   function closePanel() {
     panel.hidden = true;
     launcher.hidden = false;
+    input.blur();
+    syncVisualViewport();
   }
+
+
+  // The launcher can be repositioned without moving the chat panel.
+  let drag = null;
+  let suppressClick = false;
+  launcher.addEventListener("pointerdown", event => {
+    if (event.button !== 0) return;
+    const rect = launcher.getBoundingClientRect();
+    drag = { id: event.pointerId, x: event.clientX, y: event.clientY, left: rect.left, top: rect.top, moved: false };
+    launcher.setPointerCapture(event.pointerId);
+  });
+  launcher.addEventListener("pointermove", event => {
+    if (!drag || drag.id !== event.pointerId) return;
+    const dx = event.clientX - drag.x, dy = event.clientY - drag.y;
+    if (!drag.moved && Math.hypot(dx, dy) < 7) return;
+    drag.moved = true;
+    const left = Math.max(8, Math.min(window.innerWidth - launcher.offsetWidth - 8, drag.left + dx));
+    const top = Math.max(8, Math.min(window.innerHeight - launcher.offsetHeight - 8, drag.top + dy));
+    launcher.style.position = "fixed";
+    launcher.style.left = left + "px";
+    launcher.style.top = top + "px";
+    launcher.style.right = "auto";
+    launcher.style.bottom = "auto";
+  });
+  launcher.addEventListener("pointerup", event => {
+    if (!drag || drag.id !== event.pointerId) return;
+    suppressClick = drag.moved;
+    drag = null;
+  });
+  launcher.addEventListener("pointercancel", () => { drag = null; });
+  launcher.addEventListener("click", event => {
+    if (suppressClick) { event.preventDefault(); event.stopImmediatePropagation(); suppressClick = false; }
+  }, true);
+  window.addEventListener("resize", () => {
+    if (launcher.style.position !== "fixed") return;
+    const rect = launcher.getBoundingClientRect();
+    launcher.style.left = Math.max(8, Math.min(window.innerWidth - launcher.offsetWidth - 8, rect.left)) + "px";
+    launcher.style.top = Math.max(8, Math.min(window.innerHeight - launcher.offsetHeight - 8, rect.top)) + "px";
+  });
 
   launcher.addEventListener("click", openPanel);
   document.querySelectorAll("[data-oqy-ai-open]").forEach(link => link.addEventListener("click", event => { event.preventDefault(); openPanel(); }));
@@ -128,7 +216,7 @@
       });
       const result = await response.json();
       if (!response.ok) throw new Error(result.error || "Не удалось получить ответ.");
-      pending.textContent = result.answer;
+      renderAnswer(pending, result.answer);
       history.push({ role: "user", text: message }, { role: "model", text: result.answer });
       if (history.length > 8) history.splice(0, history.length - 8);
     } catch (error) {
