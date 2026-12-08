@@ -111,17 +111,20 @@ async function loadCollection(uid,type,container) {
 }
 async function refreshDeadlineNotice(uid){
  const notice=document.getElementById("deadlineNotice");if(!notice)return;
- const snap=await get(ref(database,"applications/"+uid)),items=snap.exists()?Object.entries(snap.val()):[];
+ const [appsSnap,grantsSnap]=await Promise.all([get(ref(database,"applications/"+uid)),get(ref(database,"trackedGrants/"+uid))]);
+ const appItems=appsSnap.exists()?Object.entries(appsSnap.val()).map(([id,item])=>({id,item,kind:"Заявка"})):[];
+ const grantItems=grantsSnap.exists()?Object.entries(grantsSnap.val()).map(([id,item])=>({id,item,kind:"Грант"})):[];
  const today=new Date();today.setHours(0,0,0,0);
- const upcoming=items.map(([id,item])=>({id,item,days:item.deadline?Math.ceil((new Date(item.deadline+"T00:00:00")-today)/86400000):null})).filter(x=>x.item.reminder!==false&&x.days!==null&&x.days>=0&&x.days<=7).sort((a,b)=>a.days-b.days);
- notice.innerHTML=upcoming.length?'<strong>Приближающиеся дедлайны</strong>'+upcoming.map(x=>'<p>'+esc(x.item.title)+' — '+(x.days===0?"сегодня":"через "+x.days+" дн.")+'</p>').join(""):'<p>Нет дедлайнов в ближайшие 7 дней.</p>';
+ const upcoming=[...appItems,...grantItems].map(entry=>({...entry,days:entry.item.deadline?Math.ceil((new Date(entry.item.deadline+"T00:00:00")-today)/86400000):null})).filter(x=>x.item.reminder!==false&&x.days!==null&&x.days>=0&&x.days<=30).sort((a,b)=>a.days-b.days);
+ notice.innerHTML=upcoming.length?'<strong>Приближающиеся дедлайны</strong>'+upcoming.map(x=>'<p>'+esc(x.item.title)+' · '+x.kind+' — '+(x.days===0?"сегодня":"через "+x.days+" дн.")+'</p>').join(""):'<p>Нет подтверждённых дедлайнов в ближайшие 30 дней. Если у программы нет даты, OQY не придумывает её.</p>';
  if("Notification" in window&&Notification.permission==="granted"){
   for(const entry of upcoming){
-   const key="oqy-deadline-"+entry.id+"-"+new Date().toISOString().slice(0,10);
+   const key="oqy-deadline-"+entry.kind+"-"+entry.id+"-"+new Date().toISOString().slice(0,10);
    if(!localStorage.getItem(key)){new Notification("OQY · приближается дедлайн",{body:entry.item.title+" · "+(entry.days===0?"сегодня":"через "+entry.days+" дн.")});localStorage.setItem(key,"1");}
   }
  }
 }
+
 // Render the page immediately. Authentication and profile hydration run in the background.
 root.hidden = false;
 if (page === "universities") initUniversityCatalog();
@@ -390,7 +393,7 @@ async function initGrantCatalog(){
   await auth.authStateReady();const user=auth.currentUser;if(!user){location.href="login.html";return;}
   const program=programs.find(item=>item.id===button.dataset.grantFavorite);if(!program)return;
   button.disabled=true;
-  try{await set(ref(database,"favorites/"+user.uid+"/grant-"+program.id),{title:program.name,note:"Грант / стипендия · "+program.country,url:"grants.html",type:"grant",grantId:program.id,createdAt:Date.now()});button.textContent="✓ Отслеживается";}
+  try{const record={title:program.name,note:"Грант / стипендия · "+program.country,url:"grants.html",type:"grant",grantId:program.id,deadline:program.deadline||null,reminder:true,createdAt:Date.now()};await Promise.all([set(ref(database,"favorites/"+user.uid+"/grant-"+program.id),record),set(ref(database,"trackedGrants/"+user.uid+"/"+program.id),record)]);button.textContent="✓ Отслеживается";}
   catch(error){console.error(error);button.textContent="Ошибка сохранения";}
   finally{button.disabled=false;}
  });
