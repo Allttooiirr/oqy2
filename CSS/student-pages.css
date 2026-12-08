@@ -46,3 +46,28 @@
 .sp-profile-save .sp-note{margin:0}
 .sp-profile-save button:disabled{opacity:.65;cursor:wait}
 @media(max-width:650px){.sp-profile-grid{grid-template-columns:1fr}.sp-profile-wide{grid-column:auto}.sp-profile-save{align-items:stretch;flex-direction:column}.sp-profile-save button{width:100%}}
+
+/* OQY authentication refresh */
+.oqy-auth-v2{min-height:100vh;padding:34px 22px;background:radial-gradient(circle at 12% 15%,#e7edff 0,transparent 34%),#f5f7fc;display:grid;place-items:center}
+.oqy-auth-v2 .auth-shell{width:min(1080px,100%);display:grid;grid-template-columns:1fr 440px;gap:64px;align-items:center}
+.oqy-auth-v2 .auth-intro{padding:30px 0}
+.oqy-auth-v2 .auth-intro .logo{display:inline-block;margin-bottom:70px;font-size:38px;font-weight:800;color:#172033;text-decoration:none}
+.oqy-auth-v2 .auth-intro .logo span{color:#4169e1}
+.oqy-auth-v2 .auth-kicker{display:block;color:#4169e1;font-size:11px;font-weight:800;letter-spacing:2px;margin-bottom:18px}
+.oqy-auth-v2 .auth-intro h1{max-width:570px;font-size:clamp(34px,5vw,58px);line-height:1.06;letter-spacing:-2px;color:#172033;margin:0 0 18px}
+.oqy-auth-v2 .auth-intro>p{max-width:510px;color:#667085;font-size:16px;line-height:1.75}
+.oqy-auth-v2 .auth-benefits{display:grid;gap:16px;margin-top:42px;color:#4169e1;font-size:11px;font-weight:800}
+.oqy-auth-v2 .auth-benefits span{display:flex;gap:16px;align-items:center}
+.oqy-auth-v2 .auth-benefits b{color:#344054;font-size:13px}
+.oqy-auth-v2 .auth-card-v2{width:100%;padding:34px;background:#fff;border:1px solid #e7ebf3;border-radius:24px;box-shadow:0 24px 70px rgba(28,44,85,.09)}
+.oqy-auth-v2 .auth-heading h1{font-size:27px;letter-spacing:-.8px}
+.oqy-auth-v2 .auth-tabs{padding:5px;background:#f2f4f8;border-radius:12px}
+.oqy-auth-v2 .auth-tab{border-radius:9px}
+.oqy-auth-v2 #authForm{display:grid;gap:17px}
+.oqy-auth-v2 #authForm .form-group{display:grid;gap:8px}
+.oqy-auth-v2 #authForm label{font-size:13px;font-weight:700;color:#344054}
+.oqy-auth-v2 #authForm input{width:100%;min-height:50px;padding:13px 14px;border:1px solid #dce2ec;border-radius:10px;font:inherit;font-size:16px}
+.oqy-auth-v2 #authForm input:focus{outline:3px solid #e6ecff;border-color:#4169e1}
+.oqy-auth-v2 #authForm button{min-height:50px;border-radius:10px}
+.oqy-auth-v2 .auth-footer{font-size:11px;line-height:1.7;color:#8791a2}
+@media(max-width:800px){.oqy-auth-v2 .auth-shell{grid-template-columns:1fr;gap:10px;max-width:480px}.oqy-auth-v2 .auth-intro{padding:4px 0}.oqy-auth-v2 .auth-intro .logo{margin-bottom:28px}.oqy-auth-v2 .auth-intro h1{font-size:34px;letter-spacing:-1px}.oqy-auth-v2 .auth-intro>p{font-size:14px}.oqy-auth-v2 .auth-benefits{display:none}.oqy-auth-v2 .auth-card-v2{padding:24px 20px}.oqy-auth-v2{padding:20px 16px}}
