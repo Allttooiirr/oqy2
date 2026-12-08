@@ -10,14 +10,25 @@
     "funding": "Государственные и университетские гранты; проверяй условия конкретного набора.",
     "website": "https://nu.edu.kz",
     "officialSource": "https://nu.edu.kz",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат, SAT/NUET, IELTS; требования зависят от школы."
+      "other": "Аттестат, SAT/NUET, IELTS; требования зависят от школы.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -38,14 +49,25 @@
     "funding": "Государственные гранты РК, ректорские гранты.",
     "website": "https://farabi.university",
     "officialSource": "https://farabi.university",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "ЕНТ; пороги зависят от программы и года."
+      "other": "ЕНТ; пороги зависят от программы и года.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -66,14 +88,25 @@
     "funding": "Государственные и корпоративные гранты.",
     "website": "https://satbayev.university",
     "officialSource": "https://satbayev.university",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "ЕНТ; профильные предметы зависят от программы."
+      "other": "ЕНТ; профильные предметы зависят от программы.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -94,14 +127,25 @@
     "funding": "Государственные и внутренние гранты.",
     "website": "https://kbtu.edu.kz",
     "officialSource": "https://kbtu.edu.kz",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "ЕНТ и подтверждение английского по правилам программы."
+      "other": "ЕНТ и подтверждение английского по правилам программы.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -122,14 +166,25 @@
     "funding": "Академические скидки и гранты; размер уточнять у вуза.",
     "website": "https://kimep.kz",
     "officialSource": "https://kimep.kz",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "ЕНТ и внутренние требования/языковой сертификат."
+      "other": "ЕНТ и внутренние требования/языковой сертификат.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -150,14 +205,25 @@
     "funding": "Государственные и внутренние гранты.",
     "website": "https://sdu.edu.kz",
     "officialSource": "https://sdu.edu.kz",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "ЕНТ и требования по английскому."
+      "other": "ЕНТ и требования по английскому.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -178,14 +244,25 @@
     "funding": "Государственные гранты и отдельные скидки.",
     "website": "https://iitu.edu.kz",
     "officialSource": "https://iitu.edu.kz",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "ЕНТ и языковые требования программы."
+      "other": "ЕНТ и языковые требования программы.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -206,14 +283,25 @@
     "funding": "Государственные гранты РК и программы мобильности.",
     "website": "https://enu.kz",
     "officialSource": "https://enu.kz",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "ЕНТ; для некоторых направлений творческие экзамены."
+      "other": "ЕНТ; для некоторых направлений творческие экзамены.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -234,14 +322,25 @@
     "funding": "Государственные и внутренние гранты; проверять актуальные конкурсы.",
     "website": "https://narxoz.kz",
     "officialSource": "https://narxoz.kz",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "ЕНТ и требования выбранной программы."
+      "other": "ЕНТ и требования выбранной программы.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -262,14 +361,25 @@
     "funding": "Государственные целевые и партнёрские гранты.",
     "website": "https://astanait.edu.kz",
     "officialSource": "https://astanait.edu.kz",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "ЕНТ, английский и дополнительные требования набора."
+      "other": "ЕНТ, английский и дополнительные требования набора.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -290,14 +400,25 @@
     "funding": "Need-blind и финансовая помощь по потребности, включая иностранцев.",
     "website": "https://mit.edu",
     "officialSource": "https://mit.edu",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Сильная академическая подготовка, тесты по действующей политике, эссе и рекомендации."
+      "other": "Сильная академическая подготовка, тесты по действующей политике, эссе и рекомендации.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -318,14 +439,25 @@
     "funding": "Need-based помощь; Knight-Hennessy относится к graduate study.",
     "website": "https://stanford.edu",
     "officialSource": "https://stanford.edu",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Высокая успеваемость, эссе, рекомендации и тесты по политике набора."
+      "other": "Высокая успеваемость, эссе, рекомендации и тесты по политике набора.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -346,14 +478,25 @@
     "funding": "Need-blind admission и финансовая помощь по потребности.",
     "website": "https://harvard.edu",
     "officialSource": "https://harvard.edu",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Академические результаты, эссе, рекомендации и стандартизированные тесты по политике набора."
+      "other": "Академические результаты, эссе, рекомендации и стандартизированные тесты по политике набора.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -374,14 +517,25 @@
     "funding": "Полное финансирование иностранцев на бакалавриате ограничено.",
     "website": "https://berkeley.edu",
     "officialSource": "https://berkeley.edu",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Высокая успеваемость и ответы PIQ; иностранцам важно проверить языковые требования."
+      "other": "Высокая успеваемость и ответы PIQ; иностранцам важно проверить языковые требования.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -402,14 +556,25 @@
     "funding": "Финансовая помощь по потребности; политика для иностранцев отличается.",
     "website": "https://caltech.edu",
     "officialSource": "https://caltech.edu",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Сильнейшая подготовка по математике и естественным наукам, эссе и рекомендации."
+      "other": "Сильнейшая подготовка по математике и естественным наукам, эссе и рекомендации.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -430,14 +595,25 @@
     "funding": "Reach Oxford и другие ограниченные стипендии; многие награды не для бакалавриата.",
     "website": "https://ox.ac.uk",
     "officialSource": "https://ox.ac.uk",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "A-level/IB или эквивалент, профильные тесты, интервью, IELTS по программе."
+      "other": "A-level/IB или эквивалент, профильные тесты, интервью, IELTS по программе.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -458,14 +634,25 @@
     "funding": "Cambridge Trust; Gates Cambridge в основном graduate.",
     "website": "https://cam.ac.uk",
     "officialSource": "https://cam.ac.uk",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "A-level/IB или эквивалент, вступительные оценки/тесты и интервью."
+      "other": "A-level/IB или эквивалент, вступительные оценки/тесты и интервью.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -486,14 +673,25 @@
     "funding": "Отдельные undergraduate awards; Chevening — postgraduate.",
     "website": "https://imperial.ac.uk",
     "officialSource": "https://imperial.ac.uk",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "A-level/IB или эквивалент, профильные тесты и IELTS по курсу."
+      "other": "A-level/IB или эквивалент, профильные тесты и IELTS по курсу.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -514,14 +712,25 @@
     "funding": "UCL Global Undergraduate Scholarship для подходящих кандидатов.",
     "website": "https://ucl.ac.uk",
     "officialSource": "https://ucl.ac.uk",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "A-level/IB или признанный эквивалент, предметные требования и IELTS."
+      "other": "A-level/IB или признанный эквивалент, предметные требования и IELTS.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -542,14 +751,25 @@
     "funding": "Ограниченные undergraduate awards; Chevening — postgraduate.",
     "website": "https://ed.ac.uk",
     "officialSource": "https://ed.ac.uk",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "A-level/IB или эквивалент; требования и IELTS зависят от курса."
+      "other": "A-level/IB или эквивалент; требования и IELTS зависят от курса.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -570,14 +790,25 @@
     "funding": "Lester B. Pearson — конкурентная полная стипендия для бакалавриата.",
     "website": "https://utoronto.ca",
     "officialSource": "https://utoronto.ca",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат с высокими оценками, английский и дополнительные анкеты по программе."
+      "other": "Аттестат с высокими оценками, английский и дополнительные анкеты по программе.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -598,14 +829,25 @@
     "funding": "IMES и International Scholars Program; условия различаются.",
     "website": "https://ubc.ca",
     "officialSource": "https://ubc.ca",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Высокие оценки, английский и Personal Profile."
+      "other": "Высокие оценки, английский и Personal Profile.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -626,14 +868,25 @@
     "funding": "Entrance scholarships; McCall MacBain преимущественно graduate.",
     "website": "https://mcgill.ca",
     "officialSource": "https://mcgill.ca",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Высокие оценки по профильным предметам и английский."
+      "other": "Высокие оценки по профильным предметам и английский.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -654,14 +907,25 @@
     "funding": "Вступительные стипендии; доход Co-op не является грантом.",
     "website": "https://uwaterloo.ca",
     "officialSource": "https://uwaterloo.ca",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Сильная математика, английский; конкурсы Euclid/CCC полезны."
+      "other": "Сильная математика, английский; конкурсы Euclid/CCC полезны.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -682,14 +946,25 @@
     "funding": "International Admission и Gold Standard awards.",
     "website": "https://ualberta.ca",
     "officialSource": "https://ualberta.ca",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат с хорошими оценками и английский."
+      "other": "Аттестат с хорошими оценками и английский.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -710,14 +985,25 @@
     "funding": "Deutschlandstipendium и DAAD; для non-EU возможна плата в отдельных случаях.",
     "website": "https://tum.de",
     "officialSource": "https://tum.de",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Признание аттестата; возможен Studienkolleg; язык зависит от программы."
+      "other": "Признание аттестата; возможен Studienkolleg; язык зависит от программы.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -738,14 +1024,25 @@
     "funding": "Государственное обучение обычно без tuition, но есть семестровые взносы; DAAD.",
     "website": "https://lmu.de",
     "officialSource": "https://lmu.de",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Признание школьного образования; часто немецкий C1 для бакалавриата."
+      "other": "Признание школьного образования; часто немецкий C1 для бакалавриата.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -766,14 +1063,25 @@
     "funding": "DAAD и Deutschlandstipendium; в Baden-Württemberg действует плата для многих non-EU.",
     "website": "https://uni-heidelberg.de",
     "officialSource": "https://uni-heidelberg.de",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Признание аттестата и обычно немецкий C1; условия зависят от курса."
+      "other": "Признание аттестата и обычно немецкий C1; условия зависят от курса.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -794,14 +1102,25 @@
     "funding": "Обычно без tuition для большинства программ; семестровый взнос, DAAD.",
     "website": "https://rwth-aachen.de",
     "officialSource": "https://rwth-aachen.de",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Признание аттестата/Studienkolleg, немецкий или английский по программе."
+      "other": "Признание аттестата/Studienkolleg, немецкий или английский по программе.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -822,14 +1141,25 @@
     "funding": "Обычно без tuition; семестровый взнос и отдельные стипендии DAAD.",
     "website": "https://hu-berlin.de",
     "officialSource": "https://hu-berlin.de",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Признание аттестата; язык обучения обычно немецкий C1."
+      "other": "Признание аттестата; язык обучения обычно немецкий C1.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -850,14 +1180,25 @@
     "funding": "Гранты PSL; Eiffel в основном для магистратуры и PhD.",
     "website": "https://psl.eu",
     "officialSource": "https://psl.eu",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Конкурсное досье; французский или английский в зависимости от программы."
+      "other": "Конкурсное досье; французский или английский в зависимости от программы.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -878,14 +1219,25 @@
     "funding": "Стипендии школ-членов; Eiffel преимущественно graduate.",
     "website": "https://ip-paris.fr",
     "officialSource": "https://ip-paris.fr",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Сильная математика, конкурсный отбор и язык программы."
+      "other": "Сильная математика, конкурсный отбор и язык программы.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -906,14 +1258,25 @@
     "funding": "Государственное субсидирование и отдельные гранты Campus France.",
     "website": "https://sorbonne-universite.fr",
     "officialSource": "https://sorbonne-universite.fr",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат и французский B2/C1 для франкоязычных программ."
+      "other": "Аттестат и французский B2/C1 для франкоязычных программ.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -934,14 +1297,25 @@
     "funding": "Émile Boutmy для иностранных студентов; условия ежегодные.",
     "website": "https://sciencespo.fr",
     "officialSource": "https://sciencespo.fr",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Академические результаты, эссе, интервью и язык программы."
+      "other": "Академические результаты, эссе, интервью и язык программы.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -962,14 +1336,25 @@
     "funding": "IDEX преимущественно graduate; доступны отдельные гранты.",
     "website": "https://universite-paris-saclay.fr",
     "officialSource": "https://universite-paris-saclay.fr",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат, язык B2/C1 и конкурсное досье."
+      "other": "Аттестат, язык B2/C1 и конкурсное досье.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -990,14 +1375,25 @@
     "funding": "Большинство известных excellence awards — магистратура; NL Scholarship частичная.",
     "website": "https://tudelft.nl",
     "officialSource": "https://tudelft.nl",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Эквивалентный аттестат, математика, английский; отбор на numerus fixus."
+      "other": "Эквивалентный аттестат, математика, английский; отбор на numerus fixus.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -1018,14 +1414,25 @@
     "funding": "Amsterdam Merit Scholarship и NL Scholarship; проверять доступность бакалаврам.",
     "website": "https://uva.nl",
     "officialSource": "https://uva.nl",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Эквивалентность школьного диплома и английский; требования по программе."
+      "other": "Эквивалентность школьного диплома и английский; требования по программе.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -1046,14 +1453,25 @@
     "funding": "LExS обычно graduate; NL Scholarship может быть доступна отдельным категориям.",
     "website": "https://universiteitleiden.nl",
     "officialSource": "https://universiteitleiden.nl",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Эквивалентный диплом и английский по программе."
+      "other": "Эквивалентный диплом и английский по программе.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -1074,14 +1492,25 @@
     "funding": "Anne van den Ban и другие фонды; ряд грантов не для бакалавриата.",
     "website": "https://wur.nl",
     "officialSource": "https://wur.nl",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Эквивалентный аттестат, сильные профильные предметы, английский."
+      "other": "Эквивалентный аттестат, сильные профильные предметы, английский.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -1102,14 +1531,25 @@
     "funding": "ALSP и NL Scholarship; проверять уровень обучения и критерии.",
     "website": "https://tue.nl",
     "officialSource": "https://tue.nl",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Эквивалентный аттестат, математика/физика и английский."
+      "other": "Эквивалентный аттестат, математика/физика и английский.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -1130,14 +1570,25 @@
     "funding": "Плата за обучение сравнительно невысокая; ESOP — магистратура.",
     "website": "https://ethz.ch",
     "officialSource": "https://ethz.ch",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Для бакалавриата обычно немецкий; для иностранных дипломов возможен вступительный экзамен."
+      "other": "Для бакалавриата обычно немецкий; для иностранных дипломов возможен вступительный экзамен.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -1158,14 +1609,25 @@
     "funding": "Доступная базовая плата; Excellence Fellowships — graduate.",
     "website": "https://epfl.ch",
     "officialSource": "https://epfl.ch",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Для бакалавриата обычно французский; поступление зависит от диплома."
+      "other": "Для бакалавриата обычно французский; поступление зависит от диплома.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -1186,14 +1648,25 @@
     "funding": "Базовая плата; ESKAS в основном исследователям и postgraduate.",
     "website": "https://uzh.ch",
     "officialSource": "https://uzh.ch",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Признание аттестата и немецкий для большинства бакалаврских программ."
+      "other": "Признание аттестата и немецкий для большинства бакалаврских программ.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -1214,14 +1687,25 @@
     "funding": "Excellence Master Fellowships относятся к магистратуре.",
     "website": "https://unige.ch",
     "officialSource": "https://unige.ch",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Для большинства бакалаврских программ нужен французский; признание аттестата."
+      "other": "Для большинства бакалаврских программ нужен французский; признание аттестата.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -1242,14 +1726,25 @@
     "funding": "Starr International Foundation и иные ограниченные awards.",
     "website": "https://unisg.ch",
     "officialSource": "https://unisg.ch",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Признание диплома и вступительный отбор; немецкий/английский по программе."
+      "other": "Признание диплома и вступительный отбор; немецкий/английский по программе.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -1270,14 +1765,25 @@
     "funding": "GKS и университетские стипендии; критерии различаются.",
     "website": "https://snu.ac.kr",
     "officialSource": "https://snu.ac.kr",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат, языковые требования TOPIK/IELTS/TOEFL и документы программы."
+      "other": "Аттестат, языковые требования TOPIK/IELTS/TOEFL и документы программы.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -1298,14 +1804,25 @@
     "funding": "KAIST Scholarship для принятых иностранных студентов может покрывать tuition и давать stipend.",
     "website": "https://kaist.ac.kr",
     "officialSource": "https://kaist.ac.kr",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат, сильная математика и науки, английский; SAT может быть дополнительным."
+      "other": "Аттестат, сильная математика и науки, английский; SAT может быть дополнительным.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -1326,14 +1843,25 @@
     "funding": "UIC Admissions Scholarship и GKS; размер зависит от отбора.",
     "website": "https://yonsei.ac.kr",
     "officialSource": "https://yonsei.ac.kr",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат, языковые подтверждения и возможное интервью."
+      "other": "Аттестат, языковые подтверждения и возможное интервью.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -1354,14 +1882,25 @@
     "funding": "Global Leader Scholarship и GKS; конкурсные условия.",
     "website": "https://korea.ac.kr",
     "officialSource": "https://korea.ac.kr",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат и языковые требования программы."
+      "other": "Аттестат и языковые требования программы.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -1382,14 +1921,25 @@
     "funding": "Университетские scholarships и GKS; уточнять покрытие.",
     "website": "https://skku.edu",
     "officialSource": "https://skku.edu",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат и TOPIK/IELTS/TOEFL по программе."
+      "other": "Аттестат и TOPIK/IELTS/TOEFL по программе.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -1410,14 +1960,25 @@
     "funding": "MEXT и отдельные университетские программы.",
     "website": "https://u-tokyo.ac.jp",
     "officialSource": "https://u-tokyo.ac.jp",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат/эквивалент, экзамены и языковые условия конкретного трека."
+      "other": "Аттестат/эквивалент, экзамены и языковые условия конкретного трека.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -1438,14 +1999,25 @@
     "funding": "MEXT и поддержка Kyoto iUP для подходящих студентов.",
     "website": "https://kyoto-u.ac.jp",
     "officialSource": "https://kyoto-u.ac.jp",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат, вступительные требования; Kyoto iUP имеет отдельный отбор."
+      "other": "Аттестат, вступительные требования; Kyoto iUP имеет отдельный отбор.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -1466,14 +2038,25 @@
     "funding": "MEXT и JASSO при выполнении условий.",
     "website": "https://isct.ac.jp",
     "officialSource": "https://isct.ac.jp",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат, вступительный отбор и язык программы; GSEP — отдельный трек."
+      "other": "Аттестат, вступительный отбор и язык программы; GSEP — отдельный трек.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -1494,14 +2077,25 @@
     "funding": "MEXT и JASSO; наличие зависит от программы.",
     "website": "https://osaka-u.ac.jp",
     "officialSource": "https://osaka-u.ac.jp",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат, EJU/другие экзамены и языковые условия."
+      "other": "Аттестат, EJU/другие экзамены и языковые условия.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -1522,14 +2116,25 @@
     "funding": "MEXT, tuition waivers и JASSO; условия различаются.",
     "website": "https://waseda.jp",
     "officialSource": "https://waseda.jp",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат, SAT/ACT/EJU по программе, английский и эссе."
+      "other": "Аттестат, SAT/ACT/EJU по программе, английский и эссе.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -1550,14 +2155,25 @@
     "funding": "CSC, Beijing Government Scholarship и отдельные программы.",
     "website": "https://tsinghua.edu.cn",
     "officialSource": "https://tsinghua.edu.cn",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат, языковые требования, вступительный отбор и интервью."
+      "other": "Аттестат, языковые требования, вступительный отбор и интервью.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -1578,14 +2194,25 @@
     "funding": "CSC и университетские стипендии; Yenching Academy — graduate.",
     "website": "https://pku.edu.cn",
     "officialSource": "https://pku.edu.cn",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат, языковые требования и вступительный отбор."
+      "other": "Аттестат, языковые требования и вступительный отбор.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -1606,14 +2233,25 @@
     "funding": "CSC и Shanghai Government Scholarship.",
     "website": "https://fudan.edu.cn",
     "officialSource": "https://fudan.edu.cn",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат, HSK или английский по программе, возможное интервью."
+      "other": "Аттестат, HSK или английский по программе, возможное интервью.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -1634,14 +2272,25 @@
     "funding": "CSC и Shanghai Government Scholarship.",
     "website": "https://sjtu.edu.cn",
     "officialSource": "https://sjtu.edu.cn",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат, языковые и вступительные требования программы."
+      "other": "Аттестат, языковые и вступительные требования программы.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -1662,14 +2311,25 @@
     "funding": "CSC и Zhejiang Provincial Government Scholarship.",
     "website": "https://zju.edu.cn",
     "officialSource": "https://zju.edu.cn",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат, HSK или английский и собеседование по программе."
+      "other": "Аттестат, HSK или английский и собеседование по программе.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -1690,14 +2350,25 @@
     "funding": "ASEAN и Science & Technology scholarships; Tuition Grant может включать обязательство работы.",
     "website": "https://nus.edu.sg",
     "officialSource": "https://nus.edu.sg",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Высокие оценки, признанная квалификация и английский; SAT/ACT зависит от диплома."
+      "other": "Высокие оценки, признанная квалификация и английский; SAT/ACT зависит от диплома.",
+      "source": null
     },
     "fundingRecords": [
       "nus-international-undergraduate"
@@ -1720,14 +2391,25 @@
     "funding": "Nanyang Scholarship и MOE Tuition Grant с условиями.",
     "website": "https://ntu.edu.sg",
     "officialSource": "https://ntu.edu.sg",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат, признанная квалификация и английский."
+      "other": "Аттестат, признанная квалификация и английский.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -1748,14 +2430,25 @@
     "funding": "Lee Kong Chian Scholars' Programme и MOE Tuition Grant.",
     "website": "https://smu.edu.sg",
     "officialSource": "https://smu.edu.sg",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат, тесты/эквивалент и интервью."
+      "other": "Аттестат, тесты/эквивалент и интервью.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -1776,14 +2469,25 @@
     "funding": "SUTD Global Excellence Scholarship и MOE Tuition Grant.",
     "website": "https://sutd.edu.sg",
     "officialSource": "https://sutd.edu.sg",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат, признанная квалификация, английский и интервью."
+      "other": "Аттестат, признанная квалификация, английский и интервью.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -1804,14 +2508,25 @@
     "funding": "SIT Scholarship и MOE Tuition Grant.",
     "website": "https://singaporetech.edu.sg",
     "officialSource": "https://singaporetech.edu.sg",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Академические документы, английский, иногда портфолио/интервью."
+      "other": "Академические документы, английский, иногда портфолио/интервью.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -1832,14 +2547,25 @@
     "funding": "Melbourne International Undergraduate Scholarship; часто частичное покрытие.",
     "website": "https://unimelb.edu.au",
     "officialSource": "https://unimelb.edu.au",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Признанный аттестат/путь Foundation, английский и предметные требования."
+      "other": "Признанный аттестат/путь Foundation, английский и предметные требования.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -1860,14 +2586,25 @@
     "funding": "Vice-Chancellor's International Scholarships; суммы и покрытие разные.",
     "website": "https://sydney.edu.au",
     "officialSource": "https://sydney.edu.au",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Признанный аттестат/Foundation/IB и английский."
+      "other": "Признанный аттестат/Foundation/IB и английский.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -1888,14 +2625,25 @@
     "funding": "International Scientia Coursework Scholarship — полная или частичная в отдельных случаях.",
     "website": "https://unsw.edu.au",
     "officialSource": "https://unsw.edu.au",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Признанный диплом и английский; требования по курсу."
+      "other": "Признанный диплом и английский; требования по курсу.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -1916,14 +2664,25 @@
     "funding": "Chancellor's International Scholarship обычно даёт скидку на tuition.",
     "website": "https://anu.edu.au",
     "officialSource": "https://anu.edu.au",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Признанный аттестат и английский."
+      "other": "Признанный аттестат и английский.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -1944,14 +2703,25 @@
     "funding": "Monash International Leadership Scholarship — конкурсная полная tuition scholarship.",
     "website": "https://monash.edu",
     "officialSource": "https://monash.edu",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Признанный диплом и английский."
+      "other": "Признанный диплом и английский.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -1972,14 +2742,25 @@
     "funding": "Региональные DSU benefits могут включать освобождение от платы, питание/жильё и выплату при соблюдении критериев.",
     "website": "https://polimi.it",
     "officialSource": "https://polimi.it",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Признание 12-летнего образования/подготовительного пути, вступительный тест, язык курса."
+      "other": "Признание 12-летнего образования/подготовительного пути, вступительный тест, язык курса.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -2000,14 +2781,25 @@
     "funding": "ER.GO и Unibo Action; условия по доходу и заслугам.",
     "website": "https://unibo.it",
     "officialSource": "https://unibo.it",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Признание образования, TOLC/SAT/IMAT по курсу, язык обучения."
+      "other": "Признание образования, TOLC/SAT/IMAT по курсу, язык обучения.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -2028,14 +2820,25 @@
     "funding": "LazioDiSCo и университетские возможности; критерии ежегодные.",
     "website": "https://uniroma1.it",
     "officialSource": "https://uniroma1.it",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Признание аттестата, TOLC/IMAT и язык программы."
+      "other": "Признание аттестата, TOLC/IMAT и язык программы.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -2056,14 +2859,25 @@
     "funding": "Bocconi4Access to Education — need-based tuition waivers.",
     "website": "https://unibocconi.it",
     "officialSource": "https://unibocconi.it",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Признанный аттестат, SAT/ACT или внутренний тест, английский."
+      "other": "Признанный аттестат, SAT/ACT или внутренний тест, английский.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -2084,14 +2898,25 @@
     "funding": "Padua International Excellence и региональные гранты Veneto.",
     "website": "https://unipd.it",
     "officialSource": "https://unipd.it",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Признание аттестата, вступительный тест и язык программы."
+      "other": "Признание аттестата, вступительный тест и язык программы.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -2112,14 +2937,25 @@
     "funding": "Государственные стипендии и отдельные фонды; доступность иностранцам ограничена.",
     "website": "https://ub.edu",
     "officialSource": "https://ub.edu",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Омологация аттестата и требования доступа; обычно испанский/каталанский."
+      "other": "Омологация аттестата и требования доступа; обычно испанский/каталанский.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -2140,14 +2976,25 @@
     "funding": "Государственные и университетские гранты по критериям.",
     "website": "https://uab.cat",
     "officialSource": "https://uab.cat",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Омологация и процедура доступа; язык зависит от программы."
+      "other": "Омологация и процедура доступа; язык зависит от программы.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -2168,14 +3015,25 @@
     "funding": "Государственные и отдельные университетские стипендии.",
     "website": "https://uam.es",
     "officialSource": "https://uam.es",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Омологация и требования PCE/доступа; часто испанский B2."
+      "other": "Омологация и требования PCE/доступа; часто испанский B2.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -2196,14 +3054,25 @@
     "funding": "Государственные гранты и ограниченные внутренние awards.",
     "website": "https://ucm.es",
     "officialSource": "https://ucm.es",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Омологация и процедура доступа; испанский для большинства программ."
+      "other": "Омологация и процедура доступа; испанский для большинства программ.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -2224,14 +3093,25 @@
     "funding": "UPF и региональные гранты; проверять eligibility иностранцев.",
     "website": "https://upf.edu",
     "officialSource": "https://upf.edu",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Омологация и доступ; язык зависит от курса."
+      "other": "Омологация и доступ; язык зависит от курса.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -2252,14 +3132,25 @@
     "funding": "NAWA и отдельные университетские программы; условия зависят от гражданства.",
     "website": "https://uw.edu.pl",
     "officialSource": "https://uw.edu.pl",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат и апостиль/легализация; польский или английский по программе."
+      "other": "Аттестат и апостиль/легализация; польский или английский по программе.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -2280,14 +3171,25 @@
     "funding": "NAWA и ректорские стипендии при выполнении критериев.",
     "website": "https://uj.edu.pl",
     "officialSource": "https://uj.edu.pl",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат, язык программы и вступительный отбор на отдельных курсах."
+      "other": "Аттестат, язык программы и вступительный отбор на отдельных курсах.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -2308,14 +3210,25 @@
     "funding": "NAWA и университетские awards; отдельные освобождения от платы по статусу.",
     "website": "https://pw.edu.pl",
     "officialSource": "https://pw.edu.pl",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат, математика/физика и язык программы."
+      "other": "Аттестат, математика/физика и язык программы.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -2336,14 +3249,25 @@
     "funding": "NAWA, социальные и ректорские стипендии по правилам.",
     "website": "https://agh.edu.pl",
     "officialSource": "https://agh.edu.pl",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат и профильные предметы; английский/польский по курсу."
+      "other": "Аттестат и профильные предметы; английский/польский по курсу.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -2364,14 +3288,25 @@
     "funding": "NAWA и отдельные университетские гранты.",
     "website": "https://pwr.edu.pl",
     "officialSource": "https://pwr.edu.pl",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат и профильные предметы, язык программы."
+      "other": "Аттестат и профильные предметы, язык программы.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -2392,14 +3327,25 @@
     "funding": "Türkiye Scholarships и доступная плата в госвузе.",
     "website": "https://metu.edu.tr",
     "officialSource": "https://metu.edu.tr",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "SAT/TR-YÖS или иные признанные результаты, аттестат и английский."
+      "other": "SAT/TR-YÖS или иные признанные результаты, аттестат и английский.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -2420,14 +3366,25 @@
     "funding": "Университетские tuition scholarships от частичного до полного покрытия.",
     "website": "https://ku.edu.tr",
     "officialSource": "https://ku.edu.tr",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Академические результаты, SAT/ACT и английский по правилам набора."
+      "other": "Академические результаты, SAT/ACT и английский по правилам набора.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -2448,14 +3405,25 @@
     "funding": "Вступительные стипендии вплоть до полного покрытия tuition.",
     "website": "https://sabanciuniv.edu",
     "officialSource": "https://sabanciuniv.edu",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат, признанные тесты/результаты и английский."
+      "other": "Аттестат, признанные тесты/результаты и английский.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -2476,14 +3444,25 @@
     "funding": "Bilkent scholarships частично или полностью покрывают tuition по отбору.",
     "website": "https://bilkent.edu.tr",
     "officialSource": "https://bilkent.edu.tr",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат, SAT/эквивалент и английский."
+      "other": "Аттестат, SAT/эквивалент и английский.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -2504,14 +3483,25 @@
     "funding": "Türkiye Scholarships и другие ограниченные возможности.",
     "website": "https://itu.edu.tr",
     "officialSource": "https://itu.edu.tr",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "SAT/TR-YÖS или другие критерии, аттестат и язык программы."
+      "other": "SAT/TR-YÖS или другие критерии, аттестат и язык программы.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -2532,14 +3522,25 @@
     "funding": "Скидки и стипендии для отличников; условия зависят от гражданства и факультета.",
     "website": "https://uaeu.ac.ae",
     "officialSource": "https://uaeu.ac.ae",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат, предметные требования и английский/EmSAT по программе."
+      "other": "Аттестат, предметные требования и английский/EmSAT по программе.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -2560,14 +3561,25 @@
     "funding": "Стипендии для иностранных студентов могут покрывать tuition и другие расходы; проверить уровень программы.",
     "website": "https://ku.ac.ae",
     "officialSource": "https://ku.ac.ae",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Сильная математика/физика, английский и конкурсный отбор."
+      "other": "Сильная математика/физика, английский и конкурсный отбор.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -2588,14 +3600,25 @@
     "funding": "Need-based financial aid может покрывать значительную часть расходов.",
     "website": "https://nyuad.nyu.edu",
     "officialSource": "https://nyuad.nyu.edu",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат, эссе, рекомендации и комплексный отбор; тесты по политике набора."
+      "other": "Аттестат, эссе, рекомендации и комплексный отбор; тесты по политике набора.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -2616,14 +3639,25 @@
     "funding": "Merit scholarships и финансовая помощь; полное покрытие не гарантировано.",
     "website": "https://aus.edu",
     "officialSource": "https://aus.edu",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат, английский и SAT/дополнительные требования по курсу."
+      "other": "Аттестат, английский и SAT/дополнительные требования по курсу.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -2644,14 +3678,25 @@
     "funding": "Полное финансирование для многих принятых graduate students по условиям программы.",
     "website": "https://mbzuai.ac.ae",
     "officialSource": "https://mbzuai.ac.ae",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Нужен диплом бакалавра STEM для магистратуры/PhD; не программа прямого поступления после школы."
+      "other": "Нужен диплом бакалавра STEM для магистратуры/PhD; не программа прямого поступления после школы.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -2672,14 +3717,25 @@
     "funding": "Стоимость обычно ниже ряда западных стран; MIS преимущественно postgraduate.",
     "website": "https://um.edu.my",
     "officialSource": "https://um.edu.my",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат, академические и языковые требования курса."
+      "other": "Аттестат, академические и языковые требования курса.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -2700,14 +3756,25 @@
     "funding": "Доступная плата; MIS в основном для магистратуры/PhD.",
     "website": "https://upm.edu.my",
     "officialSource": "https://upm.edu.my",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат и английский; условия по программе."
+      "other": "Аттестат и английский; условия по программе.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -2728,14 +3795,25 @@
     "funding": "Доступная плата и отдельные университетские возможности; MIS преимущественно postgraduate.",
     "website": "https://ukm.my",
     "officialSource": "https://ukm.my",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат и языковые требования программы."
+      "other": "Аттестат и языковые требования программы.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -2756,14 +3834,25 @@
     "funding": "Доступная плата; исследовательские гранты и MIS преимущественно postgraduate.",
     "website": "https://usm.my",
     "officialSource": "https://usm.my",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат и языковые требования курса."
+      "other": "Аттестат и языковые требования курса.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
@@ -2784,14 +3873,25 @@
     "funding": "Доступная плата и отдельные UTM awards; MIS обычно postgraduate.",
     "website": "https://utm.my",
     "officialSource": "https://utm.my",
-    "tuition": null,
-    "livingCosts": null,
+    "tuition": {
+      "amount": null,
+      "currency": null,
+      "academicYear": null,
+      "source": null
+    },
+    "livingCosts": {
+      "amount": null,
+      "currency": null,
+      "period": null,
+      "source": null
+    },
     "requirements": {
       "gpa": null,
       "ielts": null,
       "toefl": null,
       "sat": null,
-      "other": "Аттестат, математика/физика и английский."
+      "other": "Аттестат, математика/физика и английский.",
+      "source": null
     },
     "fundingRecords": [],
     "verification": {
