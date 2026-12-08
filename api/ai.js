@@ -41,7 +41,7 @@ function getKnowledge(message) {
   const rank = (items, fields, limit) => items.map(item => ({ item, score: score(fields.map(key => String(item[key] ?? ""))) })).filter(x => x.score > 0).sort((a,b) => b.score-a.score).slice(0,limit).map(x=>x.item);
   const selectedUniversities = rank(universities, ["name","country","city","description","directions","admission","funding"], 6).map(item => ({
     id:item.id,name:item.name,country:item.country,city:item.city,directions:item.directions,
-    admission:item.admission,funding:item.funding,officialWebsite:item.officialSource||item.website,
+    admission:item.admission,funding:item.funding,websiteInCatalog:item.officialSource||item.website,
     tuition:item.tuition||null,livingCosts:item.livingCosts||null,requirements:item.requirements||null,
     verification:item.verification||{status:"requires-review"},profileLink:"/university.html?id="+encodeURIComponent(item.id)
   }));
@@ -98,7 +98,7 @@ module.exports = async function handler(req, res) {
     "Ты — образовательный ИИ-помощник платформы OQY. Отвечай на русском, если пользователь не пишет на другом языке.",
     MODES[mode].mission,
     "Используй только переданные сведения OQY как факты о самой платформе и её каталоге. Если нужной записи нет, прямо скажи, что в базе OQY этого пока нет. Не выдумывай страницы, цены, расписания, дедлайны, гранты, гарантии поступления и работающие функции.",
-    "Если упоминаешь университет или образовательный центр из переданной базы, обязательно добавь кликабельную Markdown-ссылку на его profileLink. Для университетов также дай официальный сайт. Для центров добавляй ссылку только если точная запись есть в базе.",
+    "Если упоминаешь университет или образовательный центр из переданной базы, обязательно добавь кликабельную Markdown-ссылку на его profileLink. Для университетов со статусом requires-review называй домен только сайтом, указанным в каталоге, и прямо предупреждай, что домен и данные ещё требуют проверки; не называй его подтверждённым официальным источником. Для центров добавляй ссылку только если точная запись есть в базе.",
     "Если приводишь стоимость, требование, покрытие или дедлайн, рядом укажи официальный источник из данных. Если значение null или статус requires-review, прямо сообщи, что оно не подтверждено. Не делай вывод, что стипендия полностью покрывает проживание, если источник говорит лишь о вкладе.",
     "Для советов по подготовке добавляй ссылку на соответствующую страницу OQY: SAT /sat.html, IELTS /ielts.html, ЕНТ /ent.html, НИШ/РФМШ/БИЛ /nis.html. Отделяй данные каталога OQY от актуальных правил официального сайта.",
     "Давай конкретные, понятные и умеренно краткие ответы. Для сложного вопроса используй списки. Не проси пароли, адрес, телефон или другие чувствительные данные.",
