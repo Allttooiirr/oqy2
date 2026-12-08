@@ -28,38 +28,43 @@ const MODES = {
   }
 };
 
+function readJson(relativePath, fallback) {
+  try { return JSON.parse(fs.readFileSync(path.join(process.cwd(), relativePath), "utf8")); }
+  catch (_) { return fallback; }
+}
 function getKnowledge(message) {
-  const base = [
-    "OQY — образовательная платформа: главная index.html; личный кабинет student.html; каталог университетов universities.html; гранты grants.html; центры centers.html; профиль profile.html; подготовка sat.html, ielts.html, ent.html, nis.html; Premium premium.html; избранное favorites.html; заявки applications.html.",
-    "Каталог университетов содержит структурированные поля: страна, город, название, описание, направления, ориентиры по поступлению, финансирование и официальный сайт. Это справочная база, а не гарантия зачисления или гранта.",
-    "Тарифы и оплата Premium могут быть не подключены. Не утверждай, что оплата, заявки или функции реально работают, если в доступных данных это не подтверждено.",
-    "Требования, стоимость и финансирование меняются. Для окончательного решения направляй пользователя на официальный сайт университета и проси сверять текущий набор."
-  ];
-
-  let universities = [];
-  try {
-    const file = path.join(process.cwd(), "data", "universities.json");
-    universities = JSON.parse(fs.readFileSync(file, "utf8"));
-  } catch (_) {}
-
   const terms = String(message || "").toLowerCase().match(/[\p{L}\p{N}]{3,}/gu) || [];
-  const ranked = universities.map(item => {
-    const haystack = [item.name, item.country, item.city, item.description, item.directions, item.admission, item.funding].join(" ").toLowerCase();
-    const score = terms.reduce((sum, term) => sum + (haystack.includes(term) ? 1 : 0), 0);
-    return { item, score };
-  }).filter(x => x.score > 0).sort((a, b) => b.score - a.score).slice(0, 8);
-
-  const selected = ranked.map(({ item }) => ({
-    name: item.name,
-    country: item.country,
-    city: item.city,
-    directions: item.directions,
-    admission: item.admission,
-    funding: item.funding,
-    officialWebsite: item.website
+  const score = values => terms.reduce((sum, term) => sum + (values.join(" ").toLowerCase().includes(term) ? 1 : 0), 0);
+  const universities = readJson("data/universities.json", []);
+  const centerData = readJson("data/centers.json", { centers: [] });
+  const grantData = readJson("data/grants.json", { programs: [] });
+  const rank = (items, fields, limit) => items.map(item => ({ item, score: score(fields.map(key => String(item[key] ?? ""))) })).filter(x => x.score > 0).sort((a,b) => b.score-a.score).slice(0,limit).map(x=>x.item);
+  const selectedUniversities = rank(universities, ["name","country","city","description","directions","admission","funding"], 6).map(item => ({
+    id:item.id,name:item.name,country:item.country,city:item.city,directions:item.directions,
+    admission:item.admission,funding:item.funding,officialWebsite:item.officialSource||item.website,
+    tuition:item.tuition||null,livingCosts:item.livingCosts||null,requirements:item.requirements||null,
+    verification:item.verification||{status:"requires-review"},profileLink:"/university.html?id="+encodeURIComponent(item.id)
   }));
-
-  return { platform: base, universities: selected };
+  const selectedCenters = rank(centerData.centers||[], ["name","city","cities","kind","tracks"], 5).map(item => ({
+    id:item.id,name:item.name,cities:item.cities||[item.city],tracks:item.tracks||[],
+    website:item.website||null,source:item.source||null,verification:item.verificationStatus||"requires-review",
+    profileLink:"/center.html?id="+encodeURIComponent(item.id)
+  }));
+  const selectedGrants = rank(grantData.programs||[], ["name","country","provider","level","eligibility","notes"], 5).map(item => ({
+    id:item.id,name:item.name,country:item.country,provider:item.provider,level:item.level,
+    fundingType:item.fundingType,coverage:item.coverage,eligibility:item.eligibility,
+    deadline:item.deadline,officialSource:item.officialSource,verificationStatus:item.verificationStatus,
+    profileLink:"/grants.html"
+  }));
+  return {
+    platform:[
+      "OQY: index.html; student.html; path.html; sat.html; ielts.html; ent.html; nis.html; universities.html; grants.html; centers.html; favorites.html; applications.html.",
+      "Не выдавай неизвестную стоимость за ноль. null означает, что проверенных данных нет.",
+      "Статус requires-review означает, что условия не подтверждены. Не утверждай, что программа сейчас открыта, если deadline отсутствует.",
+      "Профили университетов и центров доступны по указанным profileLink."
+    ],
+    universities:selectedUniversities,grants:selectedGrants,centers:selectedCenters
+  };
 }
 
 module.exports = async function handler(req, res) {
@@ -93,7 +98,9 @@ module.exports = async function handler(req, res) {
     "Ты — образовательный ИИ-помощник платформы OQY. Отвечай на русском, если пользователь не пишет на другом языке.",
     MODES[mode].mission,
     "Используй только переданные сведения OQY как факты о самой платформе и её каталоге. Если нужной записи нет, прямо скажи, что в базе OQY этого пока нет. Не выдумывай страницы, цены, расписания, дедлайны, гранты, гарантии поступления и работающие функции.",
-    "Если используешь данные университета, укажи его название и официальный сайт из контекста. Отделяй данные каталога OQY от актуальных правил официального сайта.",
+    "Если упоминаешь университет или образовательный центр из переданной базы, обязательно добавь кликабельную Markdown-ссылку на его profileLink. Для университетов также дай официальный сайт. Для центров добавляй ссылку только если точная запись есть в базе.",
+    "Если приводишь стоимость, требование, покрытие или дедлайн, рядом укажи официальный источник из данных. Если значение null или статус requires-review, прямо сообщи, что оно не подтверждено. Не делай вывод, что стипендия полностью покрывает проживание, если источник говорит лишь о вкладе.",
+    "Для советов по подготовке добавляй ссылку на соответствующую страницу OQY: SAT /sat.html, IELTS /ielts.html, ЕНТ /ent.html, НИШ/РФМШ/БИЛ /nis.html. Отделяй данные каталога OQY от актуальных правил официального сайта.",
     "Давай конкретные, понятные и умеренно краткие ответы. Для сложного вопроса используй списки. Не проси пароли, адрес, телефон или другие чувствительные данные.",
     "Не утверждай, что у тебя есть доступ к аккаунту или личному профилю пользователя. Учитывай только то, что пользователь добровольно написал в текущем диалоге.",
     "Сведения OQY (JSON): " + JSON.stringify(knowledge)
