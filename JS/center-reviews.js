@@ -7,7 +7,20 @@ document.addEventListener("DOMContentLoaded",async()=>{
  const centerId=new URLSearchParams(location.search).get("id");
  if(!host||!centerId)return;
  const esc=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
- host.innerHTML='<section class="center-reviews"><div class="center-reviews-heading"><div><span>COMMUNITY FEEDBACK</span><h2>Отзывы учеников</h2><p>Публикуются только отзывы, прошедшие модерацию OQY.</p></div><div id="centerReviewRating" class="center-review-rating">—</div></div><div id="centerReviewList" class="center-review-list"><p>Загружаем отзывы…</p></div><form id="centerReviewForm" class="center-review-form"><h3>Оставить отзыв</h3><p>Не указывай в отзыве телефон, адрес, фамилию или другие личные данные.</p><label>Оценка<select name="rating" required><option value="5">5 — Отлично</option><option value="4">4 — Хорошо</option><option value="3">3 — Нормально</option><option value="2">2 — Есть проблемы</option><option value="1">1 — Плохо</option></select></label><label>Твой отзыв<textarea name="text" rows="4" minlength="20" maxlength="600" required placeholder="Расскажи о своём опыте посещения центра (20–600 символов)"></textarea></label><button type="submit">Отправить на модерацию</button><p id="centerReviewMessage" aria-live="polite"></p></form></section>';
+
+ try{
+  const catalogResponse=await fetch("data/centers.json");
+  if(!catalogResponse.ok)throw new Error("Center catalog unavailable");
+  const catalog=await catalogResponse.json();
+  if(!(catalog.centers||[]).some(item=>String(item.id)===String(centerId))){
+   host.innerHTML='<p class="center-review-empty">Центр не найден. Отправка отзывов недоступна.</p>';
+   return;
+  }
+ }catch(error){
+  console.error("Center review target validation failed",error);
+  host.innerHTML='<p class="center-review-empty">Не удалось проверить центр. Попробуй позже.</p>';
+  return;
+ } host.innerHTML='<section class="center-reviews"><div class="center-reviews-heading"><div><span>COMMUNITY FEEDBACK</span><h2>Отзывы учеников</h2><p>Публикуются только отзывы, прошедшие модерацию OQY.</p></div><div id="centerReviewRating" class="center-review-rating">—</div></div><div id="centerReviewList" class="center-review-list"><p>Загружаем отзывы…</p></div><form id="centerReviewForm" class="center-review-form"><h3>Оставить отзыв</h3><p>Не указывай в отзыве телефон, адрес, фамилию или другие личные данные.</p><label>Оценка<select name="rating" required><option value="5">5 — Отлично</option><option value="4">4 — Хорошо</option><option value="3">3 — Нормально</option><option value="2">2 — Есть проблемы</option><option value="1">1 — Плохо</option></select></label><label>Твой отзыв<textarea name="text" rows="4" minlength="20" maxlength="600" required placeholder="Расскажи о своём опыте посещения центра (20–600 символов)"></textarea></label><button type="submit">Отправить на модерацию</button><p id="centerReviewMessage" aria-live="polite"></p></form></section>';
  const list=document.getElementById("centerReviewList"),rating=document.getElementById("centerReviewRating");
  try{
   const snap=await get(ref(database,"centerReviews/"+centerId));
