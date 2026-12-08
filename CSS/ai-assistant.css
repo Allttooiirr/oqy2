@@ -41,3 +41,13 @@
   .oqy-ai-panel{height:calc(100dvh - 16px);max-height:calc(100dvh - 16px)}
   #oqy-ai-root{bottom:8px}
 }
+
+
+@media(max-width:600px){
+  .oqy-ai-panel{height:min(680px,calc(var(--oqy-visual-height,100dvh) - 24px));max-height:calc(var(--oqy-visual-height,100dvh) - 24px)}
+  body:has(#oqy-ai-root) .student-main,body:has(#oqy-ai-root) .sp-content,body:has(#oqy-ai-root) main{padding-bottom:max(92px,env(safe-area-inset-bottom) + 84px)}
+  #oqy-ai-root{padding-bottom:env(safe-area-inset-bottom)}
+}
+@supports(padding:max(0px)){
+  #oqy-ai-root{bottom:max(12px,env(safe-area-inset-bottom))}
+}
