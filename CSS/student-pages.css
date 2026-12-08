@@ -30,3 +30,16 @@
 .uni-pagination button:disabled{opacity:.4;cursor:not-allowed}
 @media(max-width:1050px){.uni-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.uni-filters{grid-template-columns:1fr}.uni-grid{grid-template-columns:1fr}.uni-description{min-height:0}.uni-catalog-panel{padding:16px}}
+
+
+/* Student journey checklist */
+.sp-path-steps{display:grid;gap:12px}
+.sp-path-step{display:grid;grid-template-columns:22px 34px minmax(0,1fr);align-items:start;gap:12px;padding:16px;border:1px solid #e7ebf3;border-radius:13px;background:#fff;cursor:pointer}
+.sp-path-step>input{width:18px;height:18px;margin:3px 0;accent-color:#4169e1}
+.sp-path-number{display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:#edf2ff;color:#4169e1;font-size:12px;font-weight:800}
+.sp-path-copy{display:grid;gap:5px;min-width:0}
+.sp-path-copy strong{font-size:14px;color:#172033}
+.sp-path-copy small{font-size:12px;line-height:1.6;color:#7b879a}
+.sp-path-copy a{width:max-content;max-width:100%;font-size:12px;color:#4169e1;text-decoration:none;font-weight:700}
+.sp-path-step:has(input:checked){border-color:#b7c7ff;background:#f8faff}
+.sp-path-step:has(input:checked) .sp-path-number{background:#4169e1;color:#fff}
