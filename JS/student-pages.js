@@ -49,7 +49,7 @@ function renderStatic() {
  universities: () => '<section class="sp-hero"><span class="sp-eyebrow">GRANTPATH · UNIVERSITY DISCOVERY</span><h1>Университеты и финансирование</h1><p>Сравнивай университеты, проверяй требования и изучай официальные источники. Неподтверждённые цены и условия помечены отдельно.</p><div class="sp-status">100 записей · финансовые данные требуют проверки</div></section><section class="sp-panel uni-catalog-panel"><div class="uni-catalog-head"><div><h2>Каталог университетов</h2><p id="uniCount" class="sp-note">Загружаем список…</p></div></div><div class="uni-filters"><label class="uni-search-label">Поиск<input id="uniSearch" type="search" placeholder="Название, город или направление…"></label><label>Страна<select id="uniCountry"><option value="">Все страны</option></select></label><label>Направление<select id="uniDirection"><option value="">Все направления</option><option>IT и Computer Science</option><option>Инженерия</option><option>Экономика и бизнес</option><option>Медицина и биология</option><option>Право и международные отношения</option><option>Естественные науки</option></select></label><label>Проверка<select id="uniVerification"><option value="">Любой статус</option><option value="verified">Проверено</option><option value="requires-review">Требует проверки</option></select></label></div><div class="uni-tools"><label>Годовая стоимость, максимум<input id="uniMaxCost" type="number" min="0" placeholder="Оставь пустым, если без фильтра"></label><span class="sp-note">У записей без подтверждённой стоимости фильтр не предполагает нулевую цену.</span></div><div id="uniComparePanel" class="sp-panel" hidden><h3>Сравнение университетов</h3><div id="uniCompareTable"></div></div><div id="uniGrid" class="uni-grid" aria-live="polite"><p class="sp-empty">Загружаем каталог…</p></div><div id="uniPagination" class="uni-pagination"></div><section class="uni-calculator"><h3>Калькулятор стоимости после финансирования</h3><p>Введи подтверждённую стоимость и сумму гранта в одной валюте. Калькулятор не подставляет неподтверждённые значения автоматически.</p><div class="uni-calc-fields"><label>Стоимость за год<input id="uniAnnualCost" type="number" min="0" step="0.01" placeholder="Например, 12000"></label><label>Финансирование за год<input id="uniAward" type="number" min="0" step="0.01" placeholder="Например, 8000"></label><label>Валюта<input id="uniCurrency" maxlength="8" placeholder="USD, EUR, KZT"></label></div><strong id="uniCalcResult" aria-live="polite">Заполни все три поля для расчёта.</strong></section><p class="sp-note">Все цены и требования необходимо уточнять на официальных сайтах. Для каждой записи отдельно отображается статус проверки.</p></section>',
  university: () => '<section id="universityDetail" class="sp-panel"><p class="sp-empty">Загружаем профиль университета…</p></section>',
  grants: () => '<section class="sp-hero"><span class="sp-eyebrow">GRANTPATH · FUNDING</span><h1>Гранты и стипендии</h1><p>Отдельная база программ финансирования. Размер покрытия, eligibility и сроки показываются только после проверки официального источника.</p><div class="sp-status">5 справочных программ · требуют проверки</div></section><section class="sp-panel"><div class="uni-filters"><label>Поиск<input id="grantSearch" type="search" placeholder="Название, страна или провайдер"></label><label>Страна<select id="grantCountry"><option value="">Все страны</option></select></label><label>Тип финансирования<select id="grantType"><option value="">Любой тип</option><option value="full">Полное</option><option value="partial">Частичное</option><option value="need-based aid">Need-based</option><option value="unknown">Не установлен</option></select></label></div><div id="grantGrid" class="sp-grid" aria-live="polite"><p class="sp-empty">Загружаем программы…</p></div><p class="sp-note">Не считай программу полной стипендией, пока официальный источник не подтверждает покрытие обучения, проживания и дополнительных расходов.</p></section>', favorites: () => '<section class="sp-hero"><span class="sp-eyebrow">SAVED ITEMS</span><h1>Избранное</h1><p>Сохраняй образовательные центры и возможности, чтобы быстро вернуться к ним позже.</p></section><section class="sp-panel"><form id="favoriteForm" class="sp-form"><label>Название центра или возможности<input name="title" required maxlength="120" placeholder="Например, образовательный центр"></label><label>Ссылка (необязательно)<input name="url" type="url" placeholder="https://..."></label><button class="sp-button" type="submit">Добавить в избранное</button></form><div id="favoriteList" class="sp-list"></div></section>',
- applications: () => '<section class="sp-hero"><span class="sp-eyebrow">APPLICATION TRACKER</span><h1>Мои заявки</h1><p>Веди личный список заявок и отмечай этапы поступления или обращения в образовательные центры.</p></section><section class="sp-panel"><form id="applicationForm" class="sp-form"><label>Название заявки<input name="title" required maxlength="140" placeholder="Например, консультация по поступлению"></label><label>Тип<select name="type"><option>Университет</option><option>Грант / стипендия</option><option>Образовательный центр</option><option>Другое</option></select></label><label>Комментарий<textarea name="note" rows="3" maxlength="500" placeholder="Дедлайн, контакт или следующий шаг"></textarea></label><button class="sp-button" type="submit">Добавить заявку</button></form><div id="applicationList" class="sp-list"></div></section>',
+ applications: () => '<section class="sp-hero"><span class="sp-eyebrow">APPLICATION TRACKER</span><h1>Мои заявки</h1><p>Веди личный список заявок и отмечай этапы поступления или обращения в образовательные центры.</p></section><section class="sp-panel"><form id="applicationForm" class="sp-form"><label>Название заявки<input name="title" required maxlength="140" placeholder="Например, консультация по поступлению"></label><label>Тип<select name="type"><option>Университет</option><option>Грант / стипендия</option><option>Образовательный центр</option><option>Другое</option></select></label><label>Комментарий<textarea name="note" rows="3" maxlength="500" placeholder="Документы, следующий шаг или заметка"></textarea></label><label>Дедлайн (необязательно)<input name="deadline" type="date"></label><label class="sp-reminder-option"><input name="reminder" type="checkbox" checked> Показывать напоминание в OQY</label><button class="sp-button" type="submit">Добавить заявку</button></form><div id="deadlineNotice" class="sp-deadline-notice" aria-live="polite"></div><button id="enableDeadlineNotifications" class="sp-secondary-button" type="button">Включить уведомления браузера</button><div id="applicationList" class="sp-list"></div></section>',
  profile: () => '<section class="sp-hero"><span class="sp-eyebrow">PERSONAL PROFILE</span><h1>Мой профиль</h1><p>Обновляй данные, чтобы держать образовательные цели в одном месте.</p></section><section class="sp-panel"><form id="profileForm" class="sp-form"><label>Имя<input name="name" required maxlength="80"></label><label>Город<input name="city" maxlength="80" placeholder="Актобе"></label><label>Класс<input name="grade" maxlength="30" placeholder="10 класс"></label><label>Цель / направление<input name="goal" maxlength="140" placeholder="Например, Computer Science"></label><label>Email<input name="email" type="email" disabled></label><button class="sp-button" type="submit">Сохранить изменения</button></form><p id="profileMessage" class="sp-note" aria-live="polite"></p></section>',
  path: () => '<section class="sp-hero"><span class="sp-eyebrow">YOUR LEARNING JOURNEY</span><h1>Твой образовательный путь</h1><p>Разбей большую цель на понятные этапы. Отмечай завершённые шаги — прогресс сохранится в твоём аккаунте.</p><div class="sp-status" id="pathProgress">Загрузка прогресса…</div></section><section class="sp-panel"><h2>Этапы твоего пути</h2><div id="pathSteps" class="sp-path-steps" aria-live="polite"></div><p class="sp-note">Выбирай следующие шаги в зависимости от своей цели. Отметки сохраняются в аккаунте OQY.</p></section>'
  };
@@ -86,13 +86,31 @@ document.querySelectorAll(".sp-nav a[href]").forEach(anchor => {
 });
 function renderRows(container, values, type, uid) {
  if (!values.length) { container.innerHTML='<p class="sp-empty">Пока здесь пусто. Добавь первую запись с помощью формы выше.</p>'; return; }
- container.innerHTML=values.map(([id,v])=>'<article class="sp-row"><div><strong>'+esc(v.title||"Без названия")+'</strong><p>'+esc(v.note||v.type||"")+'</p>'+(v.url?link(v.url,"Открыть ссылку"):"")+'<small>'+esc(v.createdAt?new Date(v.createdAt).toLocaleDateString("ru-RU"):"")+'</small></div><button class="sp-remove" data-id="'+esc(id)+'" type="button">Удалить</button></article>').join("");
+ container.innerHTML=values.map(([id,v])=>{
+  let deadline="";
+  if(v.deadline){const days=Math.ceil((new Date(v.deadline+"T00:00:00").getTime()-new Date(new Date().toDateString()).getTime())/86400000);deadline='<small class="sp-deadline '+(days<0?"is-overdue":days<=7?"is-soon":"")+'">Дедлайн: '+esc(new Date(v.deadline+"T00:00:00").toLocaleDateString("ru-RU"))+(days<0?" · срок прошёл":days===0?" · сегодня":days<=7?" · осталось "+days+" дн.":"")+'</small>';}
+  return '<article class="sp-row"><div><strong>'+esc(v.title||"Без названия")+'</strong><p>'+esc(v.note||v.type||"")+'</p>'+deadline+(v.url?link(v.url,"Открыть ссылку"):"")+'<small>'+esc(v.createdAt?new Date(v.createdAt).toLocaleDateString("ru-RU"):"")+'</small></div><button class="sp-remove" data-id="'+esc(id)+'" type="button">Удалить</button></article>';
+ }).join("");
  container.querySelectorAll(".sp-remove").forEach(btn=>btn.addEventListener("click",async()=>{await remove(ref(database,type+"/"+uid+"/"+btn.dataset.id)); loadCollection(uid,type,container);}));
 }
 async function loadCollection(uid,type,container) {
  const snap=await get(ref(database,type+"/"+uid));
  const obj=snap.exists()?snap.val():{};
  renderRows(container,Object.entries(obj).sort((a,b)=>(b[1].createdAt||0)-(a[1].createdAt||0)),type,uid);
+ return obj;
+}
+async function refreshDeadlineNotice(uid){
+ const notice=document.getElementById("deadlineNotice");if(!notice)return;
+ const snap=await get(ref(database,"applications/"+uid)),items=snap.exists()?Object.entries(snap.val()):[];
+ const today=new Date();today.setHours(0,0,0,0);
+ const upcoming=items.map(([id,item])=>({id,item,days:item.deadline?Math.ceil((new Date(item.deadline+"T00:00:00")-today)/86400000):null})).filter(x=>x.item.reminder!==false&&x.days!==null&&x.days>=0&&x.days<=7).sort((a,b)=>a.days-b.days);
+ notice.innerHTML=upcoming.length?'<strong>Приближающиеся дедлайны</strong>'+upcoming.map(x=>'<p>'+esc(x.item.title)+' — '+(x.days===0?"сегодня":"через "+x.days+" дн.")+'</p>').join(""):'<p>Нет дедлайнов в ближайшие 7 дней.</p>';
+ if("Notification" in window&&Notification.permission==="granted"){
+  for(const entry of upcoming){
+   const key="oqy-deadline-"+entry.id+"-"+new Date().toISOString().slice(0,10);
+   if(!localStorage.getItem(key)){new Notification("OQY · приближается дедлайн",{body:entry.item.title+" · "+(entry.days===0?"сегодня":"через "+entry.days+" дн.")});localStorage.setItem(key,"1");}
+  }
+ }
 }
 // Render the page immediately. Authentication and profile hydration run in the background.
 root.hidden = false;
@@ -186,6 +204,15 @@ async function hydrateStudentPage(user, run) {
    const form = document.getElementById(page === "favorites" ? "favoriteForm" : "applicationForm");
    const list = document.getElementById(page === "favorites" ? "favoriteList" : "applicationList");
    await loadCollection(user.uid, type, list);
+   if(type==="applications"){
+    await refreshDeadlineNotice(user.uid);
+    document.getElementById("enableDeadlineNotifications")?.addEventListener("click",async()=>{
+     if(!("Notification" in window)){document.getElementById("deadlineNotice").textContent="Браузер не поддерживает уведомления.";return;}
+     const permission=await Notification.requestPermission();
+     document.getElementById("deadlineNotice").textContent=permission==="granted"?"Уведомления включены. Они появятся, когда ты откроешь OQY.":"Разрешение на уведомления не предоставлено.";
+     if(permission==="granted")await refreshDeadlineNotice(user.uid);
+    });
+   }
    form.addEventListener("submit", async e => {
     e.preventDefault();
     const fd = new FormData(form);
@@ -196,10 +223,13 @@ async function hydrateStudentPage(user, run) {
     else {
      record.type = String(fd.get("type") || "");
      record.note = String(fd.get("note") || "").trim();
+     record.deadline = String(fd.get("deadline") || "");
+     record.reminder = fd.get("reminder") === "on";
     }
     await set(push(ref(database, type + "/" + user.uid)), record);
     form.reset();
     await loadCollection(user.uid, type, list);
+    if(type==="applications")await refreshDeadlineNotice(user.uid);
    });
   }
  } catch (error) {
