@@ -377,7 +377,8 @@ async function initGrantCatalog(){
   const q=search.value.trim().toLowerCase();
   const list=programs.filter(p=>{
    const hay=[p.name,p.country,p.provider,p.eligibility,p.level].join(" ").toLowerCase();
-   const hasCoverage=!coverage.value||Boolean(p.coverage&&p.coverage[coverage.value]!=null&&p.coverage[coverage.value]!==false);\n   const hasPercent=!percent.value||(p.amount?.tuitionPercent!=null&&Number(p.amount.tuitionPercent)>=Number(percent.value));
+   const hasCoverage=!coverage.value||Boolean(p.coverage&&p.coverage[coverage.value]!=null&&p.coverage[coverage.value]!==false);
+   const hasPercent=!percent.value||(p.amount?.tuitionPercent!=null&&Number(p.amount.tuitionPercent)>=Number(percent.value));
    return(!q||hay.includes(q))&&(!country.value||p.country===country.value)&&(!type.value||p.fundingType===type.value)&&hasCoverage&&hasPercent;
   });
   grid.innerHTML=list.map(p=>{
