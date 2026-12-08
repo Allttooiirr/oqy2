@@ -3,7 +3,7 @@
  if (document.getElementById("oqy-global-menu")) return;
  const links = [
   ["Главная","index.html"],["Личный кабинет","student.html"],["Путь ученика","path.html"],
-  ["SAT","sat.html"],["IELTS","ielts.html"],["ЕНТ","ent.html"],["НИШ / РФМШ / БИЛ","nis.html"],
+  ["SAT","sat.html"],["IELTS","ielts.html"],["ЕНТ","ent.html"],["НИШ","nis.html"],["РФМШ","rfmsh.html"],["БИЛ","bil.html"],
   ["Университеты · GrantPath","universities.html"],["Гранты и стипендии","grants.html"],
   ["Образовательные центры","centers.html"],["Избранное","favorites.html"],["Мои заявки","applications.html"],
   ["Профиль","profile.html"],["Для образовательных центров","business.html"]
