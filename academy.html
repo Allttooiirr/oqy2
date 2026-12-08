@@ -1,81 +1,12 @@
-<!DOCTYPE html>
-<html lang="ru">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#f7f9ff">
-  <meta name="description" content="OQY Academy — образовательное пространство OQY.">
-  <title>OQY Academy — OQY</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    :root{--blue:#3458db;--ink:#101828;--muted:#748099;--line:#e8edf7}
-    *{box-sizing:border-box;margin:0;padding:0}
-    body{min-height:100vh;overflow-x:hidden;font-family:'DM Sans',sans-serif;color:var(--ink);background:radial-gradient(ellipse at 50% 43%,#e9eeff 0%,#f7f9ff 42%,#fff 78%)}
-    a{color:inherit;text-decoration:none}
-    .topbar{height:82px;border-bottom:1px solid rgba(224,230,243,.8);background:rgba(255,255,255,.76);backdrop-filter:blur(18px);display:flex;align-items:center}
-    .nav{width:min(1180px,90%);margin:auto;display:flex;align-items:center;justify-content:space-between}
-    .logo{font:800 32px Manrope,sans-serif;letter-spacing:-2px}.logo span{color:var(--blue)}
-    .back{font-size:13px;font-weight:700;color:#596579;padding:11px 16px;border:1px solid var(--line);border-radius:10px;background:#fff;transition:.2s}
-    .back:hover{color:var(--blue);border-color:#cbd6ff;transform:translateY(-1px)}
-    main{min-height:calc(100vh - 82px);display:grid;place-items:center;padding:64px 20px 90px;position:relative;isolation:isolate}
-    .scene{width:min(1080px,100%);min-height:590px;position:relative;display:grid;place-items:center}
-    .message{position:relative;z-index:5;text-align:center;padding:34px 28px;max-width:720px}
-    .eyebrow{display:inline-flex;align-items:center;gap:9px;padding:9px 14px;border:1px solid #dce4ff;background:rgba(255,255,255,.78);border-radius:99px;color:var(--blue);font-size:10px;font-weight:800;letter-spacing:1.8px;margin-bottom:25px;box-shadow:0 8px 30px rgba(48,76,170,.06)}
-    .pulse{width:7px;height:7px;background:#7b91f0;border-radius:50%;box-shadow:0 0 0 5px rgba(123,145,240,.13)}
-    h1{font:800 clamp(29px,5.1vw,56px)/1.12 Manrope,sans-serif;letter-spacing:-2.4px;text-wrap:balance}
-    .underline{width:76px;height:4px;border-radius:10px;background:linear-gradient(90deg,#3458db,#8c72f2);margin:25px auto 0}
-    .robot{--scale:1;position:absolute;width:150px;height:230px;transform:scale(var(--scale));filter:drop-shadow(0 24px 18px rgba(48,67,135,.17));animation:spin 11s linear infinite;transform-style:preserve-3d}
-    .robot .body{position:absolute;left:37px;top:91px;width:76px;height:82px;border-radius:23px 23px 20px 20px;background:linear-gradient(115deg,#fff 0%,#e8edff 35%,#b9c8ff 100%);border:1px solid #b7c6f5;box-shadow:inset -9px -5px 14px rgba(66,91,174,.14),inset 5px 4px 10px #fff}
-    .robot .head{position:absolute;left:30px;top:24px;width:90px;height:72px;border-radius:27px;background:linear-gradient(140deg,#fff 0%,#eef2ff 48%,#b8c7fa 100%);border:1px solid #b6c5f3;box-shadow:inset -8px -5px 13px rgba(66,91,174,.14),inset 5px 4px 10px #fff}
-    .robot .visor{position:absolute;left:42px;top:45px;width:66px;height:30px;border-radius:13px;background:linear-gradient(135deg,#182b62,#314d9b);box-shadow:inset 0 2px 8px rgba(0,0,0,.3),0 0 16px rgba(73,112,237,.25)}
-    .robot .eye{position:absolute;top:55px;width:7px;height:8px;border-radius:50%;background:#9ed9ff;box-shadow:0 0 9px #83c8ff}
-    .robot .eye.left{left:57px}.robot .eye.right{left:85px}
-    .robot .antenna{position:absolute;left:73px;top:10px;width:4px;height:18px;border-radius:4px;background:#9aabe8}
-    .robot .antenna:after{content:"";position:absolute;width:10px;height:10px;left:-3px;top:-7px;border-radius:50%;background:#7f9aff;box-shadow:0 0 13px #8099ff}
-    .robot .arm{position:absolute;top:101px;width:23px;height:70px;border-radius:14px;background:linear-gradient(90deg,#b7c5f3,#fff 50%,#aabcf0);border:1px solid #b6c5f3;transform-origin:top center}
-    .robot .arm.left{left:18px;transform:rotate(12deg)}.robot .arm.right{right:18px;transform:rotate(-12deg)}
-    .robot .hand{position:absolute;top:158px;width:25px;height:22px;border-radius:10px;background:linear-gradient(145deg,#fff,#aebef1);border:1px solid #b6c5f3}
-    .robot .hand.left{left:16px}.robot .hand.right{right:16px}
-    .robot .leg{position:absolute;top:166px;width:26px;height:42px;border-radius:10px 10px 13px 13px;background:linear-gradient(90deg,#aabaf0,#fff 55%,#aebdf0);border:1px solid #b6c5f3}
-    .robot .leg.left{left:48px}.robot .leg.right{right:48px}
-    .robot .foot{position:absolute;top:198px;width:35px;height:15px;border-radius:9px 9px 7px 7px;background:linear-gradient(120deg,#fff,#a7b8ef);border:1px solid #aebef0}
-    .robot .foot.left{left:42px}.robot .foot.right{right:42px}
-    .robot:after{content:"";position:absolute;left:48px;top:178px;width:54px;height:6px;border-radius:50%;background:#8ba4f5;filter:blur(7px);opacity:.45}
-    .robot.one{left:5%;top:8%;--scale:.92;animation-duration:13s}
-    .robot.two{right:4%;top:5%;--scale:1.08;animation-duration:15s;animation-direction:reverse}
-    .robot.three{left:43%;bottom:-1%;--scale:.78;animation-duration:12s}
-    .orb{position:absolute;border-radius:50%;border:1px solid rgba(104,129,222,.16);pointer-events:none}
-    .orb.a{width:390px;height:390px;left:50%;top:48%;transform:translate(-50%,-50%)}
-    .orb.b{width:560px;height:560px;left:50%;top:48%;transform:translate(-50%,-50%)}
-    .spark{position:absolute;width:7px;height:7px;border-radius:50%;background:#8da4ff;box-shadow:0 0 16px #8da4ff}
-    .spark.s1{top:22%;left:26%}.spark.s2{top:62%;right:17%;width:5px;height:5px}.spark.s3{bottom:17%;left:22%;width:4px;height:4px}
-    @keyframes spin{0%{rotate:0deg}100%{rotate:360deg}}
-    @media(max-width:700px){.topbar{height:70px}.scene{min-height:620px}.robot.one{left:-10%;top:4%;--scale:.65}.robot.two{right:-12%;top:7%;--scale:.72}.robot.three{left:36%;bottom:1%;--scale:.58}.orb.a{width:270px;height:270px}.orb.b{width:390px;height:390px}.message{padding:25px 12px}h1{letter-spacing:-1.3px}main{min-height:calc(100vh - 70px);padding:30px 12px 50px}}
-    @media(prefers-reduced-motion:reduce){.robot{animation:none}}
-  </style>
-<link rel="stylesheet" href="CSS/mobile-polish.css"></head>
-<body>
-  <header class="topbar">
-    <nav class="nav">
-      <a href="index.html" class="logo">oqy<span>.</span></a>
-      <a href="index.html" class="back">← На главную</a>
-    </nav>
-  </header>
-  <main>
-    <div class="scene" aria-label="OQY Academy">
-      <div class="orb a"></div><div class="orb b"></div>
-      <span class="spark s1"></span><span class="spark s2"></span><span class="spark s3"></span>
-      <div class="robot one" aria-hidden="true"><i class="antenna"></i><i class="head"></i><i class="visor"></i><i class="eye left"></i><i class="eye right"></i><i class="body"></i><i class="arm left"></i><i class="arm right"></i><i class="hand left"></i><i class="hand right"></i><i class="leg left"></i><i class="leg right"></i><i class="foot left"></i><i class="foot right"></i></div>
-      <div class="robot two" aria-hidden="true"><i class="antenna"></i><i class="head"></i><i class="visor"></i><i class="eye left"></i><i class="eye right"></i><i class="body"></i><i class="arm left"></i><i class="arm right"></i><i class="hand left"></i><i class="hand right"></i><i class="leg left"></i><i class="leg right"></i><i class="foot left"></i><i class="foot right"></i></div>
-      <div class="robot three" aria-hidden="true"><i class="antenna"></i><i class="head"></i><i class="visor"></i><i class="eye left"></i><i class="eye right"></i><i class="body"></i><i class="arm left"></i><i class="arm right"></i><i class="hand left"></i><i class="hand right"></i><i class="leg left"></i><i class="leg right"></i><i class="foot left"></i><i class="foot right"></i></div>
-      <section class="message">
-        <div class="eyebrow"><span class="pulse"></span> OQY ACADEMY</div>
-        <h1>ДАННАЯ ФУНКЦИЯ<br>НА РАЗРАБОТКЕ</h1>
-        <div class="underline"></div>
-      </section>
-    </div>
-  </main>
-</body>
-</html>
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f6f8fd"><meta name="description" content="OQY Academy — направления подготовки и образовательные ресурсы."><title>OQY Academy — образовательные направления</title><link rel="icon" href="favicon.svg"><link rel="stylesheet" href="CSS/landing.css"></head>
+<body><header class="landing-nav"><div class="landing-nav-inner"><a class="landing-logo" href="index.html">oqy<span>.</span></a><nav class="landing-links"><a href="index.html">Главная</a><a href="centers.html">Центры</a><a href="universities.html">Университеты</a></nav><a class="landing-account" href="student.html">Личный кабинет →</a></div></header>
+<main class="landing-wrap"><section class="landing-hero"><div><span class="landing-kicker">OQY ACADEMY · LEARNING PATHS</span><h1>Выбери навык.<br><span>Построй маршрут.</span></h1><p>Собрали ключевые направления подготовки в одном месте. Выбирай экзамен или цель, переходи к соответствующему разделу OQY и планируй регулярную практику.</p><div class="landing-actions"><a class="landing-primary" href="student.html">Открыть кабинет →</a><a class="landing-secondary" href="centers.html">Найти учебный центр</a></div></div><div class="landing-visual"><div class="landing-orbit"></div><div class="landing-core">learn.</div><div class="landing-float one">PRACTICE</div><div class="landing-float two">PROGRESS ↗</div><div class="landing-float three">YOUR GOALS ✦</div></div></section>
+<section class="landing-section" id="courses"><div class="landing-section-head"><span>LEARNING DIRECTIONS</span><h2>Направления обучения.</h2><p>Каждый раздел содержит тематический маршрут, рекомендации по практике и полезные официальные источники.</p></div><div class="landing-grid">
+<a class="landing-card" href="sat.html"><small>STANDARDIZED TEST</small><h3>SAT</h3><p>Reading & Writing, математика, диагностика и разбор ошибок.</p><b>Перейти к подготовке →</b></a>
+<a class="landing-card" href="ielts.html"><small>ENGLISH PROFICIENCY</small><h3>IELTS</h3><p>Четыре языковых навыка и подготовка к формату экзамена.</p><b>Перейти к подготовке →</b></a>
+<a class="landing-card" href="ent.html"><small>KAZAKHSTAN</small><h3>ЕНТ</h3><p>Базовые и профильные предметы, повторение и пробные тесты.</p><b>Перейти к подготовке →</b></a>
+<a class="landing-card" href="nis.html"><small>SCHOOL ADMISSION</small><h3>НИШ · РФМШ · БИЛ</h3><p>Математика, логика, языки и информация о конкурсном отборе.</p><b>Перейти к подготовке →</b></a>
+<a class="landing-card" href="centers.html"><small>OFFLINE & ONLINE</small><h3>Образовательные центры</h3><p>Найди организацию по городу и направлению подготовки.</p><b>Открыть каталог →</b></a>
+<a class="landing-card" href="universities.html"><small>FUTURE EDUCATION</small><h3>Поступление в университет</h3><p>Изучай программы, требования и возможности финансирования.</p><b>Исследовать каталог →</b></a>
+</div></section></main><footer class="landing-footer"><div class="landing-wrap"><a class="landing-logo" href="index.html">oqy<span>.</span></a><span>© 2026 OQY · Education without boundaries</span></div></footer></body></html>
