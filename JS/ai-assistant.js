@@ -23,6 +23,7 @@
       </header>
       <div class="oqy-ai-mode-wrap"><label for="oqy-ai-mode">Выбери помощника</label><select id="oqy-ai-mode"></select></div>
       <div class="oqy-ai-intro"><span class="oqy-ai-eyebrow">YOUR AI COMPANION</span><h3>Чем могу помочь?</h3><p>Я ориентируюсь в материалах OQY и отмечаю, если информации в каталоге недостаточно.</p></div>
+      <label class="oqy-ai-context-optin" id="oqy-ai-context-optin" hidden><input type="checkbox"> Использовать мои сохранённые цели подготовки в ответах ИИ</label>
       <div class="oqy-ai-messages" aria-live="polite"><div class="oqy-ai-message is-assistant">Привет! Я ИИ Гид OQY. Могу показать, где найти нужный раздел, объяснить возможности платформы или помочь с каталогом университетов.</div></div>
       <div class="oqy-ai-suggestions">
         <button type="button" data-prompt="Какие разделы есть на платформе OQY?">Что есть в OQY?</button>
@@ -45,6 +46,12 @@
   const input = form.querySelector("textarea");
   const send = form.querySelector("button");
   const messages = root.querySelector(".oqy-ai-messages");
+  const contextOptIn = root.querySelector("#oqy-ai-context-optin");
+  function syncContextOptIn() {
+    const available = window.OQYStudyContext && Object.keys(window.OQYStudyContext).length > 0;
+    contextOptIn.hidden = !available;
+    if (!available) contextOptIn.querySelector("input").checked = false;
+  }
   const suggestions = root.querySelector(".oqy-ai-suggestions");
   const history = [];
   let busy = false;
@@ -126,6 +133,7 @@
   }
 
   function openPanel() {
+    syncContextOptIn();
     panel.hidden = false;
     launcher.hidden = true;
     syncVisualViewport();
@@ -212,7 +220,7 @@
       const response = await fetch("/api/ai", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ mode: select.value, message, history })
+        body: JSON.stringify({ mode: select.value, message, history, studentContext: contextOptIn.querySelector("input").checked ? window.OQYStudyContext : null })
       });
       const result = await response.json();
       if (!response.ok) throw new Error(result.error || "Не удалось получить ответ.");
