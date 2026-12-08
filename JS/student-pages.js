@@ -57,6 +57,15 @@ function renderStatic() {
 }
 renderStatic();
 
+if (["sat","ielts","ent","nis"].includes(page)) {
+ const trackMap={sat:["SAT"],ielts:["IELTS"],ent:["ЕНТ"],nis:["НИШ","РФМШ","БИЛ"]};
+ const panel=document.createElement("section");
+ panel.className="sp-panel sp-related-centers";
+ panel.innerHTML='<div class="sp-related-head"><div><span class="sp-eyebrow">OQY EDUCATION DIRECTORY</span><h2>Центры по направлению</h2><p>Организации, у которых в каталоге указана соответствующая специализация.</p></div><a href="centers.html?track='+encodeURIComponent(trackMap[page][0])+'">Весь каталог →</a></div><label class="sp-center-city">Город<select id="prepCenterCity"><option value="">Все города</option></select></label><div id="prepCenterGrid" class="sp-grid"><p class="sp-empty">Загружаем центры…</p></div>';
+ root.appendChild(panel);
+ void initPreparationCenters(trackMap[page]);
+}
+
 // Warm the next same-origin page when a user points to or tabs onto navigation.
 const prefetchedPages = new Set();
 function prefetchStudentPage(anchor) {
@@ -208,6 +217,24 @@ document.getElementById("logoutButton")?.addEventListener("click", async () => {
  await signOut(auth);
  window.location.replace("login.html");
 });
+
+async function initPreparationCenters(tracks){
+ const grid=document.getElementById("prepCenterGrid"),city=document.getElementById("prepCenterCity");
+ if(!grid)return;
+ try{
+  const response=await fetch("data/centers.json");if(!response.ok)throw new Error("HTTP "+response.status);
+  const data=(await response.json()).centers||[];
+  const matches=data.filter(item=>(item.tracks||[]).some(track=>tracks.includes(track)));
+  const cities=[...new Set(matches.flatMap(item=>item.cities?.length?item.cities:[item.city]).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"ru"));
+  cities.forEach(value=>city.add(new Option(value,value)));
+  const escText=value=>String(value??"").replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+  const render=()=>{
+   const list=matches.filter(item=>!city.value||(item.cities?.length?item.cities:[item.city]).includes(city.value));
+   grid.innerHTML=list.slice(0,9).map(item=>'<article class="sp-card"><span class="sp-tag">'+escText((item.tracks||[]).filter(x=>tracks.includes(x)).join(" · "))+'</span><h3>'+escText(item.name)+'</h3><p>'+escText((item.cities?.length?item.cities:[item.city]).join(" · "))+'</p><p>'+escText(item.kind||"Образовательная организация")+'</p><a class="sp-link" href="center.html?id='+encodeURIComponent(item.id)+'">Профиль центра →</a></article>').join("")||'<p class="sp-empty">Для выбранного города центры этого направления пока не указаны.</p>';
+  };
+  city.addEventListener("change",render);render();
+ }catch(error){console.error("Preparation center directory failed",error);grid.innerHTML='<p class="sp-error">Не удалось загрузить каталог центров.</p>';}
+}
 
 async function initUniversityCatalog(){
  const grid=document.getElementById("uniGrid"),search=document.getElementById("uniSearch"),country=document.getElementById("uniCountry"),direction=document.getElementById("uniDirection"),verification=document.getElementById("uniVerification"),maxCost=document.getElementById("uniMaxCost"),count=document.getElementById("uniCount"),pagination=document.getElementById("uniPagination");
