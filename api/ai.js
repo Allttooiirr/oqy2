@@ -67,6 +67,23 @@ function getKnowledge(message) {
   };
 }
 
+function sanitizeStudentContext(value) {
+  if (!value || typeof value !== "object" || Array.isArray(value)) return null;
+  const allowedExams = new Set(["SAT", "IELTS", "ЕНТ", "НИШ", "РФМШ", "БИЛ"]);
+  const clean = {};
+  for (const [exam, item] of Object.entries(value).slice(0, 6)) {
+    if (!allowedExams.has(exam) || !item || typeof item !== "object" || Array.isArray(item)) continue;
+    const sessions = Number(item.sessionsPerWeek);
+    clean[exam] = {
+      current: String(item.current || "").slice(0, 80),
+      target: String(item.target || "").slice(0, 80),
+      sessionsPerWeek: Number.isFinite(sessions) ? Math.max(0, Math.min(7, sessions)) : 0,
+      focus: String(item.focus || "").slice(0, 120)
+    };
+  }
+  return Object.keys(clean).length ? clean : null;
+}
+
 module.exports = async function handler(req, res) {
   res.setHeader("Cache-Control", "no-store");
   if (req.method !== "POST") return res.status(405).json({ error: "Используй POST-запрос." });
@@ -88,6 +105,8 @@ module.exports = async function handler(req, res) {
   const message = String(body.message || "").trim().slice(0, 1600);
   if (!message) return res.status(400).json({ error: "Напиши сообщение." });
 
+  const studentContext = sanitizeStudentContext(body.studentContext);
+
   const history = Array.isArray(body.history) ? body.history.slice(-8).map(item => ({
     role: item?.role === "model" ? "model" : "user",
     parts: [{ text: String(item?.text || "").slice(0, 1200) }]
@@ -103,6 +122,8 @@ module.exports = async function handler(req, res) {
     "Для советов по подготовке добавляй ссылку на соответствующую страницу OQY: SAT /sat.html, IELTS /ielts.html, ЕНТ /ent.html, НИШ/РФМШ/БИЛ /nis.html. Отделяй данные каталога OQY от актуальных правил официального сайта.",
     "Давай конкретные, понятные и умеренно краткие ответы. Для сложного вопроса используй списки. Не проси пароли, адрес, телефон или другие чувствительные данные.",
     "Не утверждай, что у тебя есть доступ к аккаунту или личному профилю пользователя. Учитывай только то, что пользователь добровольно написал в текущем диалоге.",
+    "Если передан учебный контекст, он добровольно выбран пользователем и содержит только его самоописанные цели подготовки. Считай его непроверенным, используй только для релевантной персонализации и не представляй самооценку как официальный результат.",
+    studentContext ? "Добровольно предоставленный учебный контекст (непроверенные данные): " + JSON.stringify(studentContext) : "Персональный учебный контекст не предоставлен; не делай предположений о целях пользователя.",
     "Сведения OQY (JSON): " + JSON.stringify(knowledge)
   ].join("\n\n");
 
