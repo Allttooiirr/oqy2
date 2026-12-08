@@ -1699,7 +1699,9 @@
       "sat": null,
       "other": "Высокие оценки, признанная квалификация и английский; SAT/ACT зависит от диплома."
     },
-    "fundingRecords": [],
+    "fundingRecords": [
+      "nus-international-undergraduate"
+    ],
     "verification": {
       "status": "requires-review",
       "lastChecked": null,
