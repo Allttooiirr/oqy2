@@ -71,34 +71,101 @@ async function loadCollection(uid,type,container) {
  const obj=snap.exists()?snap.val():{};
  renderRows(container,Object.entries(obj).sort((a,b)=>(b[1].createdAt||0)-(a[1].createdAt||0)),type,uid);
 }
-onAuthStateChanged(auth, async user => {
- if(!user){window.location.replace("login.html");return;}
- try {
-  const snap=await get(ref(database,"users/"+user.uid));
-  if(!snap.exists()||snap.val().role!=="student"){await signOut(auth);window.location.replace("login.html");return;}
-  const profile=snap.val()||{};
-  const name=profile.name||user.displayName||"Ученик";
-  document.getElementById("accountName").textContent=name;
-  document.getElementById("accountInitial").textContent=name.charAt(0).toUpperCase();
-  document.getElementById("accountPlan").textContent=profile.plan==="premium"?"Premium":"Free";
-  root.hidden=false;
-  if(page==="universities") initUniversityCatalog();
-  if(page==="profile"){
-   const f=document.getElementById("profileForm");
-   f.elements.name.value=profile.name||name;f.elements.city.value=profile.city||"";
-   f.elements.grade.value=profile.grade||"";f.elements.goal.value=profile.goal||"";f.elements.email.value=user.email||"";
-   f.addEventListener("submit",async e=>{e.preventDefault();const values={name:f.elements.name.value.trim(),city:f.elements.city.value.trim(),grade:f.elements.grade.value.trim(),goal:f.elements.goal.value.trim()};if(!values.name)return;await update(ref(database,"users/"+user.uid),values);await updateProfile(user,{displayName:values.name});document.getElementById("profileMessage").textContent="Профиль сохранён.";document.getElementById("accountName").textContent=values.name;document.getElementById("accountInitial").textContent=values.name[0].toUpperCase();});
-  }
-  if(page==="favorites"||page==="applications"){
-   const type=page==="favorites"?"favorites":"applications";
-   const form=document.getElementById(page==="favorites"?"favoriteForm":"applicationForm");
-   const list=document.getElementById(page==="favorites"?"favoriteList":"applicationList");
-   await loadCollection(user.uid,type,list);
-   form.addEventListener("submit",async e=>{e.preventDefault();const fd=new FormData(form);const title=String(fd.get("title")||"").trim();if(!title)return;const record={title,createdAt:Date.now()};if(type==="favorites")record.url=String(fd.get("url")||"").trim();else{record.type=String(fd.get("type")||"");record.note=String(fd.get("note")||"").trim();}await set(push(ref(database,type+"/"+user.uid)),record);form.reset();await loadCollection(user.uid,type,list);});
-  }
- } catch(error){console.error("OQY student page error",error);root.innerHTML+='<p class="sp-error">Не удалось загрузить данные. Проверь подключение и правила Firebase Realtime Database.</p>';root.hidden=false;}
+// Render the page immediately. Authentication and profile hydration run in the background.
+root.hidden = false;
+if (page === "universities") initUniversityCatalog();
+
+let authRun = 0;
+onAuthStateChanged(auth, user => {
+ const run = ++authRun;
+ if (!user) {
+  window.location.replace("login.html");
+  return;
+ }
+
+ const initialName = user.displayName || "Ученик";
+ document.getElementById("accountName").textContent = initialName;
+ document.getElementById("accountInitial").textContent = initialName.charAt(0).toUpperCase();
+
+ void hydrateStudentPage(user, run);
 });
-document.getElementById("logoutButton")?.addEventListener("click",async()=>{await signOut(auth);window.location.replace("login.html");});
+
+async function hydrateStudentPage(user, run) {
+ try {
+  const snap = await get(ref(database, "users/" + user.uid));
+  if (run !== authRun) return;
+  if (!snap.exists() || snap.val().role !== "student") {
+   await signOut(auth);
+   if (run === authRun) window.location.replace("login.html");
+   return;
+  }
+
+  const profile = snap.val() || {};
+  const name = profile.name || user.displayName || "Ученик";
+  document.getElementById("accountName").textContent = name;
+  document.getElementById("accountInitial").textContent = name.charAt(0).toUpperCase();
+  document.getElementById("accountPlan").textContent = profile.plan === "premium" ? "Premium" : "Free";
+
+  if (page === "profile") {
+   const f = document.getElementById("profileForm");
+   f.elements.name.value = profile.name || name;
+   f.elements.city.value = profile.city || "";
+   f.elements.grade.value = profile.grade || "";
+   f.elements.goal.value = profile.goal || "";
+   f.elements.email.value = user.email || "";
+   f.addEventListener("submit", async e => {
+    e.preventDefault();
+    const values = {
+     name: f.elements.name.value.trim(),
+     city: f.elements.city.value.trim(),
+     grade: f.elements.grade.value.trim(),
+     goal: f.elements.goal.value.trim()
+    };
+    if (!values.name) return;
+    await update(ref(database, "users/" + user.uid), values);
+    await updateProfile(user, { displayName: values.name });
+    document.getElementById("profileMessage").textContent = "Профиль сохранён.";
+    document.getElementById("accountName").textContent = values.name;
+    document.getElementById("accountInitial").textContent = values.name[0].toUpperCase();
+   });
+  }
+
+  if (page === "favorites" || page === "applications") {
+   const type = page === "favorites" ? "favorites" : "applications";
+   const form = document.getElementById(page === "favorites" ? "favoriteForm" : "applicationForm");
+   const list = document.getElementById(page === "favorites" ? "favoriteList" : "applicationList");
+   await loadCollection(user.uid, type, list);
+   form.addEventListener("submit", async e => {
+    e.preventDefault();
+    const fd = new FormData(form);
+    const title = String(fd.get("title") || "").trim();
+    if (!title) return;
+    const record = { title, createdAt: Date.now() };
+    if (type === "favorites") record.url = String(fd.get("url") || "").trim();
+    else {
+     record.type = String(fd.get("type") || "");
+     record.note = String(fd.get("note") || "").trim();
+    }
+    await set(push(ref(database, type + "/" + user.uid)), record);
+    form.reset();
+    await loadCollection(user.uid, type, list);
+   });
+  }
+ } catch (error) {
+  console.error("OQY student page hydration error", error);
+  const interactive = page === "profile" || page === "favorites" || page === "applications";
+  if (interactive) {
+   const target = document.getElementById("profileMessage") ||
+    document.getElementById("favoriteList") ||
+    document.getElementById("applicationList");
+   if (target) target.innerHTML = '<p class="sp-error">Не удалось загрузить данные профиля. Проверь подключение и попробуй ещё раз.</p>';
+  }
+ }
+}
+document.getElementById("logoutButton")?.addEventListener("click", async () => {
+ await signOut(auth);
+ window.location.replace("login.html");
+});
 
 async function initUniversityCatalog(){
  const grid=document.getElementById("uniGrid"),search=document.getElementById("uniSearch"),country=document.getElementById("uniCountry"),direction=document.getElementById("uniDirection"),count=document.getElementById("uniCount"),pagination=document.getElementById("uniPagination");
