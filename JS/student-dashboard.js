@@ -13,6 +13,8 @@ const formatDate = value => {
 const today = () => { const d = new Date(); d.setHours(0,0,0,0); return d; };
 const daysUntil = value => Math.ceil((new Date(value + "T00:00:00").getTime() - today().getTime()) / 86400000);
 
+$("dashboardGoalForm").addEventListener("submit",event => addGoal(event,auth.currentUser?.uid));
+
 onAuthStateChanged(auth, async user => {
   if (!user) { window.location.replace("login.html"); return; }
   $("accountName").textContent = user.displayName || "Ученик";
@@ -59,7 +61,6 @@ async function loadDashboard(uid) {
 
   renderGoals(uid,goalEntries);
   renderDeadlines(applications,grants);
-  $("dashboardGoalForm").addEventListener("submit",event => addGoal(event,uid));
 }
 
 function renderGoals(uid,entries) {
@@ -92,6 +93,7 @@ function renderGoals(uid,entries) {
 
 async function addGoal(event,uid) {
   event.preventDefault();
+  if (!uid) return;
   const form=event.currentTarget,button=form.querySelector("button[type=submit]"),message=$("goalFormMessage");
   const title=form.elements.title.value.trim();
   if (!title) return;
