@@ -133,52 +133,18 @@ const OQYAuth = {
     },
 
     async login(email, password) {
+        // Firebase Authentication is the only blocking login step.
         const result = await signInWithEmailAndPassword(auth, email, password);
-
+        const user = result.user;
         try {
-            const profileSnapshot = await get(ref(database, "users/" + result.user.uid));
-
-            if (!profileSnapshot.exists()) {
-                const recoveredName = result.user.displayName || email.split("@")[0] || "Ученик";
-                await set(ref(database, "users/" + result.user.uid), {
-                    uid: result.user.uid,
-                    name: recoveredName,
-                    email: result.user.email,
-                    role: "student",
-                    plan: "free",
-                    createdAt: serverTimestamp()
-                });
-                window.location.href = "student.html";
-                return;
-            }
-
-            const profile = profileSnapshot.val() || {};
-            if (profile.role === "student") {
-                window.location.href = "student.html";
-                return;
-            }
-            if (profile.role === "admin") {
-                window.location.href = "admin.html";
-                return;
-            }
-
-            await signOut(auth);
-            if (profile.role === "business") {
-                this.showError("Business Dashboard пока находится в разработке.");
-                return;
-            }
-            if (profile.role === "admin") {
-                this.showError("Admin Dashboard пока находится в разработке.");
-                return;
-            }
-            this.showError("Роль аккаунта не распознана.");
-        } catch (error) {
-            if (auth.currentUser) {
-                try { await signOut(auth); }
-                catch (signOutError) { console.error("Sign out error:", signOutError); }
-            }
-            throw error;
-        }
+            sessionStorage.setItem("oqy-last-account", JSON.stringify({
+                uid: user.uid,
+                name: user.displayName || email.split("@")[0],
+                email: user.email || email
+            }));
+        } catch {}
+        // Do not wait for Realtime Database before opening the student area.
+        window.location.replace("student.html");
     },
 
     showError(message) {
