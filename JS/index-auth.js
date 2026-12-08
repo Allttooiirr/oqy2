@@ -1,8 +1,7 @@
 "use strict";
 
-import { auth, database } from "./firebase.js";
+import { auth } from "./firebase.js";
 import { onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
-import { ref, get } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-database.js";
 
 const guestItems = document.querySelectorAll("[data-auth-guest]");
 const userItems = document.querySelectorAll("[data-auth-user]");
@@ -34,15 +33,6 @@ onAuthStateChanged(auth, async user => {
         profileLink.setAttribute("aria-label", "Открыть профиль");
     }
 
-    try {
-        const snapshot = await get(ref(database, "users/" + user.uid));
-        const profile = snapshot.exists() ? snapshot.val() : null;
-        if (profile && profile.role && profile.role !== "student") {
-            console.info("Signed-in account role:", profile.role);
-        }
-    } catch (error) {
-        console.warn("OQY homepage: profile details unavailable; session remains active.", error);
-    }
 });
 
 logoutButton?.addEventListener("click", async () => {
