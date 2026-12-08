@@ -28,16 +28,16 @@ const MODES = {
   }
 };
 
-function readJson(relativePath, fallback) {
-  try { return JSON.parse(fs.readFileSync(path.join(process.cwd(), relativePath), "utf8")); }
+function readJsonFile(filePath, fallback) {
+  try { return JSON.parse(fs.readFileSync(filePath, "utf8")); }
   catch (_) { return fallback; }
 }
 function getKnowledge(message) {
   const terms = String(message || "").toLowerCase().match(/[\p{L}\p{N}]{3,}/gu) || [];
   const score = values => terms.reduce((sum, term) => sum + (values.join(" ").toLowerCase().includes(term) ? 1 : 0), 0);
-  const universities = readJson("data/universities.json", []);
-  const centerData = readJson("data/centers.json", { centers: [] });
-  const grantData = readJson("data/grants.json", { programs: [] });
+  const universities = readJsonFile(path.join(process.cwd(), "data", "universities.json"), []);
+  const centerData = readJsonFile(path.join(process.cwd(), "data", "centers.json"), { centers: [] });
+  const grantData = readJsonFile(path.join(process.cwd(), "data", "grants.json"), { programs: [] });
   const rank = (items, fields, limit) => items.map(item => ({ item, score: score(fields.map(key => String(item[key] ?? ""))) })).filter(x => x.score > 0).sort((a,b) => b.score-a.score).slice(0,limit).map(x=>x.item);
   const selectedUniversities = rank(universities, ["name","country","city","description","directions","admission","funding"], 6).map(item => ({
     id:item.id,name:item.name,country:item.country,city:item.city,directions:item.directions,
