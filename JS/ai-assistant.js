@@ -67,7 +67,7 @@
   function renderAnswer(target, value) {
     target.replaceChildren();
     const source = String(value || "");
-    const pattern = /\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)|(https?:\/\/[^\s<]+)/g;
+    const pattern = /\[([^\]]+)\]\(((?:https?:\/\/|\/)[^\s)]+)\)|(https?:\/\/[^\s<]+)/g;
     let cursor = 0, match;
     while ((match = pattern.exec(source))) {
       target.append(document.createTextNode(source.slice(cursor, match.index)));
