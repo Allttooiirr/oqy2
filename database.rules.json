@@ -20,6 +20,24 @@
         ".write": "auth != null && auth.uid === $uid"
       }
     },
+    "centerReviews": {
+      "$centerId": {
+        ".read": true,
+        "$reviewId": {
+          ".write": "auth != null && root.child('users').child(auth.uid).child('role').val() === 'admin'",
+          ".validate": "newData.hasChildren(['rating','text','createdAt','approvedAt']) && newData.child('rating').isNumber() && newData.child('rating').val() >= 1 && newData.child('rating').val() <= 5 && newData.child('text').isString() && newData.child('text').val().length >= 20 && newData.child('text').val().length <= 600"
+        }
+      }
+    },
+    "centerReviewQueue": {
+      ".read": "auth != null && root.child('users').child(auth.uid).child('role').val() === 'admin'",
+      "$centerId": {
+        "$reviewId": {
+          ".write": "auth != null && ((!data.exists() && newData.child('submittedBy').val() === auth.uid && root.child('users').child(auth.uid).child('role').val() === 'student') || root.child('users').child(auth.uid).child('role').val() === 'admin')",
+          ".validate": "newData.hasChildren(['rating','text','submittedBy','createdAt']) && newData.child('rating').isNumber() && newData.child('rating').val() >= 1 && newData.child('rating').val() <= 5 && newData.child('text').isString() && newData.child('text').val().length >= 20 && newData.child('text').val().length <= 600"
+        }
+      }
+    },
     "centerApplications": {
       ".read": "auth != null && root.child('users').child(auth.uid).child('role').val() === 'admin'",
       "$applicationId": {
