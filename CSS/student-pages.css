@@ -75,3 +75,15 @@
 .sp-center-city{display:flex;align-items:center;gap:12px;margin:12px 0 18px;font-size:12px;font-weight:700;color:#667085}
 .sp-center-city select{max-width:260px;width:100%;padding:10px;border:1px solid #e2e7f0;border-radius:10px;background:#fff}
 @media(max-width:600px){.sp-related-head{flex-direction:column}.sp-center-city{align-items:stretch;flex-direction:column}.sp-center-city select{max-width:none}}
+
+
+.sp-reminder-option{display:flex!important;grid-template-columns:auto 1fr;align-items:center;gap:9px;font-size:12px;color:#667085}
+.sp-reminder-option input{width:17px;height:17px;accent-color:#4169e1}
+.sp-deadline-notice{margin:16px 0;padding:14px;border:1px solid #e5eaf3;border-radius:12px;background:#f8faff;font-size:12px;color:#536078}
+.sp-deadline-notice strong{display:block;margin-bottom:8px;color:#263b7b}
+.sp-deadline-notice p{margin:5px 0}
+.sp-deadline{display:block;margin:7px 0;color:#667085}
+.sp-deadline.is-soon{color:#a15b00;font-weight:700}
+.sp-deadline.is-overdue{color:#b42318;font-weight:700}
+.sp-secondary-button{border:1px solid #dbe3f2;border-radius:10px;background:#fff;color:#3558b8;padding:10px 13px;font-size:12px;font-weight:700;cursor:pointer}
+.sp-secondary-button:hover{background:#f4f7ff}
