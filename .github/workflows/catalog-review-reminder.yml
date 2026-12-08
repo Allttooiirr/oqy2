@@ -1,0 +1,53 @@
+name: OQY catalog review reminder
+
+on:
+  schedule:
+    - cron: "0 8 1 * *"
+  workflow_dispatch:
+
+permissions:
+  issues: write
+  contents: read
+
+jobs:
+  create-review-task:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Create monthly catalogue review issue
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const month = new Date().toISOString().slice(0, 7);
+            const title = `Monthly OQY catalogue verification — ${month}`;
+            const existing = await github.rest.issues.listForRepo({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              state: "open",
+              per_page: 100
+            });
+            if (existing.data.some(issue => issue.title === title)) {
+              core.info("The monthly review issue already exists.");
+              return;
+            }
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title,
+              body: [
+                "## OQY catalogue review",
+                "",
+                "Review the first 30 universities marked reviewBatch: initial-30 in data/universities.json.",
+                "",
+                "- Verify the official university/program page.",
+                "- Record the academic year and date checked.",
+                "- Confirm tuition amount, currency, programme and fee period.",
+                "- Confirm living-cost source and whether it is university-provided or an estimate.",
+                "- Confirm GPA, IELTS/TOEFL, SAT and other admission requirements by programme.",
+                "- Check each grant's eligibility, coverage components and deadline against the official provider.",
+                "- Review centre websites, locations, course tracks and contact details.",
+                "- Change status to verified only when the exact field is supported by a current primary source.",
+                "- Keep unknown fields null; never infer missing values.",
+                "",
+                "Useful files: data/universities.json, data/grants.json, data/centers.json."
+              ].join("\n")
+            });
