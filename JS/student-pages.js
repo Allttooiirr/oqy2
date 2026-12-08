@@ -323,6 +323,16 @@ async function initGrantCatalog(){
  if(!grid||grid.dataset.ready==="1")return;grid.dataset.ready="1";
  let programs=[];
  try{const response=await fetch("data/grants.json");if(!response.ok)throw new Error("HTTP "+response.status);const data=await response.json();programs=data.programs||[];[...new Set(programs.map(x=>x.country))].sort((a,b)=>a.localeCompare(b,"ru")).forEach(x=>country.add(new Option(x,x)));}catch(error){console.error(error);grid.innerHTML='<p class="sp-error">Не удалось загрузить базу грантов.</p>';return;}
- const render=()=>{const q=search.value.trim().toLowerCase();const list=programs.filter(p=>(!q||[p.name,p.country,p.provider,p.eligibility].join(" ").toLowerCase().includes(q))&&(!country.value||p.country===country.value)&&(!type.value||p.fundingType===type.value));grid.innerHTML=list.map(p=>'<article class="sp-card"><span class="sp-tag">'+esc(p.country)+'</span><h3>'+esc(p.name)+'</h3><p><b>Провайдер:</b> '+esc(p.provider)+'</p><p><b>Уровень:</b> '+esc(p.level)+'</p><p><b>Тип финансирования:</b> '+esc(p.fundingType||"Не установлен")+'</p><p><b>Покрытие:</b> обучение, проживание, питание и перелёт пока не подтверждены.</p><p><b>Требования:</b> '+esc(p.eligibility)+'</p><p><b>Дедлайн:</b> не опубликован до проверки текущего конкурса.</p><span class="uni-status">Требует проверки</span><p><a class="sp-link" href="'+esc(p.officialSource)+'" target="_blank" rel="noopener noreferrer">Официальный источник ↗</a></p><a href="universities.html">Перейти к университетам →</a></article>').join("")||'<p class="sp-empty">Подходящих программ не найдено.</p>';};
- [search,country,type].forEach(el=>el.addEventListener(el===search?"input":"change",render));render();
+ const render=()=>{const q=search.value.trim().toLowerCase();const list=programs.filter(p=>(!q||[p.name,p.country,p.provider,p.eligibility].join(" ").toLowerCase().includes(q))&&(!country.value||p.country===country.value)&&(!type.value||p.fundingType===type.value));grid.innerHTML=list.map(p=>'<article class="sp-card"><span class="sp-tag">'+esc(p.country)+'</span><h3>'+esc(p.name)+'</h3><p><b>Провайдер:</b> '+esc(p.provider)+'</p><p><b>Уровень:</b> '+esc(p.level)+'</p><p><b>Тип финансирования:</b> '+esc(p.fundingType||"Не установлен")+'</p><p><b>Покрытие:</b> обучение, проживание, питание и перелёт пока не подтверждены.</p><p><b>Требования:</b> '+esc(p.eligibility)+'</p><p><b>Дедлайн:</b> не опубликован до проверки текущего конкурса.</p><span class="uni-status">Требует проверки</span><p><a class="sp-link" href="'+esc(p.officialSource)+'" target="_blank" rel="noopener noreferrer">Официальный источник ↗</a></p><a href="universities.html">Перейти к университетам →</a><button type="button" class="sp-button" data-grant-favorite="'+esc(p.id)+'">☆ Отслеживать программу</button></article>').join("")||'<p class="sp-empty">Подходящих программ не найдено.</p>';};
+ [search,country,type].forEach(el=>el.addEventListener(el===search?"input":"change",render));
+ grid.addEventListener("click",async event=>{
+  const button=event.target.closest("[data-grant-favorite]");if(!button)return;
+  await auth.authStateReady();const user=auth.currentUser;if(!user){location.href="login.html";return;}
+  const program=programs.find(item=>item.id===button.dataset.grantFavorite);if(!program)return;
+  button.disabled=true;
+  try{await set(ref(database,"favorites/"+user.uid+"/grant-"+program.id),{title:program.name,note:"Грант / стипендия · "+program.country,url:"grants.html",type:"grant",grantId:program.id,createdAt:Date.now()});button.textContent="✓ Отслеживается";}
+  catch(error){console.error(error);button.textContent="Ошибка сохранения";}
+  finally{button.disabled=false;}
+ });
+ render();
 }
