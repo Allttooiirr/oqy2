@@ -8,7 +8,7 @@ document.addEventListener("DOMContentLoaded", async () => {
  const city=document.getElementById("cityFilter"),track=document.getElementById("trackFilter"),search=document.getElementById("searchInput"),count=document.getElementById("resultCount");
  let data=[];
  try{const response=await fetch("data/centers.json");if(!response.ok)throw new Error("catalog unavailable");const json=await response.json();data=json.centers||[]}
- catch(e){grid.innerHTML='<div class="cd-empty"><b>Каталог пока недоступен</b>Попробуйте обновить страницу.</div>';return}
+ catch(e){if(profile)profile.innerHTML='<p class="cd-empty">Каталог пока недоступен. Попробуйте обновить страницу.</p>';else if(grid)grid.innerHTML='<div class="cd-empty"><b>Каталог пока недоступен</b>Попробуйте обновить страницу.</div>';return}
  const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
  if(profile){
   const id=new URLSearchParams(location.search).get("id");
@@ -25,7 +25,7 @@ document.addEventListener("DOMContentLoaded", async () => {
  const cities=[...new Set(data.flatMap(x=>x.cities&&x.cities.length?x.cities:[x.city]))].sort((a,b)=>a.localeCompare(b,"ru"));
  cities.forEach(x=>city.add(new Option(x,x)));
  [...new Set(data.flatMap(x=>x.tracks))].sort((a,b)=>a.localeCompare(b,"ru")).forEach(x=>track.add(new Option(x,x)));
- const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
  const phoneLink=p=>'<a class="cd-contact-link" href="tel:'+esc(p.replace(/[^+0-9]/g,""))+'">'+esc(p)+'</a>';
  function render(){
   const q=search.value.trim().toLocaleLowerCase("ru");
