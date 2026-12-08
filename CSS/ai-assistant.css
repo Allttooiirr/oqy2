@@ -73,3 +73,8 @@ body:has(#oqy-ai-root) main{padding-bottom:max(92px,calc(env(safe-area-inset-bot
  .oqy-ai-form{gap:7px;padding:9px 10px 8px}
  .oqy-ai-form textarea{min-height:42px;max-height:88px}
 }
+
+
+.oqy-ai-context-optin{display:flex;align-items:flex-start;gap:9px;margin:10px 14px;padding:10px 12px;border:1px solid #e4eaf7;border-radius:10px;background:#f8faff;color:#64718a;font-size:11px;line-height:1.5}
+.oqy-ai-context-optin[hidden]{display:none}
+.oqy-ai-context-optin input{flex:none;width:15px;height:15px;margin:1px 0 0;accent-color:#4169e1}
