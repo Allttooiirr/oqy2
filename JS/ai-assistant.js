@@ -93,8 +93,10 @@
           const anchor = document.createElement("a");
           anchor.href = url.href;
           anchor.textContent = label.replace(/[.,;!?]+$/, "");
-          anchor.target = "_blank";
-          anchor.rel = "noopener noreferrer";
+          if (url.origin !== window.location.origin) {
+            anchor.target = "_blank";
+            anchor.rel = "noopener noreferrer";
+          }
           anchor.className = "oqy-ai-answer-link";
           target.append(anchor);
           const trailing = label.slice(anchor.textContent.length);
