@@ -2,7 +2,7 @@
   "use strict";
   if (document.querySelector("[data-oqy-global-nav]")) return;
   const links = [
-    ["Главная","index.html","home"],["Личный кабинет","student.html","user-round"],
+    ["Главная","index.html","home"],["Поиск по OQY","search.html","search"],["Личный кабинет","student.html","user-round"],
     ["Путь ученика","path.html","route"],["Подготовка к SAT","sat.html","book-open"],
     ["Подготовка к IELTS","ielts.html","languages"],["Подготовка к ЕНТ","ent.html","graduation-cap"],
     ["НИШ","nis.html","school"],["РФМШ","rfmsh.html","school"],["БИЛ","bil.html","school"],["Университеты · GrantPath","universities.html","university"],
