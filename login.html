@@ -1,74 +1,18 @@
-<!DOCTYPE html>
-<html lang="ru">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Вход и регистрация — OQY</title>
-
-    <link rel="stylesheet" href="CSS/style.css">
-<link rel="stylesheet" href="CSS/mobile-polish.css">
-    <link rel="stylesheet" href="CSS/responsive.css">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-</head>
-
-<body>
-
-    <main class="auth-page">
-
-        <a href="index.html" class="logo">oqy<span>.</span></a>
-
-        <div class="auth-container">
-
-            <div class="auth-heading">
-                <span class="section-label">WELCOME TO OQY</span>
-                <h1>Твоё будущее начинается здесь.</h1>
-                <p>Войди в аккаунт или создай новый.</p>
-            </div>
-
-            <div class="auth-tabs">
-                <button class="auth-tab active" id="loginTab">
-                    Войти
-                </button>
-
-                <button class="auth-tab" id="registerTab">
-                    Регистрация
-                </button>
-            </div>
-
-            <form id="authForm">
-
-                <div class="form-group" id="nameGroup" hidden>
-                    <label for="name">Имя</label>
-                    <input type="text" id="name" placeholder="Твоё имя">
-                </div>
-
-                <div class="form-group">
-                    <label for="email">Электронная почта</label>
-                    <input type="email" id="email" placeholder="example@email.com" required>
-                </div>
-
-                <div class="form-group">
-                    <label for="password">Пароль</label>
-                    <input type="password" id="password" placeholder="Минимум 8 символов" minlength="8" required>
-                </div>
-
-                <button type="submit" class="btn btn-primary btn-large">
-                    Продолжить →
-                </button>
-
-            </form>
-
-            <p class="auth-footer">
-                Продолжая, ты соглашаешься с <a href="terms.html" target="_blank" rel="noopener noreferrer">условиями использования OQY</a>.
-            </p>
-
-        </div>
-
-    </main>
-<script src="JS/app.js" defer></script>
-<script type="module" src="JS/auth.js"></script>
-
-</body>
-</html>
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f6f8fd"><title>Вход и регистрация — OQY</title><link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="stylesheet" href="CSS/landing.css">
+<style>
+.auth-layout{min-height:100vh;display:grid;grid-template-columns:1fr 1fr}.auth-aside{padding:clamp(30px,6vw,85px);display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(145deg,#eaf0ff,#f8faff)}.auth-aside h1{font:800 clamp(36px,5vw,60px)/1.08 Manrope,sans-serif;letter-spacing:-2.7px;max-width:560px;margin:55px 0 18px}.auth-aside h1 span{color:var(--blue)}.auth-aside p{max-width:470px;color:var(--muted);font-size:14px;line-height:1.8}.auth-brand{font:800 32px Manrope,sans-serif;letter-spacing:-2px}.auth-brand span{color:var(--blue)}.auth-aside small{color:#8792a6;font-size:11px}.auth-main{display:grid;place-items:center;padding:30px 20px;background:#fff}.auth-box{width:min(420px,100%)}.auth-back{display:inline-block;color:#7a879d;font-size:12px;font-weight:700;margin-bottom:35px}.auth-box h2{font:800 30px Manrope,sans-serif;letter-spacing:-1.3px;margin:0 0 8px}.auth-sub{color:#8490a5;font-size:13px;margin-bottom:25px}.auth-tabs{display:grid;grid-template-columns:1fr 1fr;gap:5px;background:#f2f4f9;padding:5px;border-radius:12px;margin-bottom:22px}.auth-tab{border:0;background:transparent;border-radius:9px;padding:11px;color:#748099;font-size:12px;font-weight:800}.auth-tab.active{background:white;color:var(--blue);box-shadow:0 3px 10px #17294a0c}.auth-form{display:grid;gap:15px}.auth-form .form-group{display:grid;gap:7px}.auth-form label{font-size:11px;color:#586780;font-weight:800}.auth-form input{width:100%;padding:13px 14px;border:1px solid #e2e7f0;border-radius:10px;background:#fbfcff;color:#15213a;font-size:13px}.auth-form input:focus{outline:3px solid #e6ecff;border-color:#9aafff}.auth-submit{border:0;border-radius:11px;background:var(--blue);color:#fff;padding:14px;font-size:13px;font-weight:800;margin-top:5px;box-shadow:0 9px 20px #315be82b}.auth-footer{font-size:10px;line-height:1.7;color:#98a2b3;margin-top:20px}.auth-footer a{color:var(--blue);font-weight:700}
+@media(max-width:760px){.auth-layout{grid-template-columns:1fr}.auth-aside{display:none}.auth-main{min-height:100vh;padding:25px 22px}.auth-back{margin-bottom:45px}}
+</style></head>
+<body><main class="auth-layout">
+<section class="auth-aside"><a class="auth-brand" href="index.html">oqy<span>.</span></a><div><span class="landing-kicker">YOUR EDUCATION JOURNEY</span><h1>Большие цели.<br><span>Понятный путь.</span></h1><p>Сохраняй образовательные возможности, отслеживай подготовку и собирай свой план поступления в одном личном пространстве.</p></div><small>© 2026 OQY · Education without boundaries</small></section>
+<section class="auth-main"><div class="auth-box"><a class="auth-back" href="index.html">← Вернуться на главную</a><h2>Добро пожаловать</h2><p class="auth-sub">Войди в аккаунт или создай новый профиль ученика.</p>
+<div class="auth-tabs" role="tablist"><button class="auth-tab active" id="loginTab" type="button" role="tab" aria-selected="true">Войти</button><button class="auth-tab" id="registerTab" type="button" role="tab" aria-selected="false">Регистрация</button></div>
+<form id="authForm" class="auth-form">
+<div class="form-group" id="nameGroup" hidden><label for="name">Твоё имя</label><input type="text" id="name" name="name" maxlength="80" autocomplete="name" placeholder="Как к тебе обращаться"></div>
+<div class="form-group"><label for="email">Электронная почта</label><input type="email" id="email" name="email" autocomplete="email" required placeholder="name@example.com"></div>
+<div class="form-group"><label for="password">Пароль</label><input type="password" id="password" name="password" autocomplete="current-password" minlength="8" required placeholder="Минимум 8 символов"></div>
+<button class="auth-submit" type="submit">Войти →</button>
+</form><p class="auth-footer">Продолжая, ты соглашаешься с <a href="terms.html" target="_blank" rel="noopener noreferrer">условиями использования OQY</a>. Не используй чужие учётные данные.</p>
+</div></section></main>
+<script type="module" src="JS/auth.js"></script></body></html>
