@@ -59,7 +59,46 @@ function getKnowledge(message) {
     officialWebsite: item.website
   }));
 
-  return { platform: base, universities: selected };
+  let centers = [], grants = [];
+  try {
+    const file = path.join(process.cwd(), "data", "centers.json");
+    const parsed = JSON.parse(fs.readFileSync(file, "utf8"));
+    centers = parsed.centers || [];
+  } catch (_) {}
+  try {
+    const file = path.join(process.cwd(), "data", "grants.json");
+    const parsed = JSON.parse(fs.readFileSync(file, "utf8"));
+    grants = parsed.programs || [];
+  } catch (_) {}
+
+  const rankedCenters = centers.map(item => {
+    const haystack = [item.name, item.city, ...(item.cities || []), item.kind, ...(item.tracks || [])].join(" ").toLowerCase();
+    const score = terms.reduce((sum, term) => sum + (haystack.includes(term) ? 1 : 0), 0);
+    return { item, score };
+  }).filter(x => x.score > 0).sort((a, b) => b.score - a.score).slice(0, 6);
+
+  const rankedGrants = grants.map(item => {
+    const haystack = [item.name, item.country, item.provider, item.eligibility].join(" ").toLowerCase();
+    const score = terms.reduce((sum, term) => sum + (haystack.includes(term) ? 1 : 0), 0);
+    return { item, score };
+  }).filter(x => x.score > 0).sort((a, b) => b.score - a.score).slice(0, 5);
+
+  return {
+    platform: base,
+    universities: selected.map(item => ({ ...item, oqyProfile: "/university.html?id=" + encodeURIComponent(ranked.find(x => x.item.name === item.name)?.item.id) })),
+    centers: rankedCenters.map(({ item }) => ({
+      name: item.name, cities: item.cities?.length ? item.cities : [item.city],
+      tracks: item.tracks || [], officialWebsite: item.website || null,
+      source: item.source || null, verificationStatus: item.verification?.status || "requires-review",
+      oqyProfile: "/center.html?id=" + encodeURIComponent(item.id)
+    })),
+    grants: rankedGrants.map(({ item }) => ({
+      name: item.name, country: item.country, provider: item.provider,
+      officialSource: item.officialSource, eligibility: item.eligibility,
+      fundingType: item.fundingType, coverage: item.coverage,
+      deadline: item.deadline, verificationStatus: item.verification?.status || "requires-review"
+    }))
+  };
 }
 
 module.exports = async function handler(req, res) {
@@ -93,7 +132,9 @@ module.exports = async function handler(req, res) {
     "Ты — образовательный ИИ-помощник платформы OQY. Отвечай на русском, если пользователь не пишет на другом языке.",
     MODES[mode].mission,
     "Используй только переданные сведения OQY как факты о самой платформе и её каталоге. Если нужной записи нет, прямо скажи, что в базе OQY этого пока нет. Не выдумывай страницы, цены, расписания, дедлайны, гранты, гарантии поступления и работающие функции.",
-    "Если используешь данные университета, укажи его название и официальный сайт из контекста. Отделяй данные каталога OQY от актуальных правил официального сайта.",
+    "Если упоминаешь университет из каталога OQY, добавь его внутреннюю страницу по точному oqyProfile и официальный сайт, если он указан. Для подходящего образовательного центра добавь внутреннюю страницу по точному oqyProfile. Для подготовки используй только известные маршруты /sat.html, /ielts.html, /ent.html, /nis.html. Не выдумывай URL.",
+    "Не называй стоимость, требования, дедлайны или покрытие гранта подтверждёнными, если статус записи не verified и соответствующие поля не заполнены. Если данных нет или они требуют проверки, прямо обозначь это и не делай предположений.",
+    "Указывай источники, переданные в данных OQY. Не создавай ссылку на источник, которого нет в контексте.",
     "Давай конкретные, понятные и умеренно краткие ответы. Для сложного вопроса используй списки. Не проси пароли, адрес, телефон или другие чувствительные данные.",
     "Не утверждай, что у тебя есть доступ к аккаунту или личному профилю пользователя. Учитывай только то, что пользователь добровольно написал в текущем диалоге.",
     "Сведения OQY (JSON): " + JSON.stringify(knowledge)

@@ -26,6 +26,8 @@ const OQYAuth = {
         this.registerTab = document.getElementById("registerTab");
         this.authForm = document.getElementById("authForm");
         this.nameGroup = document.getElementById("nameGroup");
+        this.termsConsentGroup = document.getElementById("termsConsentGroup");
+        this.termsConsent = document.getElementById("termsConsent");
 
         if (!this.authForm) return;
 
@@ -52,6 +54,8 @@ const OQYAuth = {
         this.registerTab?.setAttribute("aria-selected", String(isRegister));
 
         if (this.nameGroup) this.nameGroup.hidden = !isRegister;
+        if (this.termsConsentGroup) this.termsConsentGroup.hidden = !isRegister;
+        if (this.termsConsent) { this.termsConsent.required = isRegister; if (!isRegister) this.termsConsent.checked = false; }
 
         const nameInput = document.getElementById("name");
         if (nameInput) nameInput.required = isRegister;
@@ -100,6 +104,10 @@ const OQYAuth = {
     },
 
     async register(email, password, name) {
+        if (!this.termsConsent?.checked) {
+            this.showError("Для регистрации необходимо принять Условия использования OQY.");
+            return;
+        }
         if (!name || name.length > 80) {
             this.showError("Имя должно содержать от 1 до 80 символов.");
             return;
@@ -120,6 +128,9 @@ const OQYAuth = {
                 email: result.user.email,
                 role: "student",
                 plan: "free",
+                termsAccepted: true,
+                termsVersion: "2026-12-08",
+                termsAcceptedAt: serverTimestamp(),
                 createdAt: serverTimestamp()
             });
 

@@ -16,7 +16,8 @@ const loginPage = "login.html";
 const dashboard = document.querySelector(".student-dashboard");
 const logoutButton = document.querySelector(".logout-button");
 
-if (dashboard) dashboard.style.visibility = "hidden";
+// Keep static dashboard visible while authentication and profile checks run.
+if (dashboard) dashboard.style.visibility = "visible";
 
 onAuthStateChanged(auth, async (user) => {
     if (!user) {
@@ -50,10 +51,11 @@ onAuthStateChanged(auth, async (user) => {
 
         if (dashboard) dashboard.style.visibility = "visible";
     } catch (error) {
-        console.error("OQY authentication error:", error);
-        alert("Не удалось проверить аккаунт. Проверьте подключение и правила Realtime Database.");
-        await signOut(auth);
-        window.location.replace(loginPage);
+        // A temporary database outage must not force a valid user to sign out.
+        console.error("OQY profile hydration error:", error);
+        const heading = document.querySelector(".student-header p");
+        if (heading) heading.textContent = "Профиль временно не загрузился. Основные разделы доступны; попробуй обновить страницу позже.";
+        if (dashboard) dashboard.style.visibility = "visible";
     }
 });
 
