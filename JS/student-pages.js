@@ -161,7 +161,7 @@ async function hydrateStudentPage(user, run) {
     ["opportunities", "Изучи возможности", "Сравни университеты, требования и варианты финансирования.", "universities.html"],
     ["application", "Подготовь заявку", "Проверь документы, сроки и официальные требования.", "grants.html"]
    ];
-   const stateSnap = await get(ref(database, "users/" + user.uid + "/studentPath"));
+   const stateSnap = await get(ref(database, "studentPaths/" + user.uid));
    const state = stateSnap.exists() ? stateSnap.val() : {};
    const host = document.getElementById("pathSteps");
    const progress = document.getElementById("pathProgress");
