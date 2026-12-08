@@ -6,7 +6,7 @@ import { ref, get, set, update, remove, push, serverTimestamp } from "https://ww
 const page = document.body.dataset.page;
 const root = document.getElementById("pageContent");
 const pageTitles = {
-  premium:"OQY Premium", sat:"Подготовка к SAT", ielts:"Подготовка к IELTS",
+  premium:"OQY Premium", path:"Путь ученика", sat:"Подготовка к SAT", ielts:"Подготовка к IELTS",
   ent:"Подготовка к ЕНТ", nis:"Поступление в НИШ, РФМШ и БИЛ",
   universities:"Каталог университетов", grants:"Гранты и стипендии",
   favorites:"Избранное", applications:"Мои заявки", profile:"Мой профиль"
@@ -56,7 +56,8 @@ function renderStatic() {
  ])+'<p class="sp-note">Не отправляй документы и персональные данные через сторонние сайты без проверки официального домена. Дедлайны здесь намеренно не указаны, поскольку они меняются.</p>',
  favorites: () => '<section class="sp-hero"><span class="sp-eyebrow">SAVED ITEMS</span><h1>Избранное</h1><p>Сохраняй образовательные центры и возможности, чтобы быстро вернуться к ним позже.</p></section><section class="sp-panel"><form id="favoriteForm" class="sp-form"><label>Название центра или возможности<input name="title" required maxlength="120" placeholder="Например, образовательный центр"></label><label>Ссылка (необязательно)<input name="url" type="url" placeholder="https://..."></label><button class="sp-button" type="submit">Добавить в избранное</button></form><div id="favoriteList" class="sp-list"></div></section>',
  applications: () => '<section class="sp-hero"><span class="sp-eyebrow">APPLICATION TRACKER</span><h1>Мои заявки</h1><p>Веди личный список заявок и отмечай этапы поступления или обращения в образовательные центры.</p></section><section class="sp-panel"><form id="applicationForm" class="sp-form"><label>Название заявки<input name="title" required maxlength="140" placeholder="Например, консультация по поступлению"></label><label>Тип<select name="type"><option>Университет</option><option>Грант / стипендия</option><option>Образовательный центр</option><option>Другое</option></select></label><label>Комментарий<textarea name="note" rows="3" maxlength="500" placeholder="Дедлайн, контакт или следующий шаг"></textarea></label><button class="sp-button" type="submit">Добавить заявку</button></form><div id="applicationList" class="sp-list"></div></section>',
- profile: () => '<section class="sp-hero"><span class="sp-eyebrow">PERSONAL PROFILE</span><h1>Мой профиль</h1><p>Обновляй данные, чтобы держать образовательные цели в одном месте.</p></section><section class="sp-panel"><form id="profileForm" class="sp-form"><label>Имя<input name="name" required maxlength="80"></label><label>Город<input name="city" maxlength="80" placeholder="Актобе"></label><label>Класс<input name="grade" maxlength="30" placeholder="10 класс"></label><label>Цель / направление<input name="goal" maxlength="140" placeholder="Например, Computer Science"></label><label>Email<input name="email" type="email" disabled></label><button class="sp-button" type="submit">Сохранить изменения</button></form><p id="profileMessage" class="sp-note" aria-live="polite"></p></section>'
+ profile: () => '<section class="sp-hero"><span class="sp-eyebrow">PERSONAL PROFILE</span><h1>Мой профиль</h1><p>Обновляй данные, чтобы держать образовательные цели в одном месте.</p></section><section class="sp-panel"><form id="profileForm" class="sp-form"><label>Имя<input name="name" required maxlength="80"></label><label>Город<input name="city" maxlength="80" placeholder="Актобе"></label><label>Класс<input name="grade" maxlength="30" placeholder="10 класс"></label><label>Цель / направление<input name="goal" maxlength="140" placeholder="Например, Computer Science"></label><label>Email<input name="email" type="email" disabled></label><button class="sp-button" type="submit">Сохранить изменения</button></form><p id="profileMessage" class="sp-note" aria-live="polite"></p></section>',
+ path: () => '<section class="sp-hero"><span class="sp-eyebrow">YOUR LEARNING JOURNEY</span><h1>Твой образовательный путь</h1><p>Разбей большую цель на понятные этапы. Отмечай завершённые шаги — прогресс сохранится в твоём аккаунте.</p><div class="sp-status" id="pathProgress">Загрузка прогресса…</div></section><section class="sp-panel"><h2>Этапы твоего пути</h2><div id="pathSteps" class="sp-path-steps" aria-live="polite"></div><p class="sp-note">Выбирай следующие шаги в зависимости от своей цели. Отметки сохраняются в аккаунте OQY.</p></section>'
  };
  root.innerHTML = '<div class="sp-top"><a href="student.html">← Личный кабинет</a><span>OQY · STUDENT</span></div><h1 class="sp-page-title">'+pageTitles[page]+'</h1>'+(data[page]?data[page]():'<p>Страница не найдена.</p>');
 }
@@ -121,6 +122,34 @@ async function hydrateStudentPage(user, run) {
 
   const profile = snap.val() || {};
   const name = profile.name || user.displayName || "Ученик";
+
+  if (page === "path") {
+   const steps = [
+    ["goal", "Определи цель", "Выбери экзамен, школу или направление университета.", "profile.html"],
+    ["diagnostic", "Оцени текущий уровень", "Пройди стартовую диагностику и зафиксируй результат.", "sat.html"],
+    ["plan", "Составь план подготовки", "Раздели подготовку на небольшие еженедельные задачи.", "ielts.html"],
+    ["practice", "Регулярно практикуйся", "Работай над слабыми темами и разбирай ошибки.", "ent.html"],
+    ["opportunities", "Изучи возможности", "Сравни университеты, требования и варианты финансирования.", "universities.html"],
+    ["application", "Подготовь заявку", "Проверь документы, сроки и официальные требования.", "grants.html"]
+   ];
+   const stateSnap = await get(ref(database, "studentPaths/" + user.uid));
+   const state = stateSnap.exists() ? stateSnap.val() : {};
+   const host = document.getElementById("pathSteps");
+   const progress = document.getElementById("pathProgress");
+   const paint = () => {
+    const done = steps.filter(([id]) => state[id] === true).length;
+    progress.textContent = done + " из " + steps.length + " этапов завершено · " + Math.round(done / steps.length * 100) + "%";
+    host.innerHTML = steps.map(([id,title,description,url],index) => '<label class="sp-path-step"><input type="checkbox" data-path-step="' + id + '" ' + (state[id] === true ? "checked" : "") + '><span class="sp-path-number">' + (index + 1) + '</span><span class="sp-path-copy"><strong>' + esc(title) + '</strong><small>' + esc(description) + '</small><a href="' + url + '">Перейти к разделу →</a></span></label>').join("");
+   };
+   paint();
+   host.addEventListener("change", async event => {
+    const input = event.target.closest("[data-path-step]");
+    if (!input) return;
+    state[input.dataset.pathStep] = input.checked;
+    paint();
+    await update(ref(database, "studentPaths/" + user.uid), { [input.dataset.pathStep]: input.checked });
+   });
+  }
   document.getElementById("accountName").textContent = name;
   document.getElementById("accountInitial").textContent = name.charAt(0).toUpperCase();
   document.getElementById("accountPlan").textContent = profile.plan === "premium" ? "Premium" : "Free";
