@@ -1,7 +1,4 @@
 "use strict";
-import { auth, database } from "./firebase.js";
-import { onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
-import { ref, get, set, update, remove, push, serverTimestamp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-database.js";
 
 const page = document.body.dataset.page;
 const root = document.getElementById("pageContent");
@@ -61,8 +58,15 @@ function renderStatic() {
  root.innerHTML = '<div class="sp-top"><a href="student.html">← Личный кабинет</a><span>OQY · STUDENT</span></div><h1 class="sp-page-title">'+pageTitles[page]+'</h1>'+(data[page]?data[page]():'<p>Страница не найдена.</p>');
 }
 renderStatic();
-// Show static page content immediately; Firebase profile refresh happens asynchronously.
+// Render the page before downloading Firebase. Most student pages are static and
+// must never wait for authentication/database SDKs just to show their content.
 root.hidden = false;
+const accountNameImmediately = document.getElementById("accountName");
+if (accountNameImmediately) accountNameImmediately.textContent = "Ученик";
+
+let auth, database;
+let onAuthStateChanged, signOut;
+let ref, get, set, update, remove, push, serverTimestamp;
 function renderRows(container, values, type, uid) {
  if (!values.length) { container.innerHTML='<p class="sp-empty">Пока здесь пусто. Добавь первую запись с помощью формы выше.</p>'; return; }
  container.innerHTML=values.map(([id,v])=>'<article class="sp-row"><div><strong>'+esc(v.title||"Без названия")+'</strong><p>'+esc(v.note||v.type||"")+'</p>'+(v.url?link(v.url,"Открыть ссылку"):"")+'<small>'+esc(v.createdAt?new Date(v.createdAt).toLocaleDateString("ru-RU"):"")+'</small></div><button class="sp-remove" data-id="'+esc(id)+'" type="button">Удалить</button></article>').join("");
@@ -73,6 +77,7 @@ async function loadCollection(uid,type,container) {
  const obj=snap.exists()?snap.val():{};
  renderRows(container,Object.entries(obj).sort((a,b)=>(b[1].createdAt||0)-(a[1].createdAt||0)),type,uid);
 }
+function startAuthListener() {
 onAuthStateChanged(auth, async user => {
  if(!user){window.location.replace("login.html");return;}
  // Restore cached profile instantly while Firebase refreshes it.
@@ -141,7 +146,35 @@ onAuthStateChanged(auth, async user => {
   }
  } catch(error){console.error("OQY student page error",error);root.innerHTML+='<p class="sp-error">Не удалось загрузить данные. Проверь подключение и правила Firebase Realtime Database.</p>';root.hidden=false;}
 });
-document.getElementById("logoutButton")?.addEventListener("click",async()=>{await signOut(auth);window.location.replace("login.html");});
+}
+
+async function initializeFirebaseInBackground() {
+ try {
+  const [firebaseModule, authModule, databaseModule] = await Promise.all([
+   import("./firebase.js"),
+   import("https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js"),
+   import("https://www.gstatic.com/firebasejs/13.4.0/firebase-database.js")
+  ]);
+  auth = firebaseModule.auth;
+  database = firebaseModule.database;
+  ({ onAuthStateChanged, signOut } = authModule);
+  ({ ref, get, set, update, remove, push, serverTimestamp } = databaseModule);
+  startAuthListener();
+  document.getElementById("logoutButton")?.addEventListener("click", async () => {
+   await signOut(auth);
+   window.location.replace("login.html");
+  });
+ } catch (error) {
+  console.error("OQY Firebase background initialization failed", error);
+  const accountName = document.getElementById("accountName");
+  if (accountName) accountName.textContent = "Офлайн";
+  if (["profile", "favorites", "applications"].includes(page)) {
+   root.insertAdjacentHTML("beforeend", '<p class="sp-error">Не удалось подключиться к аккаунту. Проверь интернет и обнови страницу.</p>');
+  }
+ }
+}
+
+initializeFirebaseInBackground();
 
 async function initUniversityCatalog(){
  const grid=document.getElementById("uniGrid"),search=document.getElementById("uniSearch"),country=document.getElementById("uniCountry"),direction=document.getElementById("uniDirection"),count=document.getElementById("uniCount"),pagination=document.getElementById("uniPagination");
