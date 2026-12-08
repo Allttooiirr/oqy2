@@ -27,7 +27,7 @@
    try{
     const [u,c,g]=await Promise.all([fetch("data/universities.json"),fetch("data/centers.json"),fetch("data/grants.json")]);
     const [universities,centers,grants]=await Promise.all([u.json(),c.json(),g.json()]);
-    searchData=[...universities.map(x=>({name:x.name,meta:x.city+", "+x.country,url:"university.html?id="+encodeURIComponent(x.id)})),...(centers.centers||[]).map(x=>({name:x.name,meta:(x.cities?.length?x.cities:[x.city]).join(", ")+" · "+(x.tracks||[]).join(", "),url:"center.html?id="+encodeURIComponent(x.id)})),...(grants.programs||[]).map(x=>({name:x.name,meta:x.country+" · грант/стипендия",url:"grants.html"}))];
+    searchData=[...links.map(([name,url])=>({name,meta:"Раздел OQY",url})),...universities.map(x=>({name:x.name,meta:x.city+", "+x.country,url:"university.html?id="+encodeURIComponent(x.id)})),...(centers.centers||[]).map(x=>({name:x.name,meta:(x.cities?.length?x.cities:[x.city]).join(", ")+" · "+(x.tracks||[]).join(", "),url:"center.html?id="+encodeURIComponent(x.id)})),...(grants.programs||[]).map(x=>({name:x.name,meta:x.country+" · грант/стипендия",url:"grants.html"}))];
    }catch(error){results.textContent="Поиск по каталогам временно недоступен.";return;}
   }
   const found=searchData.filter(x=>(x.name+" "+x.meta).toLowerCase().includes(q)).slice(0,8);
