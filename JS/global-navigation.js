@@ -5,7 +5,7 @@
     ["Главная","index.html","home"],["Личный кабинет","student.html","user-round"],
     ["Путь ученика","path.html","route"],["Подготовка к SAT","sat.html","book-open"],
     ["Подготовка к IELTS","ielts.html","languages"],["Подготовка к ЕНТ","ent.html","graduation-cap"],
-    ["НИШ / РФМШ / БИЛ","nis.html","school"],["Университеты · GrantPath","universities.html","university"],
+    ["НИШ","nis.html","school"],["РФМШ","rfmsh.html","school"],["БИЛ","bil.html","school"],["Университеты · GrantPath","universities.html","university"],
     ["Гранты и стипендии","grants.html","award"],["Образовательные центры","centers.html","building-2"],
     ["Избранное","favorites.html","bookmark"],["Мои заявки","applications.html","clipboard-list"],
     ["Профиль","profile.html","user"],["Для образовательных центров","business.html","briefcase"]
