@@ -90,6 +90,8 @@ onAuthStateChanged(auth, async user => {
   if(cachedForm) Object.entries(cachedProfile).forEach(([key,value]) => { if(cachedForm.elements[key]) cachedForm.elements[key].value = value ?? ""; });
   if(cachedForm?.elements.email) cachedForm.elements.email.value = user.email || "";
  }
+ // Fetch the university dataset in parallel with Firebase account verification.
+ if(page==="universities") initUniversityCatalog();
  try {
   const snap=await get(ref(database,"users/"+user.uid));
   if(!snap.exists()||snap.val().role!=="student"){await signOut(auth);window.location.replace("login.html");return;}
